@@ -1,0 +1,355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		086B93D3F17950B6DD52DA9C /* AvisosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B97CFEAA74767F5B5823E1DE /* AvisosApp.swift */; };
+		9A84CBF2BBD39E75B074804F /* Fechas.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDA2EAACD61A181F23EAB8C /* Fechas.swift */; };
+		4FD415996C22A17D3543D3FB /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE76F1D383CF84D827A11315 /* Preferences.swift */; };
+		6186D8C8FA9ED5EAC7ADAB14 /* ReminderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69493A6A841E8708E4FDDCF /* ReminderStore.swift */; };
+		4DC315783B249E3C24D71590 /* VoiceReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4231F8E58005A459578A49 /* VoiceReminder.swift */; };
+		39A603ADE08073ACC9901501 /* AlertSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CA7D8CA4859BBE0814B4D71 /* AlertSound.swift */; };
+		7AC7C3EE69A631DE17DC467B /* VoicePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A090214A4E5D62BCAA7371 /* VoicePlayer.swift */; };
+		F1DDB9969197A963AA0FAC95 /* VoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 771A4899D9DC4520ECEB88E6 /* VoiceRecorder.swift */; };
+		6F3546B3C243C9A6948E8FCA /* AlarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6797734CAB6508B311241BA /* AlarmScheduler.swift */; };
+		1B30F9C3771B535AC1B9E5AB /* AlertCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AAACC66DB4FED1FDA70BCC4 /* AlertCenter.swift */; };
+		AAC8DBE8612C0A0192C1A6F7 /* AppExpiry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9554286A0780673E95EF161F /* AppExpiry.swift */; };
+		81065E0DBBCADB72A630D980 /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E534F0484FE9A0D2847208 /* NotificationScheduler.swift */; };
+		4543551D7CB05498669E1DEA /* RecordShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7284057B89AE3C4A8AA2FF3 /* RecordShortcut.swift */; };
+		E281C676813E946F38FAE2A1 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0974CB445358A06AF9D73C1 /* Components.swift */; };
+		447295794CC111D3EC8E6BAF /* EditReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 280BE9551E5DBC851EDA6E96 /* EditReminderView.swift */; };
+		77D6A562A27B888326B9A0C4 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78468ED56CCC32109A2F27D8 /* HomeView.swift */; };
+		17F059A4F1E248B864EE5398 /* NewReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D47DFDBA15DD74907D6497 /* NewReminderView.swift */; };
+		42D78AC9BD90A673C04D0B80 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D0E46E812FE9BA8868A521A /* SettingsView.swift */; };
+		2A2641C45DFDC6414D23BF83 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B5B4A4E74F96AB11E4DCC7B6 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B97CFEAA74767F5B5823E1DE /* AvisosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvisosApp.swift; sourceTree = "<group>"; };
+		EDDA2EAACD61A181F23EAB8C /* Fechas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fechas.swift; sourceTree = "<group>"; };
+		DE76F1D383CF84D827A11315 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		D69493A6A841E8708E4FDDCF /* ReminderStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderStore.swift; sourceTree = "<group>"; };
+		4C4231F8E58005A459578A49 /* VoiceReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceReminder.swift; sourceTree = "<group>"; };
+		8CA7D8CA4859BBE0814B4D71 /* AlertSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertSound.swift; sourceTree = "<group>"; };
+		E6A090214A4E5D62BCAA7371 /* VoicePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePlayer.swift; sourceTree = "<group>"; };
+		771A4899D9DC4520ECEB88E6 /* VoiceRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecorder.swift; sourceTree = "<group>"; };
+		D6797734CAB6508B311241BA /* AlarmScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmScheduler.swift; sourceTree = "<group>"; };
+		6AAACC66DB4FED1FDA70BCC4 /* AlertCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertCenter.swift; sourceTree = "<group>"; };
+		9554286A0780673E95EF161F /* AppExpiry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExpiry.swift; sourceTree = "<group>"; };
+		C0E534F0484FE9A0D2847208 /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		D7284057B89AE3C4A8AA2FF3 /* RecordShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordShortcut.swift; sourceTree = "<group>"; };
+		C0974CB445358A06AF9D73C1 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		280BE9551E5DBC851EDA6E96 /* EditReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditReminderView.swift; sourceTree = "<group>"; };
+		78468ED56CCC32109A2F27D8 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		70D47DFDBA15DD74907D6497 /* NewReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewReminderView.swift; sourceTree = "<group>"; };
+		6D0E46E812FE9BA8868A521A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B5B4A4E74F96AB11E4DCC7B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4A6DC05E72FE7461B96D707B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FF793FE4FAE1FF389E2FBA02 /* Avisos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Avisos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A1CBEBAD02DA78DAB4E008C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F33A4E547E1363F43242A4DE = {
+			isa = PBXGroup;
+			children = (
+				E4E9898C1DCC46AA4975862A /* Avisos */,
+				D969F0682A62AB6142FCC905 /* Config */,
+				29458845E3F4860C5D14EE18 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		29458845E3F4860C5D14EE18 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF793FE4FAE1FF389E2FBA02 /* Avisos.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D969F0682A62AB6142FCC905 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				4A6DC05E72FE7461B96D707B /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		E4E9898C1DCC46AA4975862A /* Avisos */ = {
+			isa = PBXGroup;
+			children = (
+				B97CFEAA74767F5B5823E1DE /* AvisosApp.swift */,
+				A2A59BFB052951F634362A87 /* Modelo */,
+				1585D4C71E95DF9B3BC6FCDE /* Audio */,
+				C70D20FBC9BE5ADDC899D385 /* Avisar */,
+				F09C062CDE7E362E01BD2453 /* Vistas */,
+				B5B4A4E74F96AB11E4DCC7B6 /* Assets.xcassets */,
+			);
+			path = Avisos;
+			sourceTree = "<group>";
+		};
+		A2A59BFB052951F634362A87 /* Modelo */ = {
+			isa = PBXGroup;
+			children = (
+				EDDA2EAACD61A181F23EAB8C /* Fechas.swift */,
+				DE76F1D383CF84D827A11315 /* Preferences.swift */,
+				D69493A6A841E8708E4FDDCF /* ReminderStore.swift */,
+				4C4231F8E58005A459578A49 /* VoiceReminder.swift */,
+			);
+			path = Modelo;
+			sourceTree = "<group>";
+		};
+		1585D4C71E95DF9B3BC6FCDE /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				8CA7D8CA4859BBE0814B4D71 /* AlertSound.swift */,
+				E6A090214A4E5D62BCAA7371 /* VoicePlayer.swift */,
+				771A4899D9DC4520ECEB88E6 /* VoiceRecorder.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		C70D20FBC9BE5ADDC899D385 /* Avisar */ = {
+			isa = PBXGroup;
+			children = (
+				D6797734CAB6508B311241BA /* AlarmScheduler.swift */,
+				6AAACC66DB4FED1FDA70BCC4 /* AlertCenter.swift */,
+				9554286A0780673E95EF161F /* AppExpiry.swift */,
+				C0E534F0484FE9A0D2847208 /* NotificationScheduler.swift */,
+				D7284057B89AE3C4A8AA2FF3 /* RecordShortcut.swift */,
+			);
+			path = Avisar;
+			sourceTree = "<group>";
+		};
+		F09C062CDE7E362E01BD2453 /* Vistas */ = {
+			isa = PBXGroup;
+			children = (
+				C0974CB445358A06AF9D73C1 /* Components.swift */,
+				280BE9551E5DBC851EDA6E96 /* EditReminderView.swift */,
+				78468ED56CCC32109A2F27D8 /* HomeView.swift */,
+				70D47DFDBA15DD74907D6497 /* NewReminderView.swift */,
+				6D0E46E812FE9BA8868A521A /* SettingsView.swift */,
+			);
+			path = Vistas;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E7137DF86E852DD6DF906072 /* Avisos */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9A5EE25DF9CB792F67E489A /* Build configuration list for PBXNativeTarget "Avisos" */;
+			buildPhases = (
+				CE5B83F96C9401CC55CA0917 /* Sources */,
+				0A1CBEBAD02DA78DAB4E008C /* Frameworks */,
+				545C508F1D0B749F57AE70B9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Avisos;
+			productName = Avisos;
+			productReference = FF793FE4FAE1FF389E2FBA02 /* Avisos.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		34DF75356FE4B3A3C9E3A448 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					E7137DF86E852DD6DF906072 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 5C4CD777F696C34A1E1D5569 /* Build configuration list for PBXProject "Avisos" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = F33A4E547E1363F43242A4DE;
+			productRefGroup = 29458845E3F4860C5D14EE18 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E7137DF86E852DD6DF906072 /* Avisos */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		545C508F1D0B749F57AE70B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A2641C45DFDC6414D23BF83 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CE5B83F96C9401CC55CA0917 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				086B93D3F17950B6DD52DA9C /* AvisosApp.swift in Sources */,
+				9A84CBF2BBD39E75B074804F /* Fechas.swift in Sources */,
+				4FD415996C22A17D3543D3FB /* Preferences.swift in Sources */,
+				6186D8C8FA9ED5EAC7ADAB14 /* ReminderStore.swift in Sources */,
+				4DC315783B249E3C24D71590 /* VoiceReminder.swift in Sources */,
+				39A603ADE08073ACC9901501 /* AlertSound.swift in Sources */,
+				7AC7C3EE69A631DE17DC467B /* VoicePlayer.swift in Sources */,
+				F1DDB9969197A963AA0FAC95 /* VoiceRecorder.swift in Sources */,
+				6F3546B3C243C9A6948E8FCA /* AlarmScheduler.swift in Sources */,
+				1B30F9C3771B535AC1B9E5AB /* AlertCenter.swift in Sources */,
+				AAC8DBE8612C0A0192C1A6F7 /* AppExpiry.swift in Sources */,
+				81065E0DBBCADB72A630D980 /* NotificationScheduler.swift in Sources */,
+				4543551D7CB05498669E1DEA /* RecordShortcut.swift in Sources */,
+				E281C676813E946F38FAE2A1 /* Components.swift in Sources */,
+				447295794CC111D3EC8E6BAF /* EditReminderView.swift in Sources */,
+				77D6A562A27B888326B9A0C4 /* HomeView.swift in Sources */,
+				17F059A4F1E248B864EE5398 /* NewReminderView.swift in Sources */,
+				42D78AC9BD90A673C04D0B80 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4BCDF2589332CB6447EE4126 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9CEBD0B657D5E27DDD7E7C26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5123250F552659F3230B8064 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = es.avisosdevoz.k7m2x9q4;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9CC4E73B94DFFFAF1A832E3F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = es.avisosdevoz.k7m2x9q4;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5C4CD777F696C34A1E1D5569 /* Build configuration list for PBXProject "Avisos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BCDF2589332CB6447EE4126 /* Debug */,
+				9CEBD0B657D5E27DDD7E7C26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9A5EE25DF9CB792F67E489A /* Build configuration list for PBXNativeTarget "Avisos" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5123250F552659F3230B8064 /* Debug */,
+				9CC4E73B94DFFFAF1A832E3F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 34DF75356FE4B3A3C9E3A448 /* Project object */;
+}
