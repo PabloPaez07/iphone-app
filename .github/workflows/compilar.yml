@@ -12,11 +12,11 @@ permissions:
 
 jobs:
   ipa:
-    # GitHub no siempre tiene Macs libres. Se piden varios y vale el primero que termine.
+    # GitHub no siempre tiene Macs libres. Se piden dos y vale cualquiera que termine.
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, macos-26-intel, macos-15-intel]
+        mac: [macos-26, macos-26-intel]
     runs-on: ${{ matrix.mac }}
     steps:
       - uses: actions/checkout@v4

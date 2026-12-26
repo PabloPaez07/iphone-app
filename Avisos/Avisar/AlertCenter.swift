@@ -18,7 +18,7 @@ enum AlertStyle: String, CaseIterable, Identifiable {
 
     var explanation: String {
         switch self {
-        case .alarm: return "Suena aunque el iPhone esté en silencio o en un modo de concentración."
+        case .alarm: return "Suena aunque el iPhone esté en silencio o en un modo de concentración, con el volumen del timbre."
         case .notification: return "No suena si el iPhone está en silencio."
         }
     }
