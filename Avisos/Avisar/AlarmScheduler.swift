@@ -120,16 +120,17 @@ enum AlarmScheduler {
 struct ReminderMetadata: AlarmMetadata {}
 
 /// Botón «Escuchar» de la alarma: la para, abre la app y reproduce la grabación entera.
+/// Tiene que ser público: si no, iOS puede no encontrarlo al tocar el botón.
 @available(iOS 26.0, *)
-struct ListenIntent: LiveActivityIntent {
-    static let title: LocalizedStringResource = "Escuchar el aviso"
-    static let openAppWhenRun: Bool = true
-    static let isDiscoverable: Bool = false
+public struct ListenIntent: LiveActivityIntent {
+    public static let title: LocalizedStringResource = "Escuchar el aviso"
+    public static let openAppWhenRun: Bool = true
+    public static let isDiscoverable: Bool = false
 
-    @Parameter(title: "Alarma") var alarmID: String
-    @Parameter(title: "Aviso") var reminderID: String
+    @Parameter(title: "Alarma") public var alarmID: String
+    @Parameter(title: "Aviso") public var reminderID: String
 
-    init() {
+    public init() {
         alarmID = ""
         reminderID = ""
     }
@@ -140,7 +141,7 @@ struct ListenIntent: LiveActivityIntent {
     }
 
     @MainActor
-    func perform() async throws -> some IntentResult {
+    public func perform() async throws -> some IntentResult {
         if let id = UUID(uuidString: alarmID) {
             try? AlarmManager.shared.stop(id: id)
         }

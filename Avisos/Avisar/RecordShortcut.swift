@@ -1,20 +1,22 @@
 import AppIntents
 
 /// Permite empezar a grabar con el botón de acción del iPhone, con Siri o desde Atajos.
-struct RecordReminderIntent: AppIntent {
-    static let title: LocalizedStringResource = "Grabar un aviso"
-    static let description = IntentDescription("Abre la app y empieza a grabar.")
-    static let openAppWhenRun: Bool = true
+public struct RecordReminderIntent: AppIntent {
+    public static let title: LocalizedStringResource = "Grabar un aviso"
+    public static let description = IntentDescription("Abre la app y empieza a grabar.")
+    public static let openAppWhenRun: Bool = true
+
+    public init() {}
 
     @MainActor
-    func perform() async throws -> some IntentResult {
+    public func perform() async throws -> some IntentResult {
         ReminderStore.shared.isRecording = true
         return .result()
     }
 }
 
-struct AvisosShortcuts: AppShortcutsProvider {
-    static var appShortcuts: [AppShortcut] {
+public struct AvisosShortcuts: AppShortcutsProvider {
+    public static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: RecordReminderIntent(),
             phrases: ["Graba un aviso en \(.applicationName)"],
