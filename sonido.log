@@ -1,0 +1,3 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-26 01:09:38.118 Df log[22715:0] [com.apple.log:] log run noninteractively, parent: 1400 (launchd_sim), args: 'log' 'show' '--last' '25m' '--style' 'compact' '--predicate' 'eventMessage CONTAINS "aviso-" OR eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "ringer switch"'

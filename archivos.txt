@@ -1,0 +1,25 @@
+/Users/runner/Library/Developer/CoreSimulator/Devices/C8AFE577-D833-48BA-9214-C5AFD0FDCC78/data/Containers/Data/Application/7507AC4D-8434-4565-A4D4-C7DF10E07BCE/Library/Application Support:
+total 0
+drwxr-xr-x  4 runner  staff  128 Dec 26 00:58 .
+drwxr-xr-x  8 runner  staff  256 Dec 26 00:58 ..
+drwxr-xr-x  3 runner  staff   96 Dec 26 01:08 Datos
+drwxr-xr-x  2 runner  staff   64 Dec 26 01:08 Grabaciones
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C8AFE577-D833-48BA-9214-C5AFD0FDCC78/data/Containers/Data/Application/7507AC4D-8434-4565-A4D4-C7DF10E07BCE/Library/Application Support/Datos:
+total 8
+drwxr-xr-x  3 runner  staff   96 Dec 26 01:08 .
+drwxr-xr-x  4 runner  staff  128 Dec 26 00:58 ..
+-rw-r--r--  1 runner  staff    2 Dec 26 01:08 avisos.json
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C8AFE577-D833-48BA-9214-C5AFD0FDCC78/data/Containers/Data/Application/7507AC4D-8434-4565-A4D4-C7DF10E07BCE/Library/Application Support/Grabaciones:
+total 0
+drwxr-xr-x  2 runner  staff   64 Dec 26 01:08 .
+drwxr-xr-x  4 runner  staff  128 Dec 26 00:58 ..
+
+/Users/runner/Library/Developer/CoreSimulator/Devices/C8AFE577-D833-48BA-9214-C5AFD0FDCC78/data/Containers/Data/Application/7507AC4D-8434-4565-A4D4-C7DF10E07BCE/Library/Sounds:
+total 10344
+drwxr-xr-x  5 runner  staff      160 Dec 26 01:08 .
+drwxr-xr-x  8 runner  staff      256 Dec 26 00:58 ..
+-rw-r--r--  1 runner  staff  1762360 Dec 26 01:03 aviso-1E5EF3A9-8C6A-4393-9B10-394A2ECF56C5.caf
+-rw-r--r--  1 runner  staff  1762360 Dec 26 01:01 aviso-992CC9BD-D750-45FF-9312-2D89EA4C76DB.caf
+-rw-r--r--  1 runner  staff  1762360 Dec 26 01:07 aviso-DB3B415E-1CCB-481B-B415-B3AFB174201C.caf
