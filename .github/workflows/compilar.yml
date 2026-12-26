@@ -1,4 +1,4 @@
-# Compila la app en un Mac de GitHub y deja un archivo Avisos.ipa sin firmar.
+# Compila la app en un Mac de GitHub y deja un archivo Avisos.ipa sin firmar en la rama «descargas».
 # Sirve para instalarla sin tener un Mac: Sideloadly o AltStore la firman con tu cuenta de Apple.
 name: Compilar Avisos
 
@@ -6,6 +6,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   ipa:
@@ -38,7 +41,10 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/Avisos.app Payload/
           zip -qry Avisos.ipa Payload
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Avisos-${{ matrix.mac }}
-          path: Avisos.ipa
+      - name: Guardarlo en la rama «descargas»
+        run: |
+          mkdir salida && mv Avisos.ipa salida/ && cd salida
+          git init -q && git checkout -q -b descargas && git add Avisos.ipa
+          git -c user.name="GitHub Actions" -c user.email="actions@users.noreply.github.com" \
+            commit -q -m "Avisos.ipa de ${GITHUB_SHA::7}, compilado en ${{ matrix.mac }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" descargas
