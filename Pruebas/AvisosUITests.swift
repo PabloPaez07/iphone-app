@@ -21,7 +21,7 @@ final class AvisosUITests: XCTestCase {
         let end = Date().addingTimeInterval(timeout)
         while Date() < end {
             for label in ["Allow", "Permitir", "OK"] {
-                let button = springboard.buttons[label]
+                let button = springboard.buttons.matching(identifier: label).firstMatch
                 if button.exists {
                     shot("permiso-\(name)")
                     button.tap()
