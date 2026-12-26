@@ -1,0 +1,420 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination id=B2A2D58D-0174-4DBC-8F15-8E1AB07308C2 -derivedDataPath build -parallel-testing-enabled NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:B2A2D58D-0174-4DBC-8F15-8E1AB07308C2, OS:26.5, name:Prueba }
+{ platform:iOS Simulator, arch:x86_64, id:B2A2D58D-0174-4DBC-8F15-8E1AB07308C2, OS:26.5, name:Prueba }
+2026-12-26 00:53:43.423414+0000 AvisosUITests-Runner[11722:38458] [Default] Running tests...
+2026-12-26 00:53:43.527748+0000 AvisosUITests-Runner[11722:39316] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-26 00:53:43.572163+0000 AvisosUITests-Runner[11722:39314] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[11722]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1068a8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106950398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-26 00:53:59.474.
+Test Suite 'AvisosUITests.xctest' started at 2026-12-26 00:53:59.477.
+Test Suite 'AvisosUITests' started at 2026-12-26 00:53:59.477.
+Test Case '-[AvisosUITests.AvisosUITests test1_FlujoCompleto]' started.
+    t =     0.00s Start Test at 2026-12-26 00:53:59.478
+    t =     5.74s Set Up
+    t =     5.75s Open es.avisosdevoz.k7m2x9q4
+    t =     5.75s     Launch es.avisosdevoz.k7m2x9q4
+2026-12-26 00:54:07.087 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 00:54:07.088 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    50.94s         Setting up automation session
+    t =    53.36s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    57.10s Waiting 20.0s for Button (First Match) to exist
+    t =    58.13s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    58.14s         Checking existence of `Button (First Match)`
+CAPTURA 01-vacia
+    t =    60.46s Tap Button (First Match)
+    t =    60.46s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    60.48s     Find the Button (First Match)
+    t =    62.69s     Check for interrupting elements affecting "Grabar aviso" Button
+    t =    63.61s     Synthesize event
+    t =    64.25s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    64.64s Checking existence of `"Allow" Button`
+    t =    65.50s Checking existence of `"Permitir" Button`
+    t =    65.69s Checking existence of `"OK" Button`
+    t =    66.21s Checking existence of `"Allow" Button`
+CAPTURA permiso-microfono
+    t =    66.80s Tap "Allow" Button
+    t =    66.80s     Wait for com.apple.springboard to idle
+    t =    66.80s     Find the "Allow" Button
+    t =    66.92s     Check for interrupting elements affecting "Allow" Button
+    t =    67.21s     Synthesize event
+    t =    67.54s     Wait for com.apple.springboard to idle
+PERMISO microfono: Allow
+    t =    67.87s Waiting 20.0s for "Terminar de grabar" Button to exist
+    t =    68.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Terminar de grabar" Button`
+    t =    68.93s         Checking existence of `"Terminar de grabar" Button`
+CAPTURA 02-grabando
+    t =    74.58s Tap "Terminar de grabar" Button
+    t =    74.58s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    74.60s     Find the "Terminar de grabar" Button
+    t =    74.95s     Check for interrupting elements affecting "Terminar de grabar" Button
+    t =    75.13s     Synthesize event
+    t =    75.51s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    75.94s Waiting 20.0s for "Nombre (opcional)" TextField to exist
+    t =    77.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Nombre (opcional)" TextField`
+    t =    77.05s         Checking existence of `"Nombre (opcional)" TextField`
+CAPTURA 03-formulario
+    t =    78.69s Tap "Nombre (opcional)" TextField
+    t =    78.69s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    78.70s     Find the "Nombre (opcional)" TextField
+    t =    78.98s     Check for interrupting elements affecting "Nombre (opcional)" TextField
+    t =    79.13s     Synthesize event
+    t =    79.45s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    82.23s Type 'Ir a comprar
+' into "Nombre (opcional)" TextField
+    t =    82.23s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    82.38s     Find the "Nombre (opcional)" TextField
+    t =    84.27s     Check for interrupting elements affecting "Nombre (opcional)" TextField
+    t =    84.66s     Synthesize event
+    t =    85.32s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    86.44s Tap "En 1 hora" Button
+    t =    86.44s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    86.56s     Find the "En 1 hora" Button
+    t =    86.75s     Check for interrupting elements affecting "En 1 hora" Button
+    t =    86.96s     Synthesize event
+    t =    87.29s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+CAPTURA 04-hora
+    t =    88.51s Get number of matches for: Descendants matching type DatePicker
+    t =    88.62s Checking existence of `DatePicker (First Match)`
+PERMISO selectores de fecha: 2, true
+    t =    89.54s Tap Button (First Match)
+    t =    89.54s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    89.55s     Find the Button (First Match)
+    t =    91.35s     Check for interrupting elements affecting "Programar, Hoy a la 1:55" Button
+    t =    91.53s     Synthesize event
+    t =    91.88s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    92.08s Checking existence of `"Allow" Button`
+CAPTURA permiso-alarmas
+    t =    92.79s Tap "Allow" Button
+    t =    92.79s     Wait for com.apple.springboard to idle
+    t =    92.80s     Find the "Allow" Button
+    t =    92.90s     Check for interrupting elements affecting "Allow" Button
+    t =    92.98s     Synthesize event
+    t =    93.29s     Wait for com.apple.springboard to idle
+PERMISO alarmas: Allow
+    t =    93.57s Checking existence of `"Allow" Button`
+    t =    93.68s Checking existence of `"Permitir" Button`
+    t =    93.78s Checking existence of `"OK" Button`
+    t =    94.34s Checking existence of `"Allow" Button`
+    t =    94.50s Checking existence of `"Permitir" Button`
+    t =    94.61s Checking existence of `"OK" Button`
+    t =    94.99s Checking existence of `"Allow" Button`
+    t =    95.06s Checking existence of `"Permitir" Button`
+    t =    95.15s Checking existence of `"OK" Button`
+    t =    95.56s Checking existence of `"Allow" Button`
+    t =    95.64s Checking existence of `"Permitir" Button`
+    t =    95.71s Checking existence of `"OK" Button`
+    t =    96.10s Checking existence of `"Allow" Button`
+    t =    96.17s Checking existence of `"Permitir" Button`
+    t =    96.25s Checking existence of `"OK" Button`
+PERMISO notificaciones: no lo ha pedido
+    t =    96.62s Waiting 10.0s for Any (First Match) to exist
+    t =    97.65s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    97.65s         Checking existence of `Any (First Match)`
+CAPTURA 05-lista
+    t =    99.08s Checking existence of `Any (First Match)`
+    t =    99.35s Tap Any (First Match)
+    t =    99.35s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    99.36s     Find the Any (First Match)
+    t =    99.62s     Check for interrupting elements affecting "1:55, Ir a comprar" Button
+    t =    99.78s     Synthesize event
+    t =   100.11s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =   104.77s Waiting 20.0s for Button (First Match) to exist
+    t =   105.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   105.80s         Checking existence of `Button (First Match)`
+    t =   106.04s Tap "Mañana 14:00" Button
+    t =   106.04s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =   106.05s     Find the "Mañana 14:00" Button
+    t =   106.23s     Check for interrupting elements affecting "Mañana 14:00" Button
+    t =   106.38s     Synthesize event
+    t =   106.45s         Scroll element to visible
+    t =   112.35s         Find the "Mañana 14:00" Button
+    t =   112.53s         Computed hit point {295, 381.16666666666669} after scrolling to visible
+    t =   112.83s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+CAPTURA 06-editar
+    t =   115.51s Tap Button (First Match)
+    t =   115.51s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =   115.52s     Find the Button (First Match)
+    t =   115.73s     Check for interrupting elements affecting "Guardar, Mañana a las 14:00" Button
+    t =   115.85s     Synthesize event
+    t =   116.17s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =   116.41s Waiting 20.0s for Any (First Match) to exist
+    t =   117.47s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   117.47s         Checking existence of `Any (First Match)`
+CAPTURA 07-lista-manana
+    t =   118.81s Terminate es.avisosdevoz.k7m2x9q4:14425
+    t =   119.83s Open es.avisosdevoz.k7m2x9q4
+    t =   119.84s     Launch es.avisosdevoz.k7m2x9q4
+2026-12-26 00:55:59.559 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 00:55:59.559 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =   149.83s         Setting up automation session
+    t =   164.86s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =   167.82s Waiting 10.0s for Any (First Match) to exist
+    t =   168.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   168.85s         Checking existence of `Any (First Match)`
+    t =   169.34s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test1_FlujoCompleto]' passed (169.836 seconds).
+Test Case '-[AvisosUITests.AvisosUITests test2_AlarmaConElMovilDesbloqueado]' started.
+    t =     0.00s Start Test at 2026-12-26 00:56:49.319
+    t =     0.08s Set Up
+    t =     0.08s Open es.avisosdevoz.k7m2x9q4
+    t =     0.09s     Launch es.avisosdevoz.k7m2x9q4
+    t =     0.09s         Terminate es.avisosdevoz.k7m2x9q4:16668
+2026-12-26 00:56:52.438 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 00:56:52.438 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     9.55s         Setting up automation session
+    t =     9.64s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    10.65s Waiting 30.0s for "Ajustes" Button to exist
+    t =    11.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Ajustes" Button`
+    t =    11.68s         Checking existence of `"Ajustes" Button`
+    t =    11.80s Tap "Ajustes" Button
+    t =    11.80s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    11.81s     Find the "Ajustes" Button
+    t =    11.85s     Check for interrupting elements affecting "gearshape" Button
+    t =    11.92s     Synthesize event
+    t =    12.25s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    13.54s Waiting 20.0s for Button (First Match) to exist
+    t =    14.57s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    14.57s         Checking existence of `Button (First Match)`
+CAPTURA 08-ajustes
+    t =    17.12s Tap Button (First Match)
+    t =    17.13s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    17.13s     Find the Button (First Match)
+    t =    17.88s     Check for interrupting elements affecting "Probar dentro de 10 segundos" Button
+    t =    17.99s     Synthesize event
+    t =    18.31s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+CAPTURA 09-prueba-programada
+    t =    19.77s Pressing Home button
+    t =    20.24s Waiting 90.0s for Button (First Match) to exist
+    t =    21.29s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    21.29s         Checking existence of `Button (First Match)`
+    t =    22.78s         Capturing element debug description
+    t =    23.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    23.33s         Checking existence of `Button (First Match)`
+    t =    23.68s         Capturing element debug description
+    t =    24.32s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    24.32s         Checking existence of `Button (First Match)`
+    t =    24.46s         Capturing element debug description
+    t =    25.24s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    25.24s         Checking existence of `Button (First Match)`
+    t =    25.38s         Capturing element debug description
+    t =    26.31s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    26.31s         Checking existence of `Button (First Match)`
+    t =    26.42s         Capturing element debug description
+    t =    27.26s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    27.26s         Checking existence of `Button (First Match)`
+    t =    27.37s         Capturing element debug description
+    t =    28.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    28.33s         Checking existence of `Button (First Match)`
+    t =    28.49s         Capturing element debug description
+    t =    29.28s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    29.28s         Checking existence of `Button (First Match)`
+    t =    29.44s         Capturing element debug description
+    t =    30.28s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    30.28s         Checking existence of `Button (First Match)`
+    t =    30.56s         Capturing element debug description
+    t =    31.28s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    31.28s         Checking existence of `Button (First Match)`
+    t =    31.44s         Capturing element debug description
+    t =    32.24s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    32.24s         Checking existence of `Button (First Match)`
+    t =    32.42s         Capturing element debug description
+    t =    33.26s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    33.26s         Checking existence of `Button (First Match)`
+    t =    33.46s         Capturing element debug description
+    t =    34.30s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    34.30s         Checking existence of `Button (First Match)`
+    t =    34.50s         Capturing element debug description
+    t =    35.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    35.25s         Checking existence of `Button (First Match)`
+    t =    35.41s         Capturing element debug description
+    t =    36.24s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    36.24s         Checking existence of `Button (First Match)`
+    t =    36.39s         Capturing element debug description
+    t =    37.40s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    37.48s         Checking existence of `Button (First Match)`
+ALARMA desbloqueado: true
+2026-12-26 00:57:29.155276+0000 AvisosUITests-Runner[11722:39317] [XPCErrors] [C:1] Error received: Connection interrupted.
+CAPTURA 10-alarma-desbloqueado
+    t =    42.93s Tap Button (First Match)
+    t =    42.94s     Wait for com.apple.springboard to idle
+    t =    42.94s Unable to monitor event loop
+    t =    42.94s Unable to monitor animations
+    t =    42.95s     Find the Button (First Match)
+    t =    43.95s         Find the Button (First Match) (retry 1)
+    t =    44.49s     Interface orientation changed to Unknown
+    t =    44.49s     Interface orientation changed to Portrait
+    t =    44.98s     Retrying `Tap Button (First Match)` (attempt #2)
+    t =    44.98s         Wait for com.apple.springboard to idle
+    t =    44.98s         Find the Button (First Match)
+    t =    45.43s     Interface orientation changed to Portrait
+    t =    46.01s     Retrying `Tap Button (First Match)` (attempt #3)
+    t =    46.01s         Wait for com.apple.springboard to idle
+    t =    46.01s         Find the Button (First Match)
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:116: error: -[AvisosUITests.AvisosUITests test2_AlarmaConElMovilDesbloqueado] : Failed to application com.apple.springboard is not running
+    t =    62.65s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test2_AlarmaConElMovilDesbloqueado]' failed (73.996 seconds).
+Test Case '-[AvisosUITests.AvisosUITests test3_AlarmaConElMovilBloqueado]' started.
+    t =     0.00s Start Test at 2026-12-26 00:58:03.315
+    t =     0.16s Set Up
+    t =     0.16s Open es.avisosdevoz.k7m2x9q4
+    t =     0.16s     Launch es.avisosdevoz.k7m2x9q4
+    t =     0.16s         Terminate es.avisosdevoz.k7m2x9q4:17897
+2026-12-26 00:58:09.740 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 00:58:09.743 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    16.81s         Setting up automation session
+    t =    40.06s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    43.31s Waiting 30.0s for "Ajustes" Button to exist
+    t =    44.35s     Checking `Expect predicate `existsNoRetry == 1` for object "Ajustes" Button`
+    t =    44.36s         Checking existence of `"Ajustes" Button`
+    t =    44.64s Tap "Ajustes" Button
+    t =    44.65s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    44.67s     Find the "Ajustes" Button
+    t =    44.87s     Check for interrupting elements affecting "gearshape" Button
+    t =    45.42s     Synthesize event
+    t =    46.05s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    47.22s Waiting 20.0s for Button (First Match) to exist
+    t =    48.24s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    48.25s         Checking existence of `Button (First Match)`
+    t =    54.24s Tap Button (First Match)
+    t =    54.24s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    54.24s     Find the Button (First Match)
+    t =    54.88s     Check for interrupting elements affecting "Probar dentro de 10 segundos" Button
+    t =    55.00s     Synthesize event
+    t =    55.33s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    56.59s Pressing lock button
+    t =    61.67s Waiting 90.0s for Any (First Match) to exist
+    t =    62.81s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    62.84s         Checking existence of `Any (First Match)`
+    t =    64.57s         Capturing element debug description
+    t =    64.70s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    64.71s         Checking existence of `Any (First Match)`
+    t =    64.97s         Capturing element debug description
+    t =    65.75s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    65.76s         Checking existence of `Any (First Match)`
+    t =    66.14s         Capturing element debug description
+    t =    66.84s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    66.84s         Checking existence of `Any (First Match)`
+    t =    67.92s         Capturing element debug description
+    t =    68.75s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    68.75s         Checking existence of `Any (First Match)`
+    t =    68.94s         Capturing element debug description
+2026-12-26 00:59:12.997008+0000 AvisosUITests-Runner[11722:39317] [XPCErrors] [C:1] Error received: Connection interrupted.
+    t =    69.70s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    69.71s         Checking existence of `Any (First Match)`
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:129: error: -[AvisosUITests.AvisosUITests test3_AlarmaConElMovilBloqueado] : Failed to get matching snapshots: Lost connection to the application (pid 18649). (Underlying Error: Couldn’t communicate with a helper application. Try your operation again. If that fails, quit and relaunch the application and try again. The connection to service created from an endpoint was invalidated: Failed to check-in, peer may have been unloaded: mach_error=10000003.)
+    t =    70.33s         Capturing element debug description
+    t =    70.34s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test3_AlarmaConElMovilBloqueado]' failed (72.772 seconds).
+Test Case '-[AvisosUITests.AvisosUITests test4_Notificacion]' started.
+    t =     0.00s Start Test at 2026-12-26 00:59:16.093
+    t =     0.68s Set Up
+    t =     0.69s     Open es.avisosdevoz.k7m2x9q4
+    t =     0.69s         Launch es.avisosdevoz.k7m2x9q4
+    t =     0.69s             Terminate es.avisosdevoz.k7m2x9q4:18941
+    t =     1.32s                 Interface orientation changed to Portrait
+2026-12-26 00:59:53.848 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 00:59:53.851 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    46.67s             Setting up automation session
+    t =    53.89s             Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    56.48s     Waiting 30.0s for "Ajustes" Button to exist
+    t =    57.53s         Checking `Expect predicate `existsNoRetry == 1` for object "Ajustes" Button`
+    t =    57.53s             Checking existence of `"Ajustes" Button`
+    t =    57.84s     Tap "Ajustes" Button
+    t =    57.84s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    57.85s         Find the "Ajustes" Button
+    t =    57.99s         Check for interrupting elements affecting "gearshape" Button
+    t =    58.80s         Synthesize event
+    t =    59.37s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    60.99s     Waiting 20.0s for Button (First Match) to exist
+    t =    62.04s         Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    62.04s             Checking existence of `Button (First Match)`
+    t =    68.12s     Waiting 10.0s for Any (First Match) to exist
+    t =    69.18s         Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    69.18s             Checking existence of `Any (First Match)`
+    t =    69.81s     Tap Any (First Match)
+    t =    69.81s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    69.82s         Find the Any (First Match)
+    t =    70.18s         Check for interrupting elements affecting "Cómo te avisa" StaticText
+    t =    70.36s         Synthesize event
+    t =    70.42s             Scroll element to visible
+    t =    70.43s             Find the "Cómo te avisa" StaticText
+    t =    70.96s             Computed hit point {-1, -1} after scrolling to visible
+    t =    70.96s             Failed: Not hittable: StaticText, {{32.0, 179.8}, {107.7, 20.3}}, label: 'Cómo te avisa'
+    t =    71.97s         Retrying `Tap Any (First Match)` (attempt #2)
+    t =    71.97s             Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    71.99s             Find the "Cómo te avisa" StaticText
+    t =    74.25s             Check for interrupting elements affecting "Cómo te avisa" StaticText
+    t =    74.86s             Synthesize event
+    t =    74.93s                 Scroll element to visible
+    t =    74.93s                 Find the "Cómo te avisa" StaticText
+    t =    78.11s                 Computed hit point {-1, -1} after scrolling to visible
+    t =    78.11s                 Failed: Not hittable: StaticText, {{32.0, 179.8}, {107.7, 20.3}}, label: 'Cómo te avisa'
+    t =    79.12s         Retrying `Tap Any (First Match)` (attempt #3)
+    t =    79.12s             Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    79.14s             Find the "Cómo te avisa" StaticText
+    t =    79.35s             Check for interrupting elements affecting "Cómo te avisa" StaticText
+    t =    79.49s             Synthesize event
+    t =    79.54s                 Scroll element to visible
+    t =    79.55s                 Find the "Cómo te avisa" StaticText
+    t =    79.83s                 Computed hit point {-1, -1} after scrolling to visible
+    t =    79.83s                 Failed: Not hittable: StaticText, {{32.0, 179.8}, {107.7, 20.3}}, label: 'Cómo te avisa'
+    t =    79.84s     Requesting snapshot of accessibility hierarchy for app with pid 21257
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:147: error: -[AvisosUITests.AvisosUITests test4_Notificacion] : Failed to not hittable: StaticText, {{32.0, 179.8}, {107.7, 20.3}}, label: 'Cómo te avisa'
+    t =    81.06s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test4_Notificacion]' failed (81.448 seconds).
+Test Case '-[AvisosUITests.AvisosUITests test5_Borrar]' started.
+    t =     0.00s Start Test at 2026-12-26 01:00:37.543
+    t =     0.12s Set Up
+    t =     0.12s     Open es.avisosdevoz.k7m2x9q4
+    t =     0.12s         Launch es.avisosdevoz.k7m2x9q4
+    t =     0.12s             Terminate es.avisosdevoz.k7m2x9q4:21257
+2026-12-26 01:00:39.643 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 01:00:39.666 xcodebuild[8553:30158] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     3.39s             Setting up automation session
+    t =     5.46s             Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =     7.76s     Waiting 30.0s for Any (First Match) to exist
+    t =     8.81s         Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =     8.81s             Checking existence of `Any (First Match)`
+    t =    23.92s     Swipe left Any (First Match)
+    t =    23.92s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    23.96s         Find the Any (First Match)
+    t =    24.51s         Check for interrupting elements affecting "14:00, Ir a comprar" Button
+    t =    24.96s         Synthesize event
+    t =    25.67s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    26.59s     Tap "Borrar" Button
+    t =    26.59s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    26.59s         Find the "Borrar" Button
+    t =    27.51s         Check for interrupting elements affecting "trash" Button
+    t =    27.68s         Synthesize event
+    t =    28.10s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    28.15s     Waiting 15.0s for Any (First Match) to exist
+    t =    29.16s         Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    29.18s             Checking existence of `Any (First Match)`
+CAPTURA 16-borrado
+    t =    29.64s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test5_Borrar]' passed (30.079 seconds).
+Test Suite 'AvisosUITests' failed at 2026-12-26 01:01:07.620.
+	 Executed 5 tests, with 3 failures (0 unexpected) in 428.131 (428.143) seconds
+Test Suite 'AvisosUITests.xctest' failed at 2026-12-26 01:01:07.621.
+	 Executed 5 tests, with 3 failures (0 unexpected) in 428.131 (428.144) seconds
+Test Suite 'All tests' failed at 2026-12-26 01:01:07.622.
+	 Executed 5 tests, with 3 failures (0 unexpected) in 428.131 (428.148) seconds
+2026-12-26 01:02:03.775 xcodebuild[8553:30158] [MT] IDETestOperationsObserverDebug: 564.234 elapsed -- Testing started completed.
+2026-12-26 01:02:03.781 xcodebuild[8553:30158] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 01:02:03.782 xcodebuild[8553:30158] [MT] IDETestOperationsObserverDebug: 564.234 sec, +564.234 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iphone-app/iphone-app/build/Logs/Test/Test-Avisos-2026.12.26_00-52-33-+0000.xcresult
+
+Failing tests:
+	AvisosUITests.test2_AlarmaConElMovilDesbloqueado()
+	AvisosUITests.test3_AlarmaConElMovilBloqueado()
+	AvisosUITests.test4_Notificacion()
+
+** TEST EXECUTE FAILED **
+
+Testing started

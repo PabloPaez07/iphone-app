@@ -1,0 +1,714 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination id=B2A2D58D-0174-4DBC-8F15-8E1AB07308C2 -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:B2A2D58D-0174-4DBC-8F15-8E1AB07308C2, OS:26.5, name:Prueba }
+{ platform:iOS Simulator, arch:x86_64, id:B2A2D58D-0174-4DBC-8F15-8E1AB07308C2, OS:26.5, name:Prueba }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'AvisosUITests' in project 'Avisos'
+        ➜ Explicit dependency on target 'Avisos' in project 'Avisos'
+    Target 'Avisos' in project 'Avisos' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 32a2dfd7e948cb01785173df7d4fbde9
+Build description path: /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/XCBuildData/32a2dfd7e948cb01785173df7d4fbde9.xcbuilddata
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Products
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos-6ccc1706a84d8c6d6711352146365738-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos-6ccc1706a84d8c6d6711352146365738-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/iphone-app/iphone-app/Avisos.xcodeproj
+    builtin-create-build-directory /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/empty-AvisosUITests.plist (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/empty-AvisosUITests.plist
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_const_extract_protocols.json (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftConstValuesFileList (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.LinkFileList (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-OutputFileMap.json (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyStaticMetadataFileList (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyMetadataFileList (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-project-headers.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-own-target-headers.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-generated-files.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-target-headers.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-non-framework-target-headers.hmap (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_const_extract_protocols.json (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftConstValuesFileList (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.LinkFileList (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-OutputFileMap.json (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyStaticMetadataFileList (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyMetadataFileList (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-project-headers.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-own-target-headers.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-generated-files.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-target-headers.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-non-framework-target-headers.hmap (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibPath-normal-arm64.txt (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibInstallName-normal-arm64.txt (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    write-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /bin/mkdir -p /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest
+
+MkDir /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /bin/mkdir -p /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app
+
+Ld /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/__preview.dylib normal (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -install_name @rpath/Avisos.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_dependency_info.dat -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/__preview.dylib
+
+MkDir /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/unthinned (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /bin/mkdir -p /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /bin/mkdir -p /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets --compile /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region es --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier es.avisosdevoz.k7m2x9q4 --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets --compile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone16,1 --filter-for-device-os-version 26.5 --development-region es --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Avisos normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Avisos -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/DeveloperToolsSupport-8TEN9NUS1HJZ7PD5BJ2FZ675Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ptrcheck-3HAVWO14KUB0F1BX7ZS3LXOY7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_stddef-1P828IQHRQMHJCOLR53E4TVTL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_float-UAHK4NH458I5L0M2E52ID9GU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_stdbool-AVUF3TOLWDW9FBQ1DA4S4H431.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ActivityKit-EACEJ54H9SUUS5408NQSUQY8E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/SwiftShims-8J6XKMHSUVUEPKEHOJ4G97DWR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_SwiftConcurrencyShims-3013STQW8L9GE5SORVLHY1QBV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ptrauth-ECAV0MKCKYZKITRDEITMBER0K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_AvailabilityInternal-8JI5ICY7VQTDUKOF5G30L72VA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_stdarg-AYOL418PHQY98Q6Q3HVBMB57P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_DarwinFoundation1-7WZSRK62QCU4ET9K0SKQFCV4S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_limits-CL0LBER4VEZRWWZ48OOZ58PF9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_DarwinFoundation2-A9QPSZE6CBTXV9D8WGAP4FQWL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ExtensionFoundation-4U73JTMASDWYXCGO1ZGN3T9K7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/sys_types-CK44JEZH8XFNOCAMOJQY25U0C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_stdint-5PCN6FVAUV92GX8YXH04FINRY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_tgmath-DRYUAU3JBEVP5M3BF6BBKYOZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_intrinsics-33YO81FLLHVBRELPLJBABKNPN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_stdatomic-3DL91VFXGRLBA6TJVAQ2UCUFL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_DarwinFoundation3-AZG8SK7X4A14HOO4221KYA7O9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_Builtin_inttypes-9OWN6RQNTINUU2CBV5U2NIFL4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/simd-9R5ZIZPUFZHM9LF5R6BP7KUWF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Darwin-7KXHIG7QL3GQV9AIDV04RO24V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ObjectiveC-6L3FQ3CI66OEWA4W71AMBZJ0A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/MachO-4M4YTPH8C907GOCMA2F1XDI5M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Spatial-7NW6SA0S8572I47VIJZMAP3BA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/os_object-E71MFATJFC88TC4BP0FW7S5DG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/os_workgroup-C2ZRGS6K5TW5F6VUOXXX9VWHX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Dispatch-AXJHDUASDAD15H5OXJNI9WAJD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/XPC-9ZPUV6VF9HZMOILR1EJOONJ93.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/dnssd-40UTN69XX48MALTTSYV14W7YC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreFoundation-N5KQUDUTGUZNZHVTCMG9U1K3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/os-BZIYIT039RMHXF9X6CPY9FB2D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CFNetwork-9Y36BYY0USHD4JA2PFITIS5PR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreAudioTypes-1JBOL694EUQJ8FT6G6QEZR681.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreGraphics-72H4LWZ03DILF1XH9NDZB099D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreAudio-8IMF0MBEC1G7MGBMSX6MOBJPT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Security-2TYDGA4ZV651RNUN99TZPZRDA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/ImageIO-5CPP1N02W1V0G7NO7V6ZS5LHU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreText-9RHSP3TZAB0EUAY0NZ627HXM3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Foundation-75AJ5OGR5ZNXLAIS5WUCPAXAB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/UIUtilities-CA40LB2DBTNEBZQEUZJF73CVW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/DataDetection-8RBLSKRND0LSNOS654IPV0D06.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/UniformTypeIdentifiers-6QQ9AHRV7Y0AE7XRY7PDOES0N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Symbols-1SJRCPKI4IL5MLHA83W9BYGCO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Network-9VJIQ0T4UKRMEOA5UBRTYFMLQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Accessibility-CWQOTONEKMA43FT4Q0U18DS2H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreSpotlight-8BY3GY5LR47P0YOBNWBEH4V9Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/OSLog-6Y369O2ETSLXV9NSWRLZKQBVL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AVRouting-3EHG5CTMOC9GTDL1AISYR7SWM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreTransferable-ANSIQX5AN3CA149M5HIKP9Y8U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreMIDI-98O38BWVOHHFUSU3DZVKDTTKG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/FileProvider-8EGMNQVQTE4B9N8FUY9T8MOE7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AppIntents-CMAGFVOUI7TG345W4BUWAUFQE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AlarmKit-C906P1WUUMMVPEQBNA8QHFNJH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AudioToolbox-7RB355FZTPSBH18K1SFTK89A3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/RelevanceKit-16YJC9SCI9XIVZA2EG92LS4S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/UserNotifications-22ZEB267OZCP6DESEP5LA5MEL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/IOSurface-8YXWN8IMEWYR6ZF5EDQHCLV1H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/_LocationEssentials-982VXMFMUFVEIEQ72ME1IHTHL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/OpenGLES-585N6OZPOPBSKOFH4ENRBB856.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Metal-4NUQT6TYWMK8B3LEUXURF8QIQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreLocation-CMZ6H7GJSDZ3FLONZEG39KNDS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreData-3WU53YY9VTD6L71YDOSMVNCM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreVideo-BN9AX2RRFCOZEQ0FGRKKUMQR6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreImage-99W3PE1SF669PTUWWJYUXNBR2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/QuartzCore-3K4W6K09S0MX8Y3D6N82WX332.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/CoreMedia-5VRYKDP43WBYGN6PDB2P65Y08.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/SwiftUICore-BMEDC2MCVLMNQF4LLQYR4RA5J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/UIKit-D1OQPOOB7CBGH9BR7035L7QXY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/MediaToolbox-4Y2WI3NWSZYBMNAZN82RKLHQT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AVFAudio-E7WV0ZFXWRBJ85JJIRM7IF52L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/AVFoundation-AQ01MKVYX91GW8OCAQZS87D4Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/SwiftUI-87FEXNACNB6REMFX3EW44D5A5.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Avisos (in target 'Avisos' from project 'Avisos')
+
+EmitSwiftModule normal arm64 (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 Compiling\ Components.swift,\ EditReminderView.swift,\ HomeView.swift,\ NewReminderView.swift,\ SettingsView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/Components.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/EditReminderView.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/HomeView.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/NewReminderView.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/SettingsView.swift /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Avisos' from project 'Avisos')
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/Components.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/EditReminderView.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/HomeView.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/NewReminderView.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Vistas/SettingsView.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 Compiling\ AvisosApp.swift,\ Fechas.swift,\ Preferences.swift,\ ReminderStore.swift,\ VoiceReminder.swift,\ AlertSound.swift,\ VoicePlayer.swift /Users/runner/work/iphone-app/iphone-app/Avisos/AvisosApp.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/Fechas.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/Preferences.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/ReminderStore.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/VoiceReminder.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/AlertSound.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/VoicePlayer.swift (in target 'Avisos' from project 'Avisos')
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/AvisosApp.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/Fechas.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/Preferences.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/ReminderStore.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Modelo/VoiceReminder.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/AlertSound.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/VoicePlayer.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Avisos (in target 'Avisos' from project 'Avisos')
+
+SwiftDriver\ Compilation\ Requirements Avisos normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Avisos -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Components.swift, EditReminderView.swift, HomeView.swift, NewReminderView.swift, SettingsView.swift, GeneratedAssetSymbols.swift (in target 'Avisos' from project 'Avisos')
+
+SwiftCompile normal arm64 Compiling\ VoiceRecorder.swift,\ AlarmScheduler.swift,\ AlertCenter.swift,\ AppExpiry.swift,\ NotificationScheduler.swift,\ RecordShortcut.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/VoiceRecorder.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AlarmScheduler.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AlertCenter.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AppExpiry.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/NotificationScheduler.swift /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/RecordShortcut.swift (in target 'Avisos' from project 'Avisos')
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Audio/VoiceRecorder.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AlarmScheduler.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AlertCenter.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/AppExpiry.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/NotificationScheduler.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Avisos/Avisar/RecordShortcut.swift (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/Avisos-Swift.h /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-Swift.h (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-Swift.h -o /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/Avisos-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling AvisosApp.swift, Fechas.swift, Preferences.swift, ReminderStore.swift, VoiceReminder.swift, AlertSound.swift, VoicePlayer.swift (in target 'Avisos' from project 'Avisos')
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftdoc (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftdoc /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.abi.json (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.abi.json /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftsourceinfo (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftsourceinfo /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver AvisosUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AvisosUITests -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-ALQ5VHLTFK2I19ZSXANB9543Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-CHEES43XR5HS1NKYZ0SK6P205.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-OJV2EMSYIMJM.swiftmodule
+
+SwiftDriverJobDiscovery normal arm64 Compiling VoiceRecorder.swift, AlarmScheduler.swift, AlertCenter.swift, AppExpiry.swift, NotificationScheduler.swift, RecordShortcut.swift (in target 'Avisos' from project 'Avisos')
+
+SwiftDriver\ Compilation Avisos normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Avisos -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos.debug.dylib normal (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.LinkFileList -install_name @rpath/Avisos.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.swiftmodule @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos.debug.dylib
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-29IH7GJV0B5QO.swiftmodule
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ AvisosUITests (in target 'AvisosUITests' from project 'Avisos')
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftCompile normal arm64 Compiling\ AvisosUITests.swift /Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift (in target 'AvisosUITests' from project 'Avisos')
+
+SwiftCompile normal arm64 /Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for AvisosUITests (in target 'AvisosUITests' from project 'Avisos')
+
+SwiftDriver\ Compilation\ Requirements AvisosUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AvisosUITests -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+ConstructStubExecutorLinkFileList /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-ExecutorLinkFileList-normal-arm64.txt (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    construct-stub-executor-link-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Avisos' from project 'Avisos')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources/AvisosUITests-Swift.h /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-Swift.h (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-Swift.h -o /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources/AvisosUITests-Swift.h
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftdoc (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftdoc /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.abi.json (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.abi.json /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftsourceinfo (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftsourceinfo /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Ld /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos normal (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos.debug.dylib -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos
+
+SwiftDriverJobDiscovery normal arm64 Compiling AvisosUITests.swift (in target 'AvisosUITests' from project 'Avisos')
+
+SwiftDriver\ Compilation AvisosUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AvisosUITests -Onone @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/iphone-app/iphone-app/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/iphone-app/iphone-app/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/iphone-app/iphone-app/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-generated-files.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests-project-headers.hmap -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-Swift.h -working-directory /Users/runner/work/iphone-app/iphone-app -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /Users/runner/work/iphone-app/iphone-app/Avisos/Assets.xcassets (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-linkAssetCatalog --thinned /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app --plist-output /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/AppIcon76x76@2x~ipad.png (in target 'Avisos' from project 'Avisos')
+note: Emplaced /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/AppIcon60x60@2x.png (in target 'Avisos' from project 'Avisos')
+note: Emplaced /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Assets.car (in target 'Avisos' from project 'Avisos')
+
+ProcessInfoPlistFile /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Info.plist /Users/runner/work/iphone-app/iphone-app/Config/Info.plist (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-infoPlistUtility /Users/runner/work/iphone-app/iphone-app/Config/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/assetcatalog_generated_info.plist -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4NvvWx/Metal.xctoolchain --module-name Avisos --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier es.avisosdevoz.k7m2x9q4 --output /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos --dependency-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos_dependency_info.dat --stringsdata-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftFileList --metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Objects-normal/arm64/Avisos.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-26 00:51:45.146 appintentsmetadataprocessor[8104:29087] Starting appintentsmetadataprocessor export
+2026-12-26 00:51:45.381 appintentsmetadataprocessor[8104:29087] Writing Metadata.appintents
+2026-12-26 00:51:45.381 appintentsmetadataprocessor[8104:29087] Metadata root: /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Metadata.appintents
+
+CopySwiftLibs /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Avisos.debug.dylib --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Frameworks --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/PlugIns --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/SystemExtensions --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4NvvWx/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Info.plist --temp-dir-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/ssu --bundle-id es.avisosdevoz.k7m2x9q4 --product-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app --extracted-metadata-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Metadata.appintents --metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/Avisos.DependencyMetadataFileList --source-file /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Info.plist --archive-ssu-assets
+2026-12-26 00:51:45.585 appintentsnltrainingprocessor[8153:29195] Parsing options for appintentsnltrainingprocessor
+2026-12-26 00:51:45.588 appintentsnltrainingprocessor[8153:29195] Starting AppIntents SSU YAML Generation
+2026-12-26 00:51:45.758 appintentsnltrainingprocessor[8153:29195] Training 'Graba un aviso en ${+applicationName}' for es
+2026-12-26 00:51:45.759 appintentsnltrainingprocessor[8153:29195] Training Negative Phrases '' for es
+2026-12-26 00:51:45.759 appintentsnltrainingprocessor[8153:29195] Application name 'Avisos' for es
+2026-12-26 00:51:45.798 appintentsnltrainingprocessor[8153:29195] Generated AppIntents SSU YAML files in file:///Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/Avisos.build/ssu/
+2026-12-26 00:51:45.799 appintentsnltrainingprocessor[8153:29195] Copied AppIntents SSU YAML files to file:///Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Metadata.appintents/
+Archiving all locales.
+[------------------------------------------------------------] 0% archiving es[🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢] 100% archived es[🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢🁢] 100% archived 1 locales/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Metadata.appintents/nlu
+/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app/Metadata.appintents/nlu/509d5ba9131fa130f49f525aaf40ce2a.version
+
+
+RegisterExecutionPolicyException /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-RegisterExecutionPolicyException /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app
+
+Validate /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-validationUtility /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app (in target 'Avisos' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /usr/bin/touch -c /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/Avisos.app
+
+ProcessInfoPlistFile /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Info.plist /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/empty-AvisosUITests.plist (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-infoPlistUtility /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/empty-AvisosUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Info.plist
+
+Ld /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/AvisosUITests normal (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.swiftmodule @/Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/AvisosUITests
+
+ExtractAppIntentsMetadata (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4NvvWx/Metal.xctoolchain --module-name AvisosUITests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier es.avisosdevoz.k7m2x9q4.pruebas --output /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/AvisosUITests --dependency-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests_dependency_info.dat --stringsdata-file /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftFileList --metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/Objects-normal/arm64/AvisosUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-26 00:51:55.395 appintentsmetadataprocessor[8541:30077] Starting appintentsmetadataprocessor export
+2026-12-26 00:51:55.402 appintentsmetadataprocessor[8541:30077] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/AvisosUITests --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Frameworks --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/PlugIns --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.4NvvWx/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Info.plist --temp-dir-path /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/ssu --bundle-id es.avisosdevoz.k7m2x9q4.pruebas --product-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest --extracted-metadata-path /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/iphone-app/iphone-app/build/Build/Intermediates.noindex/Avisos.build/Debug-iphonesimulator/AvisosUITests.build/AvisosUITests.DependencyMetadataFileList --source-file /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Info.plist --archive-ssu-assets
+2026-12-26 00:51:55.441 appintentsnltrainingprocessor[8542:30078] Parsing options for appintentsnltrainingprocessor
+2026-12-26 00:51:55.442 appintentsnltrainingprocessor[8542:30078] Starting AppIntents SSU YAML Generation
+2026-12-26 00:51:55.442 appintentsnltrainingprocessor[8542:30078] No AppShortcuts found - Skipping.
+
+CopyAndPreserveArchs /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/AvisosUITests-Runner (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/AvisosUITests-Runner -extract arm64
+
+MkDir /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /bin/mkdir -p /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app
+
+CopyPlistFile /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME AvisosUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER es.avisosdevoz.k7m2x9q4.pruebas.xctrunner --macro-expansion TESTPRODUCTNAME AvisosUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER es.avisosdevoz.k7m2x9q4.pruebas --copy-value UIDeviceFamily /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest/Info.plist --outdir /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    builtin-RegisterExecutionPolicyException /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest
+
+Touch /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest (in target 'AvisosUITests' from project 'Avisos')
+    cd /Users/runner/work/iphone-app/iphone-app
+    /usr/bin/touch -c /Users/runner/work/iphone-app/iphone-app/build/Build/Products/Debug-iphonesimulator/AvisosUITests-Runner.app/PlugIns/AvisosUITests.xctest
+
+** TEST BUILD SUCCEEDED **
+

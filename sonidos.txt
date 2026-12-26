@@ -1,0 +1,34 @@
+File:           /Users/runner/Library/Developer/CoreSimulator/Devices/B2A2D58D-0174-4DBC-8F15-8E1AB07308C2/data/Containers/Data/Application/E46366DB-C25A-4ACA-9421-47FAA46F8E7A/Library/Sounds/aviso-971C2B55-AA54-49FB-9597-4B3C3A29706B.caf
+File type ID:   caff
+Num Tracks:     1
+----
+Data format:     1 ch,  44100 Hz, Int16
+                no channel layout.
+estimated duration: 22.174966 sec
+audio bytes: 1955832
+audio packets: 977916
+bit rate: 705600 bits per second
+packet size upper bound: 2
+maximum packet size: 2
+audio data file offset: 4096
+optimized
+audio 977916 valid frames + 0 priming + 0 remainder = 977916
+source bit depth: I16
+----
+File:           /Users/runner/Library/Developer/CoreSimulator/Devices/B2A2D58D-0174-4DBC-8F15-8E1AB07308C2/data/Containers/Data/Application/E46366DB-C25A-4ACA-9421-47FAA46F8E7A/Library/Sounds/aviso-D83FDA2B-23E3-4844-A589-C7FBDE4AE547.caf
+File type ID:   caff
+Num Tracks:     1
+----
+Data format:     1 ch,  44100 Hz, Int16
+                no channel layout.
+estimated duration: 22.174966 sec
+audio bytes: 1955832
+audio packets: 977916
+bit rate: 705600 bits per second
+packet size upper bound: 2
+maximum packet size: 2
+audio data file offset: 4096
+optimized
+audio 977916 valid frames + 0 priming + 0 remainder = 977916
+source bit depth: I16
+----
