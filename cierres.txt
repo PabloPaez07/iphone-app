@@ -1,0 +1,17 @@
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022607.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022505.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022507.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022646.ips
+/Users/runner/Library/Logs/DiagnosticReports/AppIntentsLiveEntityService-2026-12-26-022540.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022519.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022355.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022432.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022430.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022545.ips
+/Users/runner/Library/Logs/DiagnosticReports/AppIntentsLiveEntityService-2026-12-26-022333.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-023049.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022346.ips
+/Users/runner/Library/Logs/DiagnosticReports/AppIntentsLiveEntityService-2026-12-26-023016.ips
+/Users/runner/Library/Logs/DiagnosticReports/searchd-2026-12-26-022638.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022543.ips
+/Users/runner/Library/Logs/DiagnosticReports/intelligencetasksd-2026-12-26-022812.ips

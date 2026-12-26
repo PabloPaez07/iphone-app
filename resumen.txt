@@ -1,0 +1,18 @@
+CAPTURA 01-vacia
+CAPTURA permiso-microfono
+PERMISO microfono: Allow
+CAPTURA 02-grabando
+CAPTURA 03-formulario
+CAPTURA 04-hora
+PERMISO selectores de fecha: 2, true
+CAPTURA permiso-alarmas
+PERMISO alarmas: Allow
+PERMISO notificaciones: no lo ha pedido
+CAPTURA 05-lista
+CAPTURA 06-editar
+CAPTURA 07-lista-manana
+Test Case '-[AvisosUITests.AvisosUITests test1_FlujoCompleto]' passed (142.051 seconds).
+NOTIFICACION con la app cerrada: true
+CAPTURA 22-tras-tocar-notificacion
+NOTIFICACION abre la app: true, reproduciendo: true
+Test Case '-[AvisosUITests.AvisosUITests test7_TocarLaNotificacion]' passed (52.042 seconds).

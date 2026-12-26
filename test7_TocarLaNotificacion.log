@@ -1,0 +1,99 @@
+Command line invocation:
+    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination id=655C0707-A33D-41DD-B2BB-185647B7D19A -derivedDataPath build "-only-testing:AvisosUITests/AvisosUITests/test7_TocarLaNotificacion"
+
+2026-12-26 02:28:13.508204+0000 AvisosUITests-Runner[11057:41075] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-26 02:28:25.095.
+Test Suite 'AvisosUITests.xctest' started at 2026-12-26 02:28:25.096.
+Test Suite 'AvisosUITests' started at 2026-12-26 02:28:25.096.
+Test Case '-[AvisosUITests.AvisosUITests test7_TocarLaNotificacion]' started.
+    t =     0.00s Start Test at 2026-12-26 02:28:25.103
+    t =     0.28s Set Up
+    t =     0.28s Open es.avisosdevoz.k7m2x9q4
+    t =     0.28s     Launch es.avisosdevoz.k7m2x9q4
+2026-12-26 02:28:29.075 xcodebuild[10870:40286] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-26 02:28:29.075 xcodebuild[10870:40286] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[11057]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.fVQSl1/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107788310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.fVQSl1/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1077dc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     8.83s         Setting up automation session
+    t =    15.32s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    18.92s Waiting 30.0s for "Ajustes" Button to exist
+    t =    19.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Ajustes" Button`
+    t =    19.97s         Checking existence of `"Ajustes" Button`
+    t =    20.59s Tap "Ajustes" Button
+    t =    20.59s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    20.59s     Find the "Ajustes" Button
+    t =    20.64s     Check for interrupting elements affecting "gearshape" Button
+    t =    20.73s     Synthesize event
+    t =    21.09s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    22.32s Waiting 20.0s for Button (First Match) to exist
+    t =    23.38s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    23.38s         Checking existence of `Button (First Match)`
+    t =    25.77s Tap Button (First Match)
+    t =    25.77s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    25.78s     Find the Button (First Match)
+    t =    26.11s     Check for interrupting elements affecting "Probar dentro de 10 segundos" Button
+    t =    26.20s     Synthesize event
+    t =    26.54s     Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    28.84s Terminate es.avisosdevoz.k7m2x9q4:11309
+    t =    29.86s Waiting 90.0s for Any (First Match) to exist
+    t =    30.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.92s         Checking existence of `Any (First Match)`
+    t =    31.48s         Capturing element debug description
+    t =    31.89s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.89s         Checking existence of `Any (First Match)`
+    t =    32.03s         Capturing element debug description
+    t =    32.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.88s         Checking existence of `Any (First Match)`
+    t =    33.03s         Capturing element debug description
+    t =    33.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.88s         Checking existence of `Any (First Match)`
+    t =    33.99s         Capturing element debug description
+    t =    34.95s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    34.95s         Checking existence of `Any (First Match)`
+    t =    35.14s         Capturing element debug description
+    t =    35.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.94s         Checking existence of `Any (First Match)`
+    t =    36.14s         Capturing element debug description
+    t =    36.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.88s         Checking existence of `Any (First Match)`
+    t =    37.01s         Capturing element debug description
+    t =    37.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.92s         Checking existence of `Any (First Match)`
+    t =    38.07s         Capturing element debug description
+    t =    38.89s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    38.89s         Checking existence of `Any (First Match)`
+    t =    39.02s         Capturing element debug description
+    t =    39.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    39.87s         Checking existence of `Any (First Match)`
+    t =    40.11s         Capturing element debug description
+    t =    40.90s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    40.91s         Checking existence of `Any (First Match)`
+NOTIFICACION con la app cerrada: true
+    t =    41.05s Tap Any (First Match)
+    t =    41.05s     Wait for com.apple.springboard to idle
+    t =    42.60s     Find the Any (First Match)
+    t =    42.74s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    42.92s     Synthesize event
+    t =    43.25s     Wait for com.apple.springboard to idle
+    t =    44.91s Wait for es.avisosdevoz.k7m2x9q4 to become Running Foreground
+CAPTURA 22-tras-tocar-notificacion
+    t =    47.18s Checking existence of `"Parar" Button`
+NOTIFICACION abre la app: true, reproduciendo: true
+    t =    51.84s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test7_TocarLaNotificacion]' passed (52.042 seconds).
+Test Suite 'AvisosUITests' passed at 2026-12-26 02:29:17.145.
+	 Executed 1 test, with 0 failures (0 unexpected) in 52.042 (52.049) seconds
+Test Suite 'AvisosUITests.xctest' passed at 2026-12-26 02:29:17.147.
+	 Executed 1 test, with 0 failures (0 unexpected) in 52.042 (52.051) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 02:29:17.148.
+	 Executed 1 test, with 0 failures (0 unexpected) in 52.042 (52.053) seconds
+2026-12-26 02:29:17.876 xcodebuild[10870:40286] [MT] IDETestOperationsObserverDebug: 73.706 elapsed -- Testing started completed.
+2026-12-26 02:29:17.876 xcodebuild[10870:40286] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 02:29:17.876 xcodebuild[10870:40286] [MT] IDETestOperationsObserverDebug: 73.706 sec, +73.706 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iphone-app/iphone-app/build/Logs/Test/Test-Avisos-2026.12.26_02-28-00-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
