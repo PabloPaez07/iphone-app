@@ -1,0 +1,133 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -configuration Release -destination id=E547E7BD-38ED-4EFC-B17D-10BDF02F7717 -derivedDataPath build "-only-testing:AvisosUITests/AvisosUITests/test6_EscucharEnLaAlarma"
+
+2026-12-26 02:56:32.589337+0000 AvisosUITests-Runner[28574:87054] [Default] Running tests...
+2026-12-26 02:56:32.915776+0000 AvisosUITests-Runner[28574:87136] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-26 02:56:38.240.
+Test Suite 'AvisosUITests.xctest' started at 2026-12-26 02:56:38.242.
+Test Suite 'AvisosUITests' started at 2026-12-26 02:56:38.244.
+Test Case '-[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma]' started.
+    t =     0.02s Start Test at 2026-12-26 02:56:38.265
+    t =     0.10s Set Up
+    t =     0.15s Open es.avisosdevoz.k7m2x9q4
+    t =     0.16s     Launch es.avisosdevoz.k7m2x9q4
+2026-12-26 02:56:39.068 xcodebuild[27750:84928] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 02:56:39.068 xcodebuild[27750:84928] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-26 02:56:38.501235+0000 AvisosUITests-Runner[28574:87133] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =     9.13s         Setting up automation session
+    t =    13.69s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    17.88s Waiting 30.0s for Any (First Match) to exist
+    t =    18.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.92s         Checking existence of `Any (First Match)`
+    t =    23.16s Terminate es.avisosdevoz.k7m2x9q4:28968
+    t =    24.19s Waiting 90.0s for Button (First Match) to exist
+    t =    25.24s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    25.24s         Checking existence of `Button (First Match)`
+    t =    25.68s         Capturing element debug description
+    t =    26.20s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    26.20s         Checking existence of `Button (First Match)`
+    t =    26.52s         Capturing element debug description
+    t =    27.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    27.25s         Checking existence of `Button (First Match)`
+    t =    27.48s         Capturing element debug description
+    t =    28.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    28.25s         Checking existence of `Button (First Match)`
+    t =    28.61s         Capturing element debug description
+    t =    29.23s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    29.23s         Checking existence of `Button (First Match)`
+    t =    29.48s         Capturing element debug description
+    t =    30.20s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    30.20s         Checking existence of `Button (First Match)`
+    t =    30.92s         Capturing element debug description
+    t =    31.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    31.22s         Checking existence of `Button (First Match)`
+    t =    31.59s         Capturing element debug description
+    t =    32.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    32.23s         Checking existence of `Button (First Match)`
+    t =    32.49s         Capturing element debug description
+    t =    33.23s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    33.23s         Checking existence of `Button (First Match)`
+    t =    33.64s         Capturing element debug description
+    t =    34.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    34.25s         Checking existence of `Button (First Match)`
+    t =    34.75s         Capturing element debug description
+    t =    35.27s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    35.27s         Checking existence of `Button (First Match)`
+    t =    35.61s         Capturing element debug description
+    t =    36.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    36.22s         Checking existence of `Button (First Match)`
+    t =    36.50s         Capturing element debug description
+    t =    37.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    37.23s         Checking existence of `Button (First Match)`
+    t =    37.68s         Capturing element debug description
+    t =    38.28s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    38.28s         Checking existence of `Button (First Match)`
+    t =    38.86s         Capturing element debug description
+    t =    39.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    39.25s         Checking existence of `Button (First Match)`
+    t =    39.73s         Capturing element debug description
+    t =    40.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    40.22s         Checking existence of `Button (First Match)`
+    t =    40.52s         Capturing element debug description
+    t =    41.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    41.22s         Checking existence of `Button (First Match)`
+    t =    41.76s         Capturing element debug description
+    t =    42.21s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    42.22s         Checking existence of `Button (First Match)`
+    t =    42.64s         Capturing element debug description
+    t =    43.23s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    43.23s         Checking existence of `Button (First Match)`
+    t =    43.73s         Capturing element debug description
+    t =    44.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    44.22s         Checking existence of `Button (First Match)`
+    t =    44.75s         Capturing element debug description
+    t =    45.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    45.22s         Checking existence of `Button (First Match)`
+    t =    45.63s         Capturing element debug description
+    t =    46.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    46.23s         Checking existence of `Button (First Match)`
+ALARMA con la app cerrada: true
+CAPTURA 20-alarma-app-cerrada
+    t =    56.42s Tap Button (First Match)
+    t =    56.42s     Wait for com.apple.springboard to idle
+    t =    56.43s     Find the Button (First Match)
+    t =    57.71s     Check for interrupting elements affecting "play.fill" Button
+    t =    58.25s     Synthesize event
+    t =    58.64s     Wait for com.apple.springboard to idle
+    t =    58.67s Wait for es.avisosdevoz.k7m2x9q4 to become Running Foreground
+CAPTURA 21-tras-escuchar
+    t =   124.34s Checking existence of `"Parar" Button`
+    t =   184.35s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   185.37s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   186.38s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   187.41s Checking existence of `"Parar" Button` (retry 1)
+    t =   187.41s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   188.42s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   189.44s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   190.47s Checking existence of `"Parar" Button` (retry 2)
+    t =   190.48s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   191.50s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+    t =   192.52s     Requesting snapshot of accessibility hierarchy for app with pid 30235
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:193: error: -[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma] : Failed to get matching snapshots: Error getting main window kAXErrorServerNotFound
+    t =   195.22s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma]' failed (203.067 seconds).
+Test Suite 'AvisosUITests' failed at 2026-12-26 03:00:01.330.
+	 Executed 1 test, with 1 failure (0 unexpected) in 203.067 (203.086) seconds
+Test Suite 'AvisosUITests.xctest' failed at 2026-12-26 03:00:01.331.
+	 Executed 1 test, with 1 failure (0 unexpected) in 203.067 (203.089) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 03:00:01.332.
+	 Executed 1 test, with 1 failure (0 unexpected) in 203.067 (203.092) seconds
+2026-12-26 03:02:22.180 xcodebuild[27750:84928] [MT] IDETestOperationsObserverDebug: 355.753 elapsed -- Testing started completed.
+2026-12-26 03:02:22.180 xcodebuild[27750:84928] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 03:02:22.180 xcodebuild[27750:84928] [MT] IDETestOperationsObserverDebug: 355.753 sec, +355.753 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iphone-app/iphone-app/build/Logs/Test/Test-Avisos-2026.12.26_02-56-24-+0000.xcresult
+
+Failing tests:
+	AvisosUITests.test6_EscucharEnLaAlarma()
+
+** TEST EXECUTE FAILED **
+
+Testing started

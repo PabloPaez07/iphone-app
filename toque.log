@@ -1,0 +1,395 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-26 02:57:38.528 Df SpringBoard[10043:8222] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Initialized with connection: 0x600000fb5aa0.
+2026-12-26 02:57:38.528 Df SpringBoard[10043:8222] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:30235] Registered new scene: <FBUIApplicationWorkspaceScene: 0x6000037e8780; (FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default> (fromRemnant = 0)
+2026-12-26 02:57:38.529 Df SpringBoard[10043:8222] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default][1] Scene activated.
+2026-12-26 02:57:38.529 Df SpringBoard[10043:15df2] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:30235] Workspace interruption policy did change: reconnect
+2026-12-26 02:57:38.530 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<es.avisosdevoz.k7m2x9q4((null))>:30235] from originator [osservice<com.apple.SpringBoard>:10043] with description <RBSAssertionDescriptor| "com.apple.frontboard.after-life.interrupted" ID:10048-10043-2951 target:30235 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"AfterLife-Interrupted" sourceEnvironment:"(null)">
+	]>
+2026-12-26 02:57:38.530 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Assertion 10048-10043-2951 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) will be created as inactive as originator process has not exited
+2026-12-26 02:57:38.531 Df SpringBoard[10043:8222] [com.apple.UIKit:KBProxyForwarding] <StateMachine:0x60000191e800> Created with presentation environment: <0x600000fe1620:<_UISceneKeyboardProxyLayerForwardingPresentationScene: 0x600000fe1620> Tracking scene: <FBScene: 0x600003e9f500; FBSceneManager:sceneID:es.avisosdevoz.k7m2x9q4-default>>
+2026-12-26 02:57:38.534 Df SpringBoard[10043:8222] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Sending action(s) in update: <UILinkConnectionAction: 0x274d0000>
+2026-12-26 02:57:38.537 Df SpringBoard[10043:1647a] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Scene lifecycle state did change: Background
+2026-12-26 02:57:38.537 Df SpringBoard[10043:1647a] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Scene state did change: BG-Active[40].
+2026-12-26 02:57:38.540 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] Application process state changed for es.avisosdevoz.k7m2x9q4: <SBApplicationProcessState: 0x6000004fbf00; pid: 30235; taskState: Running; visibility: Background>
+2026-12-26 02:57:38.540 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<es.avisosdevoz.k7m2x9q4((null))>:30235] from originator [osservice<com.apple.SpringBoard>:10043] with description <RBSAssertionDescriptor| "FBWorkspace (BG-Active[40])" ID:10048-10043-2952 target:30235 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"SuspendableLPRunReason-Suspend" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"SuspendableRole-NonUI" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"SuspendableJetsamPriority-Active" sourceEnvironment:"(null)">
+	]>
+2026-12-26 02:57:38.541 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] Assertion 10048-10043-2952 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) will be created as active
+2026-12-26 02:57:38.541 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024ec80-com.apple.SpringBoard.SceneWorkspace.PrototypeTools] client did connect with handshake: <FBSceneClientHandshake:0x6000004f64a0; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.542 Df SpringBoard[10043:1647a] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:30235] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:57:38.542 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024d980-com.apple.SpringBoard.SceneWorkspace.DruidUI] client did connect with handshake: <FBSceneClientHandshake:0x600000544900; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.542 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000243c00-com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI] client did connect with handshake: <FBSceneClientHandshake:0x600000544900; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.543 Df SpringBoard[10043:1647a] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Sending scene action [Logical Activate][0xecc] to process 0x11c571460 (watchdog: 19.06s)
+2026-12-26 02:57:38.543 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024ef40-com.apple.SpringBoard.SceneWorkspace.SiriHUD] client did connect with handshake: <FBSceneClientHandshake:0x6000004f5d00; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.543 Df SpringBoard[10043:1647a] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Sending scene create.
+2026-12-26 02:57:38.543 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024ea00-com.apple.SpringBoard.SceneWorkspace.AudioHUD] client did connect with handshake: <FBSceneClientHandshake:0x6000004f5d00; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.543 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e800-com.apple.SpringBoard.SceneWorkspace.PerfPowerHUD] client did connect with handshake: <FBSceneClientHandshake:0x6000004f5d00; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.544 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x6000002432a0-com.apple.SpringBoard.SceneWorkspace.InputUI] client did connect with handshake: <FBSceneClientHandshake:0x600000518a20; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.544 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024ede0-com.apple.SpringBoard.SceneWorkspace.GlitchHUD] client did connect with handshake: <FBSceneClientHandshake:0x6000004f58e0; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.544 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x6000002527e0-com.apple.SpringBoard.SceneWorkspace.AssistiveTouchUI] client did connect with handshake: <FBSceneClientHandshake:0x600000518440; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.544 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000243260-com.apple.SpringBoard.SceneWorkspace.OverlayUI] client did connect with handshake: <FBSceneClientHandshake:0x6000004f6620; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.545 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000252920-com.apple.SpringBoard.SceneWorkspace.VoiceControlUI] client did connect with handshake: <FBSceneClientHandshake:0x600000518de0; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.545 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e520-com.apple.SpringBoard.SceneWorkspace.EyedropperUI] client did connect with handshake: <FBSceneClientHandshake:0x6000004f6640; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.546 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e0a0-com.apple.SpringBoard.SceneWorkspace.InternalPerfPowerHUD] client did connect with handshake: <FBSceneClientHandshake:0x600000518e60; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.546 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e080-com.apple.SpringBoard.SceneWorkspace.Moments] client did connect with handshake: <FBSceneClientHandshake:0x6000004f4740; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.547 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000252040-com.apple.SpringBoard.SceneWorkspace.AccessibilityUIServerUI] client did connect with handshake: <FBSceneClientHandshake:0x600000544a00; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.547 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000243d80-com.apple.SpringBoard.SceneWorkspace.LiveTranscriptionUI] client did connect with handshake: <FBSceneClientHandshake:0x6000004f6500; [app<es.avisosdevoz.k7m2x9q4((null))>:30235] remnants=0>
+2026-12-26 02:57:38.547 Df Avisos[30235:164ff] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-26 02:57:38.550 Df Avisos[30235:164ff] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-26 02:57:38.557 Df Avisos[30235:164ff] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-26 02:57:38.558 Df Avisos[30235:164ff] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-26 02:57:38.558 Df Avisos[30235:164ff] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-26 02:57:38.567 Df Avisos[30235:164f9] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1013091b0> for initial
+2026-12-26 02:57:38.567 Df Avisos[30235:164f9] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1013091b0> for CADisplay KVO
+2026-12-26 02:57:38.569 Df runningboardd[10048:16464] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:38.570 Df SpringBoard[10043:1647a] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:38.590 Df Avisos[30235:164f9] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-26 02:57:38.592 Df Avisos[30235:164f9] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-26 02:57:38.669 Df mediaremoted[10052:16449] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:38.671 Df mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:38.686 Df locationd[10070:15413] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:38.697 Df testmanagerd[22874:164e5] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:39.371 Df Avisos[30235:164fe] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-26 02:57:39.570 Df SpringBoard[10043:15df2] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:30235] Dropping launch assertion.
+2026-12-26 02:57:39.571 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Invalidating assertion 10048-10043-2947 (target:app<es.avisosdevoz.k7m2x9q4((null))>) from originator [osservice<com.apple.SpringBoard>:10043]
+2026-12-26 02:57:40.019 Df runningboardd[10048:161c7] [com.apple.runningboard:assertion] Removed last relative-start-date-defining assertion for process app<es.avisosdevoz.k7m2x9q4((null))>
+2026-12-26 02:57:40.019 Df runningboardd[10048:161c7] [com.apple.runningboard:ttl] Activating delayed assertion 10048-30235-2950 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235])
+2026-12-26 02:57:40.020 Df runningboardd[10048:16464] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:40.021 Df runningboardd[10048:161c7] [com.apple.runningboard:ttl] Attempting to rename power assertion 65535 for target app<es.avisosdevoz.k7m2x9q4((null))> to app<es.avisosdevoz.k7m2x9q4((null))>10048-30235-2950:Shared Background Assertion 0 for es.avisosdevoz.k7m2x9q4(FinishTask)
+2026-12-26 02:57:40.021 Df runningboardd[10048:15355] [com.apple.DynamicPrefetching:default] end_scenario: Called with bundleid "es.avisosdevoz.k7m2x9q4" scenario "Launch"
+2026-12-26 02:57:40.023 Df SpringBoard[10043:164d3] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:40.070 Df SpringBoard[10043:8222] [com.apple.SpringBoard:StatusBarish] Verify background audio activity for es.avisosdevoz.k7m2x9q4, Recording: 0
+2026-12-26 02:57:40.117 Df locationd[10070:164d6] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:40.130 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:40.130 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:40.131 Df mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:41.833 Df Avisos[30235:164fe] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170a280>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1702 (elapsed = 3), _expireHandler: (null)
+2026-12-26 02:57:41.833 Df Avisos[30235:164fe] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002102ee0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170a280>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1702 (elapsed = 3))
+2026-12-26 02:57:41.834 Df Avisos[30235:164fe] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002102ee0> for task identifier: 1
+2026-12-26 02:57:42.092 Df runningboardd[10048:16465] [com.apple.runningboard:ttl] Invalidating assertion 10048-30235-2950 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:42.203 Df runningboardd[10048:15355] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:42.205 Df SpringBoard[10043:15df2] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:42.357 Df locationd[10070:164d6] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:42.357 Df mediaremoted[10052:16449] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:42.358 Df testmanagerd[22874:164e5] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:42.358 Df mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:43.247 A  Avisos[30235:16502] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-26 02:57:43.414 Df Avisos[30235:164f9] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-26 02:57:43.414 Df Avisos[30235:164f9] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-26 02:57:43.414 Df Avisos[30235:164f9] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-26 02:57:43.415 Df Avisos[30235:164f9] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-26 02:57:43.418 Df Avisos[30235:164f9] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-26 02:57:43.434 Df Avisos[30235:164f9] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Creating a user notification center
+2026-12-26 02:57:43.437 Df Avisos[30235:164f9] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-26 02:57:43.603 Df Avisos[30235:164f9] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-26 02:57:43.604 Df Avisos[30235:164f9] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-26 02:57:43.604 Df Avisos[30235:164f9] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-26 02:57:43.618 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x101122a50] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-26 02:57:43.883 Df Avisos[30235:164f9] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-26 02:57:43.884 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x10130ca30] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-26 02:57:43.886 Df Avisos[30235:164f9] [com.apple.FrontBoard:SceneClient] [(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Received action(s) in scene-create: <UILinkConnectionAction: 0x274d0000>
+2026-12-26 02:57:43.890 Df runningboardd[10048:1530c] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<es.avisosdevoz.k7m2x9q4((null))>:30235] from originator [app<es.avisosdevoz.k7m2x9q4((null))>:30235] with description <RBSAssertionDescriptor| "app_launch_measurement: pageins recording enabled" ID:10048-30235-2953 target:30235 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.pagein-prefetching" name:"LaunchPrefetch" sourceEnvironment:"(null)">
+	]>
+2026-12-26 02:57:43.890 Df runningboardd[10048:1530c] [com.apple.runningboard:ttl] Assertion 10048-30235-2953 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) will be created as active
+2026-12-26 02:57:43.891 Df Avisos[30235:164f9] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
+2026-12-26 02:57:43.891 Df Avisos[30235:16537] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-26 02:57:43.903 Df runningboardd[10048:1530c] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:43.907 Df SpringBoard[10043:164d3] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:43.967 Df locationd[10070:16477] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:43.968 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:43.970 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:43.970 Df mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:44.034 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.036 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.037 Df Avisos[30235:164f9] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002926610>; with scene: <UIWindowScene: 0x10110db80>
+2026-12-26 02:57:44.037 Df Avisos[30235:164f9] [com.apple.BacklightServices:scenes] 0x600000c340f0 setDelegate:<0x600000c348a0 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:es.avisosdevoz.k7m2x9q4-default
+2026-12-26 02:57:44.056 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.056 Df Avisos[30235:164f9] [com.apple.UIKit:EventDeferring] [0x6000029264c0] Initialized with scene: <UIWindowScene: 0x10110db80>; behavior: <_UIEventDeferringBehavior_iOS: 0x60000023e0e0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-26 02:57:44.059 Df Avisos[30235:164f9] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002610c60; process scope; status: none> was:none
+2026-12-26 02:57:44.059 Df Avisos[30235:164f9] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-26 02:57:44.059 Df Avisos[30235:16503] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-26 02:57:44.060 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.061 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.063 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:44.889 Df Avisos[30235:164f9] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968) Scene updated orientation preferences: none -> ( Pu )
+2026-12-26 02:57:45.062 Df Avisos[30235:164f9] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-26 02:57:45.062 Df Avisos[30235:164f9] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10110db80: Window became key in scene: UIWindow: 0x10133fe10; contextId: 0x0: reason: UIWindowScene: 0x10110db80: Window requested to become key in scene: 0x10133fe10
+2026-12-26 02:57:45.062 Df Avisos[30235:164f9] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10110db80; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10133fe10; reason: UIWindowScene: 0x10110db80: Window requested to become key in scene: 0x10133fe10
+2026-12-26 02:57:45.062 Df Avisos[30235:164f9] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x10133fe10; contextId: 0x0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aes.avisosdevoz.k7m2x9q4-default
+2026-12-26 02:57:45.062 Df Avisos[30235:164f9] [com.apple.UIKit:EventDeferring] [0x6000029264c0] Begin local event deferring requested for token: 0x600002608f60; environments: 1; reason: UIWindowScene: 0x10110db80: Begin event deferring in keyboardFocus for window: 0x10133fe10
+2026-12-26 02:57:45.066 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:45.084 Df Avisos[30235:164f9] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:es.avisosdevoz.k7m2x9q4-default  persistentID: 64647F26-917D-474C-A20A-65B0E6721968
+2026-12-26 02:57:45.088 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x1010183f0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-26 02:57:45.095 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x1010183f0] Connection returned listener port: 0x7e23
+2026-12-26 02:57:45.100 I  mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Invalidating assertions for <LNOpenApplicationConnectionOperation: 0x104355b90, identifier: 6EAF48EC-2013-473E-B91B-9E55187885B4>
+2026-12-26 02:57:45.101 I  mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Open App Request ID: 98467F5D-D3E6-4F0C-BB5A-C800EB2BE124 completed with response: <LNConnectionActionResponse: 0x104550a60, listenerEndpoint: <NSXPCListenerEndpoint: 0x104550a90>>
+2026-12-26 02:57:45.101 I  mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Establishing a direct connection to the target process via a listener endpoint
+2026-12-26 02:57:45.113 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] Invalidating assertion 10048-10061-2949 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [osservice<com.apple.mobiletimerd>:10061]
+2026-12-26 02:57:45.113 Df Avisos[30235:164f9] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10110db80> (64647F26-917D-474C-A20A-65B0E6721968)
+2026-12-26 02:57:45.120 Df mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] [Context Setup] Process assertions requested for context setup
+2026-12-26 02:57:45.127 Df runningboardd[10048:1530c] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<es.avisosdevoz.k7m2x9q4((null))>:30235] from originator [osservice<com.apple.mobiletimerd>:10061] with description <RBSAssertionDescriptor| "Setting up LNEmbeddedApplicationConnection with context" ID:10048-10061-2954 target:30235 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.siri" name:"IntentStartupGrant" sourceEnvironment:"(null)">
+	]>
+2026-12-26 02:57:45.127 Df runningboardd[10048:1530c] [com.apple.runningboard:ttl] Assertion 10048-10061-2954 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) will be created as active
+2026-12-26 02:57:45.170 Df runningboardd[10048:16464] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:45.181 I  mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] [Context Setup] Successfully acquired process assertion IntentStartupGrant (pid: 30235)
+2026-12-26 02:57:45.181 Df SpringBoard[10043:164d3] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.181 I  mobiletimerd[10061:15b7f] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] [Context Setup] Updating connection connection context with: <LNConnectionContext: 0x104742fd0, userIdentity: (null), effectiveBundleIdentifier: (null)>
+2026-12-26 02:57:45.185 Df Avisos[30235:16537] [com.apple.xpc:connection] [0x10112d0a0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x1010183f0.peer[10061].0x10112d0a0
+2026-12-26 02:57:45.222 Df runningboardd[10048:161c7] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:45.223 Df SpringBoard[10043:164d1] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.268 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.272 Df testmanagerd[22874:164e5] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.273 Df mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.273 I  mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:45.274 Df locationd[10070:164d6] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.274 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.274 Df locationd[10070:15a44] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.357 Df Avisos[30235:164f9] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-26 02:57:45.850 Df mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:45.916 I  mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:45.992 A  Avisos[30235:164f9] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-26 02:57:46.410 Df Avisos[30235:16501] [com.apple.xpc:connection] [0x1013271b0] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-26 02:57:46.888 Df Avisos[30235:164f9] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-12-26 02:57:47.851 Df Avisos[30235:164f9] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.alarmkitservices
+2026-12-26 02:57:47.851 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x10063f100] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-26 02:57:47.854 Df Avisos[30235:164f9] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-26 02:57:47.891 Df Avisos[30235:16537] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Getting pending notification requests (async)
+2026-12-26 02:57:47.898 Df Avisos[30235:16537] [com.apple.xpc:connection] [0x10063f240] activating connection: mach=true listener=false peer=false name=com.apple.usernotifications.listener
+2026-12-26 02:57:47.905 I  usernotificationsd[10176:15de8] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Client connection accepted
+2026-12-26 02:57:47.919 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Starting entitlement check: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:47.919 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Entitlement check success: matching bundle identifiers
+2026-12-26 02:57:47.919 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Forwarding getPendingNotificationRequests: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:47.921 Df SpringBoard[10043:15df2] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Getting pending notification requests
+2026-12-26 02:57:47.923 Df Avisos[30235:16537] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Got 0 pending notification [ hasCompletionHandler: 1 ]
+2026-12-26 02:57:48.111 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] [Context Setup] Process assertion IntentStartupGrant invalidated
+2026-12-26 02:57:48.112 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] [Context Setup] Finished context setup
+2026-12-26 02:57:48.112 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Invalidating assertion 10048-10061-2954 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [osservice<com.apple.mobiletimerd>:10061]
+2026-12-26 02:57:48.112 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Transitioning from state `Connecting` to state `Connected`
+2026-12-26 02:57:48.137 Df mobiletimerd[10061:164e8] [com.apple.locationd.Core:Client] {"msg":"Requesting new assertion", "messageDictionary":{
+    kCLConnectionMessageAssertionLevelKey = 1;
+    kCLConnectionMessageBundleIdentifierKey = "es.avisosdevoz.k7m2x9q4";
+    kCLConnectionMessageBundlePathKey = "";
+    kCLConnectionMessagePurposeKey = "User is directly engaging with the app by running a Link action";
+}}
+2026-12-26 02:57:48.170 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<es.avisosdevoz.k7m2x9q4((null))>:30235] from originator [osservice<com.apple.mobiletimerd>:10061] with description <RBSAssertionDescriptor| "Application connection" ID:10048-10061-2955 target:30235 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.siri" name:"IntentStartupGrant" sourceEnvironment:"(null)">
+	]>
+2026-12-26 02:57:48.171 Df runningboardd[10048:16464] [com.apple.runningboard:ttl] Assertion 10048-10061-2955 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) will be created as active
+2026-12-26 02:57:48.176 Df runningboardd[10048:161c7] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:48.179 Df SpringBoard[10043:164d1] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.183 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Successfully acquired process assertion (pid: 30235) for <LNPerformActionConnectionOperation: 0x10455c9b0, identifier: 00B599FA-E48A-4D74-B52E-E290073407B9>
+2026-12-26 02:57:48.185 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#Warning #ClientResolution the passed keyPath is not registered. Resolving to #nullCKP", "InputCKP":ies.avisosdevoz.k7m2x9q4:}
+2026-12-26 02:57:48.190 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"computing freshAuthorizationContext", "Client":ies.avisosdevoz.k7m2x9q4:, "BigSwitch":1, "InUseLevel":0}
+2026-12-26 02:57:48.193 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA Marking change", "clientKey":ies.avisosdevoz.k7m2x9q4:, "reason":User is directly engaging with the app by running a Link action, "AssertionLevel":5, "coming":1}
+2026-12-26 02:57:48.193 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA updating AssertionRecord", "ClientKey":ies.avisosdevoz.k7m2x9q4:, "AssertionLevel":0}
+2026-12-26 02:57:48.193 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA AssertionRecord updated", "ClientKey":ies.avisosdevoz.k7m2x9q4:, "AssertionLevel":5}
+2026-12-26 02:57:48.193 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA in-use level changed for client", "ClientKey":ies.avisosdevoz.k7m2x9q4:}
+2026-12-26 02:57:48.193 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"computing freshAuthorizationContext", "Client":ies.avisosdevoz.k7m2x9q4:, "BigSwitch":1, "InUseLevel":5}
+2026-12-26 02:57:48.205 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] Performing `ListenIntent`, operation identifier: 00B599FA-E48A-4D74-B52E-E290073407B9 and parameters:
+(
+    "<LNProperty: 0x104346d10, identifier: alarmID, value: (String) <redacted>>",
+    "<LNProperty: 0x10434f1f0, identifier: reminderID, value: (String) <redacted>>"
+)
+2026-12-26 02:57:48.218 Df mediaremoted[10052:16449] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.220 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Resuming the getConnectionInterface queue
+2026-12-26 02:57:48.225 Df runningboardd[10048:161c7] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:48.226 Df SpringBoard[10043:164d1] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.228 Df mobiletimerd[10061:164ea] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.228 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.231 I  mobiletimerd[10061:164ea] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:48.235 Df testmanagerd[22874:164e5] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.241 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.601 Df Avisos[30235:164f9] [com.apple.AlarmKit:client] Activated connection
+2026-12-26 02:57:48.625 Df mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.659 E  mobiletimerd[10061:164e8] [com.apple.AlarmKitCore:alarmManager] 5B0B6E0C-3C1D-4B57-9B7C-0A7F2E6D9A11:es.avisosdevoz.k7m2x9q4: Alarm does not exist
+2026-12-26 02:57:48.660 Df Avisos[30235:164f9] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Removing 1 pending notification requests with identifiers (
+    "6BAE-2F43"
+)
+2026-12-26 02:57:48.661 I  mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:48.692 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Starting entitlement check: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:48.692 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Entitlement check success: matching bundle identifiers
+2026-12-26 02:57:48.692 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Forwarding removePendingNotificationRequests: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:48.693 Df SpringBoard[10043:15df2] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Removing pending notification requests
+2026-12-26 02:57:48.694 Df Avisos[30235:164f9] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Removing 1 delivered notifications with identifiers (
+    "6BAE-2F43"
+)
+2026-12-26 02:57:48.695 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Starting entitlement check: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:48.695 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Entitlement check success: matching bundle identifiers
+2026-12-26 02:57:48.695 I  usernotificationsd[10176:15cb2] [com.apple.usernotificationsd:Connections] [es.avisosdevoz.k7m2x9q4] Forwarding removeDeliveredNotifications: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:48.695 Df SpringBoard[10043:15df2] [com.apple.UserNotifications:Connections] [es.avisosdevoz.k7m2x9q4] Removing delivered notifications
+2026-12-26 02:57:48.704 Df SpringBoard[10043:164d1] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Scene action [Logical Activate][0xecc] completed with success: 1
+2026-12-26 02:57:48.708 Df Avisos[30235:164f9] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [2A90ACEA-1A97-4499-AEA0-58F6BA26D80A] (reporting strategy default)>
+2026-12-26 02:57:48.708 Df Avisos[30235:164f9] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [EB402BD6-6BBA-4E46-801A-0F12B026CBBE] (reporting strategy default)>
+2026-12-26 02:57:48.708 Df Avisos[30235:164f9] [com.apple.network:activity] Set activity <nw_activity 50:1 [2A90ACEA-1A97-4499-AEA0-58F6BA26D80A] (reporting strategy default)> as the global parent
+2026-12-26 02:57:48.717 Df locationd[10070:16549] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.735 Df Avisos[30235:164f9] [com.apple.xpc:connection] [0x101187ec0] activating connection: mach=true listener=false peer=false name=com.apple.ProgressReporting
+2026-12-26 02:57:48.737 Df Avisos[30235:1655c] [com.apple.xpc:connection] [0x1010182c0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-26 02:57:48.739 Df linkd[10245:15eb8] [com.apple.xpc:connection] [0x106e415b0] invalidated because the client process (pid 12969) either cancelled the connection or exited
+2026-12-26 02:57:48.739 Df linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Incoming connection <NSXPCConnection: 0x107947530> connection from pid 30235 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 02:57:48.739 Df linkd[10245:15eb8] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Invalidated XPC connection from <NSXPCConnection: 0x106e2dfe0> connection from pid 12969 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 02:57:48.741 E  linkd[10245:15c2a] [com.apple.appintents:General] Failed to generate bundleIdentity:
+ -Not a platform binary, checking teamId...
+ -Unable to get teamId from es.avisosdevoz.k7m2x9q4 PID [30235]
+2026-12-26 02:57:48.741 E  linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Rejecting invalid client due to requiresValidBundle: <NSXPCConnection: 0x107947530> connection from pid 30235 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 02:57:48.741 Df linkd[10245:15c2a] [com.apple.xpc:connection] [0x10791ceb0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-26 02:57:48.741 E  linkd[10245:0] (libxpc.dylib) Peer connection was rejected by the listener (xpc_connection_cancel())
+2026-12-26 02:57:48.741 Df linkd[10245:15c2a] [com.apple.xpc:connection] [0x10791ceb0] activating connection: mach=false listener=false peer=true name=com.apple.linkd.autoShortcut.peer[30235].0x10791ceb0
+2026-12-26 02:57:48.742 Df Avisos[30235:16503] [com.apple.xpc:connection] [0x1010182c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-26 02:57:48.742 Df Avisos[30235:1655c] [com.apple.xpc:connection] [0x1010182c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-26 02:57:48.771 Df locationd[10070:15a44] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.808 Df SpringBoard[10043:164d1] [com.apple.FrontBoard:ProcessScene] [0x6000037e8780:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4-default] Scene state did change: XX-None[0].
+2026-12-26 02:57:48.808 Df SpringBoard[10043:164d1] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:30235] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:57:48.809 Df runningboardd[10048:16465] [com.apple.runningboard:ttl] Invalidating assertion 10048-10043-2952 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [osservice<com.apple.SpringBoard>:10043]
+2026-12-26 02:57:48.919 Df runningboardd[10048:16464] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:48.924 Df SpringBoard[10043:164d1] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:48.965 Df Avisos[30235:164f9] [com.apple.network:activity] <nw_activity 50:1 [2A90ACEA-1A97-4499-AEA0-58F6BA26D80A] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 12043ms
+2026-12-26 02:57:48.965 Df Avisos[30235:164f9] [com.apple.network:activity] <nw_activity 50:2 [EB402BD6-6BBA-4E46-801A-0F12B026CBBE] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 12042ms
+2026-12-26 02:57:48.965 Df Avisos[30235:164f9] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [2A90ACEA-1A97-4499-AEA0-58F6BA26D80A] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-26 02:57:48.965 Df Avisos[30235:164f9] [com.apple.network:activity] Unset the global parent activity
+2026-12-26 02:57:48.966 Df Avisos[30235:164f9] [com.apple.app_launch_measurement:ApplicationLaunch] alm_release_pageins_recording_assertion: releasing pageins recording assertion
+2026-12-26 02:57:48.967 Df runningboardd[10048:16465] [com.apple.runningboard:ttl] Invalidating assertion 10048-30235-2953 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:49.169 Df runningboardd[10048:16465] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-active (role: UserInteractive) (endowments: (null))
+2026-12-26 02:57:49.170 Df runningboardd[10048:15355] [com.apple.DynamicPrefetching:default] end_scenario: Called with bundleid "es.avisosdevoz.k7m2x9q4" scenario "Launch"
+2026-12-26 02:57:49.170 Df SpringBoard[10043:15df2] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.191 Df locationd[10070:16549] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.204 Df mediaremoted[10052:16449] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.208 Df locationd[10070:15a44] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.240 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.252 Df mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.255 I  mobiletimerd[10061:15b7f] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:49.257 Df testmanagerd[22874:164e5] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:49.293 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:50.068 Df mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-active-NotVisible
+2026-12-26 02:57:50.068 I  mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Update skipped for [app<es.avisosdevoz.k7m2x9q4((null))>:30235]
+2026-12-26 02:57:51.097 F  Avisos[30235:1655c] [com.apple.runtime-issues:RuntimeIssues] Programming error: a caseDisplayRepresentations entry for AppEnum case "to-0.0" was not found. This case will be ignored.
+2026-12-26 02:57:51.097 A  Avisos[30235:1655c] (libsystem_trace.dylib) Activity for state dumps
+2026-12-26 02:57:51.098 Sd Avisos[30235:0] (1BF481CD-B4FF-359B-BEEE-E9EC17C6EF3C) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-26 02:57:51.098 Df Avisos[30235:1655c] [com.apple.appintents:General] Beginning PerformAction <<SB:A730C4199716>>
+2026-12-26 02:57:51.098 Sd Avisos[30235:0] (90C7796D-0471-37EC-AA2E-ECCD8C7C035D) UAUserActivity
+UAUserActivityManager supportsActivityContinuation=YES isEnabled=YES serverPid=0 PROJECT:UserActivity-551
+2026-12-26 02:57:51.098 Df Avisos[30235:1655c] [com.apple.appintents:General] Beginning InitializeAction <<SB:61125A451F21>>
+2026-12-26 02:57:51.098 E  Avisos[30235:1655c] [com.apple.appintents:Execution] [InitializeAction <<E:61125A451F21>>] LNAction did not include metadata, this may be a bug in a client of AppIntents
+2026-12-26 02:57:51.099 Df Avisos[30235:1655c] [com.apple.xpc:connection] [0x10111e8f0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-26 02:57:51.100 Df linkd[10245:15eb8] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Incoming connection <NSXPCConnection: 0x106e2dfe0> connection from pid 30235 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 02:57:51.100 E  linkd[10245:15eb8] [com.apple.appintents:General] Failed to generate bundleIdentity:
+ -Not a platform binary, checking teamId...
+ -Unable to get teamId from es.avisosdevoz.k7m2x9q4 PID [30235]
+2026-12-26 02:57:51.101 E  linkd[10245:15eb8] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Rejecting invalid client due to requiresValidBundle: <NSXPCConnection: 0x106e2dfe0> connection from pid 30235 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 02:57:51.101 Df linkd[10245:15eb8] [com.apple.xpc:connection] [0x106e415b0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-26 02:57:51.101 E  linkd[10245:0] (libxpc.dylib) Peer connection was rejected by the listener (xpc_connection_cancel())
+2026-12-26 02:57:51.101 Df linkd[10245:15eb8] [com.apple.xpc:connection] [0x106e415b0] activating connection: mach=false listener=false peer=true name=com.apple.linkd.autoShortcut.peer[30235].0x106e415b0
+2026-12-26 02:57:51.101 Df Avisos[30235:16503] [com.apple.xpc:connection] [0x10111e8f0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-26 02:57:51.101 Df Avisos[30235:1655c] [com.apple.xpc:connection] [0x10111e8f0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-26 02:57:51.101 E  Avisos[30235:1655c] [com.apple.appintents:Execution] [InitializeAction <<E:61125A451F21>>] Could not find an intent with identifier ListenIntent, mangledTypeName: Optional("6Avisos12ListenIntentV")
+2026-12-26 02:57:51.102 Df Avisos[30235:1655c] [com.apple.appintents:General] Ending InitializeAction <<SE:61125A451F21>>
+2026-12-26 02:57:51.102 Df Avisos[30235:1655c] [com.apple.appintents:General] Ending PerformAction <<SE:A730C4199716>>
+2026-12-26 02:57:51.107 I  mobiletimerd[10061:164e8] [com.apple.appintents:Connection] [es.avisosdevoz.k7m2x9q4] Invalidating assertions for <LNPerformActionConnectionOperation: 0x10455c9b0, identifier: 00B599FA-E48A-4D74-B52E-E290073407B9>
+2026-12-26 02:57:51.121 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] Invalidating assertion 10048-10061-2955 (target:[app<es.avisosdevoz.k7m2x9q4((null))>:30235]) from originator [osservice<com.apple.mobiletimerd>:10061]
+2026-12-26 02:57:51.126 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA Marking change", "clientKey":ies.avisosdevoz.k7m2x9q4:, "reason":User is directly engaging with the app by running a Link action, "AssertionLevel":5, "coming":0}
+2026-12-26 02:57:51.126 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA updating AssertionRecord", "ClientKey":ies.avisosdevoz.k7m2x9q4:, "AssertionLevel":5}
+2026-12-26 02:57:51.128 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA AssertionRecord updated", "ClientKey":ies.avisosdevoz.k7m2x9q4:, "AssertionLevel":0}
+2026-12-26 02:57:51.128 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"#CLIUA in-use level changed for client", "ClientKey":ies.avisosdevoz.k7m2x9q4:}
+2026-12-26 02:57:51.129 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"computing freshAuthorizationContext", "Client":ies.avisosdevoz.k7m2x9q4:, "BigSwitch":1, "InUseLevel":0}
+2026-12-26 02:57:51.227 Df runningboardd[10048:161c7] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4((null))>: running-suspended (role: None) (endowments: (null))
+2026-12-26 02:57:51.227 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] [app<es.avisosdevoz.k7m2x9q4((null))>:30235] Suspending task.
+2026-12-26 02:57:51.227 Df SpringBoard[10043:15df2] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-suspended-NotVisible
+2026-12-26 02:57:51.229 Df SpringBoard[10043:15df2] [com.apple.FrontBoard:Process] [app<es.avisosdevoz.k7m2x9q4>:30235] Setting process task state to: Suspended
+2026-12-26 02:57:51.229 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] Application process state changed for es.avisosdevoz.k7m2x9q4: <SBApplicationProcessState: 0x60000050f980; pid: 30235; taskState: Suspended; visibility: Background>
+2026-12-26 02:57:51.233 Df runningboardd[10048:15355] [com.apple.runningboard:ttl] [app<es.avisosdevoz.k7m2x9q4((null))>:30235] Set darwin role to: None
+2026-12-26 02:57:51.424 Df SpringBoard[10043:15df2] [com.apple.UserNotifications:RemoteNotifications] [es.avisosdevoz.k7m2x9q4] es.avisosdevoz.k7m2x9q4 application state changed to <RBSProcessState| task:running-suspended debug:none>
+2026-12-26 02:57:51.717 Df mobiletimerd[10061:164e8] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-suspended-NotVisible
+2026-12-26 02:57:51.768 Df locationd[10070:15a44] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-suspended-NotVisible
+2026-12-26 02:57:51.768 Df locationd[10070:16549] [com.apple.locationd.Core:Core] {"msg":"RBS #AppMonitor process monitor update handler invoked", "pid":30235, "bundleID":es.avisosdevoz.k7m2x9q4, "state":3}
+2026-12-26 02:57:51.768 Df locationd[10070:164d6] [com.apple.locationd.Core:Core] {"msg":"RBS #AppMonitor Post Application State Change Notification", "notification":BackgroundTaskSuspended, "pid":30235, "bundleId":es.avisosdevoz.k7m2x9q4}
+2026-12-26 02:57:51.768 Df locationd[10070:16181] [com.apple.locationd.Core:Core] {"msg":"#CLIUA AppMonitor notification", "notification":2, "pid":30235, "bundleId":es.avisosdevoz.k7m2x9q4, "ClientKey":ies.avisosdevoz.k7m2x9q4:}
+2026-12-26 02:57:51.769 Df mediaremoted[10052:16449] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-suspended-NotVisible
+2026-12-26 02:57:51.770 Df testmanagerd[22874:164b0] [com.apple.runningboard:monitor] Received state update for 30235 (app<es.avisosdevoz.k7m2x9q4((null))>, running-suspended-NotVisible
+2026-12-26 02:57:51.770 Df testmanagerd[22874:164b0] [com.apple.dt.xctest:Default] Computed display ID es.avisosdevoz.k7m2x9q4 from embeddedApplicationIdentifier: es.avisosdevoz.k7m2x9q4, xpcServiceIdentifier: (null), bundleID: es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:51.771 Df testmanagerd[22874:164b0] [com.apple.dt.xctest:Default] <XCTDProcessMonitor: 0x10481d670> passing update es.avisosdevoz.k7m2x9q4@/Users/runner/Library/Developer/CoreSimulator/Devices/E547E7BD-38ED-4EFC-B17D-10BDF02F7717/data/Containers/Bundle/Application/C66EBED3-6A1A-4661-94DC-8CAB6E941696/Avisos.app processName: Avisos pid: 30235 state: background suspended to <XCTDProcessManagementServicesProvider: 0x1048079d0>
+2026-12-26 02:57:51.771 Df testmanagerd[22874:164b0] [com.apple.dt.xctest:Default] <XCTestSession: 0x104824090> pid 28574 es.avisosdevoz.k7m2x9q4@/Users/runner/Library/Developer/CoreSimulator/Devices/E547E7BD-38ED-4EFC-B17D-10BDF02F7717/data/Containers/Bundle/Application/C66EBED3-6A1A-4661-94DC-8CAB6E941696/Avisos.app processName: Avisos pid: 30235 state: background suspended
+2026-12-26 02:58:18.134 I  mobiletimerd[10061:16631] [com.apple.appintents:Connection] Connection to es.avisosdevoz.k7m2x9q4 closed
+2026-12-26 03:00:01.361 Df SpringBoard[10043:1715f] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Workspace connection invalidated.
+2026-12-26 03:00:01.361 Df SpringBoard[10043:1715f] [com.apple.FrontBoard:Process] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Now flagged as pending exit for reason: workspace client connection invalidated
+2026-12-26 03:00:01.361 Df backboardd[10067:171b6] [com.apple.iohid:default] Connection removed: IOHIDEventSystemConnection uuid:FB888AE1-2E61-4514-A573-F6D29976894F pid:28574 process:AvisosUITests-Runner type:Passive entitlements:0x0 caller:BackBoardServices: ___getHIDEventSystemClient_block_invoke + 331 attributes:{
+    HighFrequency = 0;
+    bundleID = "es.avisosdevoz.k7m2x9q4.pruebas.xctrunner";
+    pid = 28574;
+} state:0x1 events:0 mask:0x0 dropped:0 dropStatus:0 droppedMask:0x0 lastDroppedTime:NONE
+2026-12-26 03:00:01.362 Df backboardd[10067:171b6] [com.apple.BackBoard:HID] Removing client connection <BKHIDClientConnection: 0x10e3a0b40; IOHIDEventSystemConnectionRef: 0x10e39bff0; vpid: 28574(vE2C9); taskPort: 0x2D5A3; bundleID: es.avisosdevoz.k7m2x9q4.pruebas.xctrunner> for client: IOHIDEventSystemConnection uuid:FB888AE1-2E61-4514-A573-F6D29976894F pid:28574 process:AvisosUITests-Runner type:Passive entitlements:0x0 caller:BackBoardServices: ___getHIDEventSystemClient_block_invoke + 331 attributes:{
+    HighFrequency = 0;
+    bundleID = "es.avisosdevoz.k7m2x9q4.pruebas.xctrunner";
+    pid = 28574;
+} state:0x1 events:0 mask:0x0 dropped:0 dropStatus:0 droppedMask:0x0 lastDroppedTime:NONE source:HID
+2026-12-26 03:00:01.458 Df runningboardd[10048:16f4b] [com.apple.runningboard:process] XPC connection invalidated: [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.461 Df launchd_sim[9909:15e61] [user/501:] service inactive: UIKitApplication:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner[ebe3][rb-legacy]
+2026-12-26 03:00:01.507 Df runningboardd[10048:16f4b] [com.apple.runningboard:ttl] Invalidating assertion 10048-22874-2828 (target:[app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]) from originator [osservice<com.apple.testmanagerd>:22874]
+2026-12-26 03:00:01.508 Df runningboardd[10048:1715e] [com.apple.runningboard:ttl] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574] termination reported by launchd (0, 0, 256)
+2026-12-26 03:00:01.508 Df runningboardd[10048:1715e] [com.apple.runningboard:process] Removing process: [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.510 Df runningboardd[10048:1715e] [com.apple.runningboard:job] Removing launch job for: [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.510 Df launchd_sim[9909:15e61] [user/501:] removing service: UIKitApplication:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner[ebe3][rb-legacy]
+2026-12-26 03:00:01.511 Df runningboardd[10048:1715e] [com.apple.runningboard:job] Removed job for [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.511 Df runningboardd[10048:1715e] [com.apple.runningboard:process] Removing assertions for terminated process: [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.511 Df runningboardd[10048:1715e] [com.apple.runningboard:assertion] Removed last relative-start-date-defining assertion for process app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>
+2026-12-26 03:00:01.513 Df runningboardd[10048:16f4a] [com.apple.runningboard:process] Notifying connection [osservice<com.apple.SpringBoard>:10043] that process [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574] exited with context <RBSProcessExitContext| voluntary>
+2026-12-26 03:00:01.515 Df SpringBoard[10043:1715f] [com.apple.runningboard:process] Calling process death completion block for handle [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.516 Df SpringBoard[10043:1715f] [com.apple.FrontBoard:Process] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Process exited: <RBSProcessExitContext| voluntary>.
+2026-12-26 03:00:01.516 Df SpringBoard[10043:1715f] [com.apple.FrontBoard:Process] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Setting process task state to: Not Running
+2026-12-26 03:00:01.516 Df SpringBoard[10043:1715f] [com.apple.FrontBoard:Process] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Setting process visibility to: Unknown
+2026-12-26 03:00:01.517 Df SpringBoard[10043:16dbd] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574] Invalidating workspace.
+2026-12-26 03:00:01.517 Df SpringBoard[10043:16dbd] [com.apple.FrontBoard:ProcessWorkspace] Removing source registration for processHandle: [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574]
+2026-12-26 03:00:01.517 Df SpringBoard[10043:16dbd] [com.apple.FrontBoard:ProcessScene] [0x600003800540:(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner-default] Invalidated for connection: 0x600000d2e1f0.
+2026-12-26 03:00:01.517 Df SpringBoard[10043:16dbd] [com.apple.FrontBoard:Process] Removing: <FBApplicationProcess: 0x106680680; app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574(vE2C9)>
+2026-12-26 03:00:01.518 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Workspace] Process exited: <FBApplicationProcess: 0x106680680; app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:28574(vE2C9)> -> <RBSProcessExitContext| voluntary>
+2026-12-26 03:00:01.519 Df SpringBoard[10043:8222] [com.apple.SpringBoard:Common] Application process state changed for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner: (null)
+2026-12-26 03:00:01.520 Df SpringBoard[10043:8222] [com.apple.FrontBoard:Scene] Invalidating scene: (FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner-default
+2026-12-26 03:00:01.521 Df SpringBoard[10043:8222] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner-default][1] Scene invalidated.
+2026-12-26 03:00:01.521 Df runningboardd[10048:16dbc] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>: none (role: None) (endowments: (null))
+2026-12-26 03:00:01.522 E  SpringBoard[10043:8222] [com.apple.FrontBoard:Scene] Ignoring update for invalidated scene: (FBSceneManager):sceneID:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner-default
+2026-12-26 03:00:01.523 Df SpringBoard[10043:8222] [com.apple.UIKit:KBProxyForwarding] <StateMachine:0x600001939a00> Presentation environment invalidated: <_UISceneKeyboardProxyLayerForwardingPresentationScene: 0x600000e62ee0> Tracking scene: <FBScene: 0x600003e0c300; (null):sceneID:es.avisosdevoz.k7m2x9q4.pruebas.xctrunner-default>
+2026-12-26 03:00:01.523 Df runningboardd[10048:16dbc] [com.apple.runningboard:monitor] Calculated state for app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>: none (role: None) (endowments: (null))
+2026-12-26 03:00:01.525 Df SpringBoard[10043:16f4d] [com.apple.runningboard:monitor] Received state update for 28574 (app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>, none-NotVisible
+2026-12-26 03:00:01.535 Df mediaremoted[10052:15365] [com.apple.runningboard:monitor] Received state update for 28574 (app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>, none-NotVisible
+2026-12-26 03:00:01.535 Df locationd[10070:16cd1] [com.apple.runningboard:monitor] Received state update for 28574 (app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>, none-NotVisible
+2026-12-26 03:00:01.535 Df locationd[10070:17166] [com.apple.locationd.Core:Core] {"msg":"RBS #AppMonitor process monitor update handler invoked", "pid":28574, "bundleID":es.avisosdevoz.k7m2x9q4.pruebas.xctrunner, "state":1}
+2026-12-26 03:00:01.539 Df locationd[10070:16f51] [com.apple.locationd.Core:Core] {"msg":"RBS #dic AppMonitor received Termination", "pid":28574, "bundleId":es.avisosdevoz.k7m2x9q4.pruebas.xctrunner, "isUserKill":0}
+2026-12-26 03:00:01.539 Df locationd[10070:16f51] [com.apple.locationd.Core:Core] {"msg":"RBS #AppMonitor Post Application State Change Notification", "notification":Terminated, "pid":28574, "bundleId":es.avisosdevoz.k7m2x9q4.pruebas.xctrunner}
+2026-12-26 03:00:01.539 Df locationd[10070:16cd1] [com.apple.locationd.Core:Core] {"msg":"#Warning #ClientResolution the passed keyPath is not registered. Resolving to #nullCKP", "InputCKP":ies.avisosdevoz.k7m2x9q4.pruebas.xctrunner:}
+2026-12-26 03:00:01.539 Df locationd[10070:16cd1] [com.apple.locationd.Core:Core] {"msg":"#CLIUA AppMonitor notification", "notification":1, "pid":28574, "bundleId":es.avisosdevoz.k7m2x9q4.pruebas.xctrunner, "ClientKey":ies.avisosdevoz.k7m2x9q4.pruebas.xctrunner:}
+2026-12-26 03:00:01.541 Df SpringBoard[10043:1715f] [com.apple.UserNotifications:RemoteNotifications] [es.avisosdevoz.k7m2x9q4.pruebas.xctrunner] es.avisosdevoz.k7m2x9q4.pruebas.xctrunner application state changed to <RBSProcessState| task:none debug:none>
+2026-12-26 03:00:01.618 E  runningboardd[10048:16f4b] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 10048-22874-2828 (target:[app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner((null))>:28574])
+2026-12-26 03:00:32.048 Df linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Incoming connection <NSXPCConnection: 0x1078b27f0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:32.070 Df linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Accepting [12236]:com.apple.calaccessd: <NSXPCConnection: 0x1078b27f0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:32.070 Df linkd[10245:15c2a] [com.apple.xpc:connection] [0x10787ab00] activating connection: mach=false listener=false peer=true name=com.apple.linkd.autoShortcut.peer[12236].0x10787ab00
+2026-12-26 03:00:32.071 Df linkd[10245:15c2a] [com.apple.appintents:observation] Received events for com.apple.mobilecal: 1
+2026-12-26 03:00:35.208 Df linkd[10245:15c2a] [com.apple.xpc:connection] [0x10787ab00] invalidated because the client process (pid 12236) either cancelled the connection or exited
+2026-12-26 03:00:35.209 Df linkd[10245:17c14] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Incoming connection <NSXPCConnection: 0x106e2dfe0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:35.209 Df linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Invalidated XPC connection from <NSXPCConnection: 0x1078b27f0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:35.213 Df linkd[10245:17c14] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Accepting [12236]:com.apple.calaccessd: <NSXPCConnection: 0x106e2dfe0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:35.213 Df linkd[10245:17c14] [com.apple.xpc:connection] [0x106e415b0] activating connection: mach=false listener=false peer=true name=com.apple.linkd.autoShortcut.peer[12236].0x106e415b0
+2026-12-26 03:00:35.214 Df linkd[10245:15c2a] [com.apple.appintents:observation] Received events for com.apple.mobilecal: 1
+2026-12-26 03:00:38.747 Df linkd[10245:15c2a] [com.apple.xpc:connection] [0x106e415b0] invalidated because the client process (pid 12236) either cancelled the connection or exited
+2026-12-26 03:00:38.748 Df linkd[10245:15c2a] [com.apple.appintents:ApplicationService<LegacyApplicationService>] Invalidated XPC connection from <NSXPCConnection: 0x106e2dfe0> connection from pid 12236 on mach service named com.apple.linkd.autoShortcut
+2026-12-26 03:00:56.984 Df linkd[10245:17cc3] [com.apple.appintents:RegistryAdapter] Incoming connection <NSXPCConnection: 0x107947530> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:00:57.923 Df linkd[10245:17cc3] [com.apple.appintents:RegistryAdapter] Accepting [10214]:com.apple.siriactionsd: <NSXPCConnection: 0x107947530> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:00:57.923 Df linkd[10245:17cc3] [com.apple.xpc:connection] [0x10791ceb0] activating connection: mach=false listener=false peer=true name=com.apple.linkd.registry.peer[10214].0x10791ceb0
+2026-12-26 03:01:36.080 Df linkd[10245:18442] [com.apple.xpc:connection] [0x10791ceb0] invalidated because the client process (pid 10214) either cancelled the connection or exited
+2026-12-26 03:01:36.080 Df linkd[10245:18442] [com.apple.appintents:RegistryAdapter] Invalidated XPC connection from <NSXPCConnection: 0x107947530> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:01:37.776 Df linkd[10245:18442] [com.apple.appintents:RegistryAdapter] Incoming connection <NSXPCConnection: 0x106e41be0> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:01:55.742 Df linkd[10245:18442] [com.apple.appintents:RegistryAdapter] Accepting [10214]:com.apple.siriactionsd: <NSXPCConnection: 0x106e41be0> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:01:55.743 Df linkd[10245:18442] [com.apple.xpc:connection] [0x106e415b0] activating connection: mach=false listener=false peer=true name=com.apple.linkd.registry.peer[10214].0x106e415b0
+2026-12-26 03:02:26.366 Df linkd[10245:18442] [com.apple.xpc:connection] [0x106e415b0] invalidated because the client process (pid 10214) either cancelled the connection or exited
+2026-12-26 03:02:26.366 Df linkd[10245:18442] [com.apple.appintents:RegistryAdapter] Invalidated XPC connection from <NSXPCConnection: 0x106e41be0> connection from pid 10214 on mach service named com.apple.linkd.registry
+2026-12-26 03:02:37.950 Df log[37505:0] [com.apple.log:] log run noninteractively, parent: 9909 (launchd_sim), args: 'log' 'show' '--last' '5m' '--info' '--style' 'compact' '--predicate' 'process == "Avisos" OR process == "linkd" OR eventMessage CONTAINS "ListenIntent" OR eventMessage CONTAINS "es.avisosdevoz.k
