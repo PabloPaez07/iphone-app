@@ -9,17 +9,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [xcode-27, macos-26, macos-26-intel]
+        mac: [xcode-27]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Preparar el simulador
         run: |
+          mkdir -p /tmp/capturas salida
           xcode=$(ls -d /Applications/Xcode_*.app | grep -viE 'beta|candidate' | sort -V | tail -1)
           sudo xcode-select -s "$xcode"; xcodebuild -version
           xcrun simctl list runtimes
-          rt=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x.get('platform')=='iOS' and x['isAvailable']]; r.sort(key=lambda x:[int(n) for n in x['version'].split('.')]); print(r[-1]['identifier'])")
+          rt=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x.get('platform')=='iOS' and x['isAvailable'] and any(d['name']=='iPhone 15 Pro' for d in x['supportedDeviceTypes'])]; r.sort(key=lambda x:[int(n) for n in x['version'].split('.')]); print(r[-1]['identifier'])"); echo "$rt"
           id=$(xcrun simctl create Prueba "iPhone 15 Pro" "$rt")
           echo "SIM=$id" >> "$GITHUB_ENV"
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -2
