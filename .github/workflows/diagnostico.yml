@@ -9,7 +9,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, xcode-27]
+        include:
+          - { mac: macos-26, conf: Release, extra: "ENABLE_TESTABILITY=NO" }
+          - { mac: macos-26-intel, conf: Debug, extra: "ENABLE_DEBUG_DYLIB=NO" }
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
@@ -25,15 +27,15 @@ jobs:
       - name: Compilar
         run: |
           set -o pipefail
-          xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_ALLOWED=YES > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
+          xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_ALLOWED=YES -configuration ${{ matrix.conf }} ${{ matrix.extra }} > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
       - name: Ver la firma
-        run: codesign -dv --verbose=2 build/Build/Products/Debug-iphonesimulator/Avisos.app 2>&1 | head -8
+        run: codesign -dv --verbose=2 build/Build/Products/${{ matrix.conf }}-iphonesimulator/Avisos.app 2>&1 | head -8; ls build/Build/Products/${{ matrix.conf }}-iphonesimulator/Avisos.app
       - name: Usar la app y tocar los avisos
         run: |
           t=AvisosUITests/AvisosUITests
           case "${{ matrix.mac }}" in xcode-27) o=test7_TocarLaNotificacion;; *) o=test6_EscucharEnLaAlarma;; esac
           for k in test1_FlujoCompleto $o; do
-            xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:$t/$k > salida/$k.log 2>&1 || true
+            xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -configuration ${{ matrix.conf }} -destination "id=$SIM" -derivedDataPath build -only-testing:$t/$k > salida/$k.log 2>&1 || true
             grep -E "^CAPTURA|^PERMISO|^ALARMA|^ESCUCHAR|^NOTIFICACION|error:|Test Case.*(passed|failed)" salida/$k.log | cut -c1-240 | tee -a salida/resumen.txt
             [ $k = test1_FlujoCompleto ] || xcrun simctl spawn "$SIM" log show --last 5m --info --style compact --predicate 'process == "Avisos" OR process == "linkd" OR eventMessage CONTAINS "ListenIntent" OR eventMessage CONTAINS "es.avisosdevoz.k7m2x9q4"' > salida/toque.log 2>&1 || true
           done
