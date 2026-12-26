@@ -28,6 +28,7 @@ struct EditReminderView: View {
                         Spacer()
                         Text(reminder.duration.clockText).monospacedDigit().foregroundStyle(.secondary)
                     }
+                    .alignmentGuide(.listRowSeparatorLeading) { _ in 0 }
                     TextField("Nombre (opcional)", text: $title)
                 }
                 WhenSection(date: $date)
@@ -46,8 +47,7 @@ struct EditReminderView: View {
                 }
             }
             .safeAreaInset(edge: .bottom) {
-                WideButton(title: "Guardar", subtitle: date.fullText()) { save() }
-                    .disabled(isSaving)
+                SaveButton(title: "Guardar", date: date, isSaving: isSaving) { save() }
             }
         }
         .onDisappear { player.stop() }

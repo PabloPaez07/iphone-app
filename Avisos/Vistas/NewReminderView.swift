@@ -61,6 +61,7 @@ struct NewReminderView: View {
                         Waveform(levels: recorder.levels, fitsAll: true).frame(height: 36)
                         Text(recorder.elapsed.clockText).monospacedDigit().foregroundStyle(.secondary)
                     }
+                    .alignmentGuide(.listRowSeparatorLeading) { _ in 0 }
                 }
                 Button("Grabar otra vez") { recordAgain() }
                 TextField("Nombre (opcional)", text: $title)
@@ -68,8 +69,7 @@ struct NewReminderView: View {
             WhenSection(date: $date)
         }
         .safeAreaInset(edge: .bottom) {
-            WideButton(title: "Programar", subtitle: date.fullText()) { save() }
-                .disabled(isSaving)
+            SaveButton(title: "Programar", date: date, isSaving: isSaving) { save() }
         }
     }
 
