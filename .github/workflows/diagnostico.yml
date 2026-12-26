@@ -1,0 +1,56 @@
+name: Diagnostico alarma
+on:
+  push:
+    branches: [diagnostico]
+permissions:
+  contents: write
+jobs:
+  alarma:
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, xcode-27]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar el simulador
+        run: |
+          mkdir -p /tmp/capturas salida
+          xcode=$(ls -d /Applications/Xcode_*.app | grep -viE 'beta|candidate' | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"; xcodebuild -version
+          rt=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x.get('platform')=='iOS' and x['isAvailable'] and any(d['name']=='iPhone 15 Pro' for d in x['supportedDeviceTypes'])]; r.sort(key=lambda x:[int(n) for n in x['version'].split('.')]); print(r[-1]['identifier'])"); echo "$rt"
+          id=$(xcrun simctl create Prueba "iPhone 15 Pro" "$rt"); echo "SIM=$id" >> "$GITHUB_ENV"
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -1; sleep 45
+      - name: Compilar
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGNING_ALLOWED=NO > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
+      - name: Dar permisos con la prueba básica
+        run: |
+          xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:AvisosUITests/AvisosUITests/test1_FlujoCompleto > salida/pruebas.log 2>&1 || true
+          grep -E "^PERMISO|error:|Test Case.*(passed|failed)" salida/pruebas.log
+      - name: Probar variantes sin herramientas de prueba en medio
+        run: |
+          app=es.avisosdevoz.k7m2x9q4
+          pid() { xcrun simctl spawn "$SIM" launchctl list | awk '/com.apple.SpringBoard/{print $1}' | head -1; }
+          for v in normal normal-boton propio propio-boton; do
+            a=$(pid)
+            xcrun simctl launch "$SIM" $app -PRUEBA $v >/dev/null; sleep 6
+            xcrun simctl terminate "$SIM" $app || true
+            for t in 1 2 3 4 5 6; do sleep 5; xcrun simctl io "$SIM" screenshot "/tmp/capturas/$v-$t.png" >/dev/null 2>&1 || true; done
+            sleep 20; b=$(pid)
+            echo "VARIANTE $v: SpringBoard antes=$a despues=$b" | tee -a salida/variantes.txt
+            sleep 15
+          done
+      - name: Recoger resultados
+        if: always()
+        run: |
+          xcrun simctl spawn "$SIM" log show --last 12m --style compact --predicate 'eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "externalToneFileURL" OR eventMessage CONTAINS "ringer switch"' > salida/sonido.log 2>&1 || true
+          xcrun simctl spawn "$SIM" log show --last 12m --style compact --predicate 'process == "SpringBoard" AND (eventMessage CONTAINS[c] "terminating" OR eventMessage CONTAINS[c] "exception" OR eventMessage CONTAINS[c] "assert" OR messageType == fault)' > salida/springboard.log 2>&1 || true
+          sleep 20
+          find ~/Library/Logs /Library/Logs "$HOME/Library/Developer/CoreSimulator/Devices/$SIM/data/Library/Logs" -name "*.ips" -mmin -60 2>/dev/null | tee salida/cierres.txt | while read f; do cp "$f" salida/ ; done || true
+          cp /tmp/capturas/*.png salida/ 2>/dev/null || true
+          cd salida && for i in *.log; do tail -c 2000000 "$i" > t && mv t "$i"; done
+          git init -q && git checkout -qb r && git add -A && git -c user.name=pruebas -c user.email=pruebas@users.noreply.github.com commit -qm "Resultados"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "r:diagnostico-${{ matrix.mac }}"

@@ -18,7 +18,7 @@ struct AvisosApp: App {
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
-                Task { await store.refresh() }
+                Task { await store.refresh(); await PruebaAlarma.run() }
             }
         }
     }
