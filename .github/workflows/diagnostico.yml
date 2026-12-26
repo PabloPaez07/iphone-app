@@ -25,7 +25,9 @@ jobs:
       - name: Compilar
         run: |
           set -o pipefail
-          xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGNING_ALLOWED=NO > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
+          xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_ALLOWED=YES > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
+      - name: Ver la firma
+        run: codesign -dv --verbose=2 build/Build/Products/Debug-iphonesimulator/Avisos.app 2>&1 | head -8
       - name: Dar permisos con la prueba básica
         run: |
           xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:AvisosUITests/AvisosUITests/test1_FlujoCompleto > salida/pruebas.log 2>&1 || true
@@ -43,11 +45,15 @@ jobs:
             echo "VARIANTE $v: SpringBoard antes=$a despues=$b" | tee -a salida/variantes.txt
             sleep 15
           done
+      - name: Usar la app entera
+        run: |
+          xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -parallel-testing-enabled NO > salida/pruebas2.log 2>&1 || true
+          grep -E "^CAPTURA|^PERMISO|^ALARMA|^ESCUCHAR|^NOTIFICACION|error:|Test Case.*(passed|failed)|Executed" salida/pruebas2.log | cut -c1-240 | head -80
       - name: Recoger resultados
         if: always()
         run: |
-          xcrun simctl spawn "$SIM" log show --last 12m --style compact --predicate 'eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "externalToneFileURL" OR eventMessage CONTAINS "ringer switch"' > salida/sonido.log 2>&1 || true
-          xcrun simctl spawn "$SIM" log show --last 12m --style compact --predicate 'process == "SpringBoard" AND (eventMessage CONTAINS[c] "terminating" OR eventMessage CONTAINS[c] "exception" OR eventMessage CONTAINS[c] "assert" OR messageType == fault)' > salida/springboard.log 2>&1 || true
+          xcrun simctl spawn "$SIM" log show --last 30m --style compact --predicate 'eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "externalToneFileURL" OR eventMessage CONTAINS "ringer switch"' > salida/sonido.log 2>&1 || true
+          xcrun simctl spawn "$SIM" log show --last 30m --style compact --predicate 'process == "SpringBoard" AND (eventMessage CONTAINS[c] "terminating" OR eventMessage CONTAINS[c] "exception" OR eventMessage CONTAINS[c] "assert" OR messageType == fault)' > salida/springboard.log 2>&1 || true
           sleep 20
           find ~/Library/Logs /Library/Logs "$HOME/Library/Developer/CoreSimulator/Devices/$SIM/data/Library/Logs" -name "*.ips" -mmin -60 2>/dev/null | tee salida/cierres.txt | while read f; do cp "$f" salida/ ; done || true
           cp /tmp/capturas/*.png salida/ 2>/dev/null || true
