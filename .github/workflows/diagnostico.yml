@@ -10,8 +10,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { mac: macos-26, conf: Release, extra: "ENABLE_TESTABILITY=NO" }
-          - { mac: macos-26-intel, conf: Debug, extra: "ENABLE_DEBUG_DYLIB=NO" }
+          - { mac: macos-26, conf: Release, extra: "ENABLE_TESTABILITY=NO", publico: si }
+          - { mac: macos-26-intel, conf: Release, extra: "ENABLE_TESTABILITY=NO", publico: no }
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
@@ -26,6 +26,8 @@ jobs:
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -1; sleep 45
       - name: Compilar
         run: |
+          if [ "${{ matrix.publico }}" = false ]; then sed -i '' 's/public //g' Avisos/Avisar/AlarmScheduler.swift Avisos/Avisar/RecordShortcut.swift; fi
+          grep -n "struct ListenIntent" Avisos/Avisar/AlarmScheduler.swift
           set -o pipefail
           xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_ALLOWED=YES -configuration ${{ matrix.conf }} ${{ matrix.extra }} > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
       - name: Ver la firma
