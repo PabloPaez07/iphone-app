@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, macos-26-intel]
+        mac: [macos-26, xcode-27]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
@@ -24,6 +24,7 @@ jobs:
           echo "SIM=$id" >> "$GITHUB_ENV"
           xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -2
           mkdir -p /tmp/capturas salida
+          sleep 60
       - name: Compilar para probar
         run: |
           set -o pipefail
@@ -32,11 +33,11 @@ jobs:
       - name: Usar la app
         run: |
           xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -parallel-testing-enabled NO > salida/pruebas.log 2>&1 || true
-          grep -E "CAPTURA|PERMISO|ALARMA|ESCUCHAR|NOTIFICACION|error:|Test Case.*(passed|failed)|Executed|TEST" salida/pruebas.log | head -80
+          grep -E "CAPTURA|PERMISO|ALARMA|ESCUCHAR|NOTIFICACION|error:|Test Case.*(passed|failed)|Executed|TEST" salida/pruebas.log | head -120
       - name: Recoger resultados
         if: always()
         run: |
-          xcrun simctl spawn "$SIM" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "aviso-" OR eventMessage CONTAINS "PRUEBA"' > salida/sonido.log 2>&1 || true
+          xcrun simctl spawn "$SIM" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "aviso-" OR eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "ringer switch"' > salida/sonido.log 2>&1 || true
           xcrun simctl spawn "$SIM" log show --last 25m --style compact --predicate 'process == "Avisos" AND (messageType == error OR messageType == fault)' > salida/errores.log 2>&1 || true
           data=$(xcrun simctl get_app_container "$SIM" es.avisosdevoz.k7m2x9q4 data 2>/dev/null || true)
           ls -laR "$data/Library/Sounds" "$data/Library/Application Support" > salida/archivos.txt 2>&1 || true

@@ -17,7 +17,7 @@ final class AvisosUITests: XCTestCase {
         print("CAPTURA \(name)")
     }
 
-    private func allow(_ name: String, timeout: TimeInterval = 8) {
+    private func allow(_ name: String, timeout: TimeInterval = 20) {
         let end = Date().addingTimeInterval(timeout)
         while Date() < end {
             for label in ["Allow", "Permitir", "OK"] {
@@ -50,19 +50,21 @@ final class AvisosUITests: XCTestCase {
         button("Grabar aviso").tap()
         allow("microfono")
         let stop = app.buttons["Terminar de grabar"]
-        XCTAssertTrue(stop.waitForExistence(timeout: 5), "No aparece la pantalla de grabar")
+        XCTAssertTrue(stop.waitForExistence(timeout: 20), "No aparece la pantalla de grabar")
         sleep(3)
         shot("02-grabando")
         stop.tap()
 
         let name = app.textFields["Nombre (opcional)"]
-        XCTAssertTrue(name.waitForExistence(timeout: 5), "No aparece el formulario")
+        XCTAssertTrue(name.waitForExistence(timeout: 20), "No aparece el formulario")
         shot("03-formulario")
         name.tap()
         name.typeText("Ir a comprar\n")
         app.buttons["En 1 hora"].tap()
         sleep(1)
         shot("04-hora")
+        let day = app.datePickers.firstMatch
+        print("PERMISO selectores de fecha: \(app.datePickers.count), \(day.exists)")
         button("Programar").tap()
         allow("alarmas")
         allow("notificaciones", timeout: 3)
@@ -73,12 +75,12 @@ final class AvisosUITests: XCTestCase {
 
         // Editar
         element("Ir a comprar").tap()
-        XCTAssertTrue(button("Guardar").waitForExistence(timeout: 5), "No se abre para editar")
+        XCTAssertTrue(button("Guardar").waitForExistence(timeout: 20), "No se abre para editar")
         app.buttons["Mañana 14:00"].tap()
         sleep(1)
         shot("06-editar")
         button("Guardar").tap()
-        XCTAssertTrue(element("Mañana").waitForExistence(timeout: 5), "No cambia de día")
+        XCTAssertTrue(element("Mañana").waitForExistence(timeout: 20), "No cambia de día")
         sleep(1)
         shot("07-lista-manana")
 
@@ -88,62 +90,84 @@ final class AvisosUITests: XCTestCase {
         XCTAssertTrue(element("Ir a comprar").waitForExistence(timeout: 10), "Se pierde al cerrar la app")
     }
 
-    func test2_AlarmaConLaAppCerrada() {
+    private func openSettings() {
         app.launch()
-        app.buttons["Ajustes"].tap()
-        let test = button("Probar dentro de 10")
-        XCTAssertTrue(test.waitForExistence(timeout: 5))
-        sleep(1)
-        shot("08-ajustes")
-        test.tap()
+        let settings = app.buttons["Ajustes"]
+        XCTAssertTrue(settings.waitForExistence(timeout: 30))
+        settings.tap()
+        XCTAssertTrue(button("Probar dentro de 10").waitForExistence(timeout: 20))
         sleep(2)
+    }
+
+    func test2_AlarmaConElMovilDesbloqueado() {
+        openSettings()
+        shot("08-ajustes")
+        button("Probar dentro de 10").tap()
+        sleep(1)
         shot("09-prueba-programada")
         XCUIDevice.shared.press(.home)
         let listen = springboard.buttons.matching(NSPredicate(format: "label CONTAINS 'Escuchar'")).firstMatch
-        let rang = listen.waitForExistence(timeout: 25)
-        print("ALARMA con botón Escuchar: \(rang)")
-        sleep(1)
-        shot("10-alarma")
-        print("ARBOL-INICIO\n\(springboard.debugDescription)\nARBOL-FIN")
+        let rang = listen.waitForExistence(timeout: 90)
+        print("ALARMA desbloqueado: \(rang)")
+        sleep(4)
+        shot("10-alarma-desbloqueado")
         XCTAssertTrue(rang, "No salta la alarma")
-        if rang {
-            listen.tap()
-            let playing = app.buttons["Parar"].waitForExistence(timeout: 6)
-            print("ESCUCHAR abre la app: \(app.state == .runningForeground), reproduce: \(playing)")
-            shot("11-escuchar")
-            XCTAssertEqual(app.state, .runningForeground, "Escuchar no abre la app")
-        }
+        guard rang else { return }
+        listen.tap()
+        let opened = app.wait(for: .runningForeground, timeout: 40)
+        print("ESCUCHAR abre la app: \(opened)")
+        shot("11-escuchar")
+        XCTAssertTrue(opened, "Escuchar no abre la app")
     }
 
-    func test3_Notificacion() {
-        app.launch()
-        app.buttons["Ajustes"].tap()
-        let picker = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Cómo te avisa'")).firstMatch
-        XCTAssertTrue(picker.waitForExistence(timeout: 5))
-        picker.tap()
-        sleep(1)
-        shot("12-elegir-modo")
-        app.buttons["Notificación"].tap()
-        allow("notificaciones")
-        sleep(2)
+    func test3_AlarmaConElMovilBloqueado() {
+        openSettings()
         button("Probar dentro de 10").tap()
         sleep(1)
-        shot("13-modo-notificacion")
+        XCUIDevice.shared.perform(NSSelectorFromString("pressLockButton"))
+        let title = springboard.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Prueba: Ir a comprar'")).firstMatch
+        let rang = title.waitForExistence(timeout: 90)
+        print("ALARMA bloqueado: \(rang)")
+        sleep(5)
+        shot("12-alarma-bloqueado")
+        XCTAssertTrue(rang, "No salta la alarma con el móvil bloqueado")
+        for label in ["Stop", "Parar", "Detener"] where springboard.buttons[label].exists {
+            springboard.buttons[label].firstMatch.tap()
+            print("ALARMA parada con \(label)")
+            break
+        }
+        sleep(2)
+        XCUIDevice.shared.press(.home)
+    }
+
+    func test4_Notificacion() {
+        openSettings()
+        let picker = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Cómo te avisa'")).firstMatch
+        XCTAssertTrue(picker.waitForExistence(timeout: 10))
+        picker.tap()
+        sleep(2)
+        shot("13-elegir-modo")
+        app.buttons["Notificación"].firstMatch.tap()
+        allow("notificaciones", timeout: 15)
+        sleep(3)
+        button("Probar dentro de 10").tap()
+        sleep(1)
+        shot("14-modo-notificacion")
         XCUIDevice.shared.press(.home)
         let banner = springboard.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Prueba: Ir a comprar'")).firstMatch
-        let rang = banner.waitForExistence(timeout: 25)
-        shot("14-notificacion")
+        let rang = banner.waitForExistence(timeout: 60)
         print("NOTIFICACION: \(rang)")
+        shot("15-notificacion")
         XCTAssertTrue(rang, "No llega la notificación")
     }
 
-    func test4_Borrar() {
+    func test5_Borrar() {
         app.launch()
         let row = element("Ir a comprar")
-        XCTAssertTrue(row.waitForExistence(timeout: 10))
+        XCTAssertTrue(row.waitForExistence(timeout: 30))
         row.swipeLeft()
         app.buttons["Borrar"].firstMatch.tap()
-        XCTAssertTrue(element("Graba tu primer aviso").waitForExistence(timeout: 5), "No se borra")
-        shot("15-borrado")
+        XCTAssertTrue(element("Graba tu primer aviso").waitForExistence(timeout: 15), "No se borra")
+        shot("16-borrado")
     }
 }

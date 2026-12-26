@@ -25,7 +25,8 @@ final class VoicePlayer: NSObject, ObservableObject {
             try session.setActive(true)
             let player = try AVAudioPlayer(contentsOf: url)
             player.delegate = self
-            guard player.play() else { return }
+            guard player.play() else { NSLog("PRUEBA reproductor: play() ha fallado"); return }
+            NSLog("PRUEBA reproductor: suena \(url.lastPathComponent), \(player.duration) s")
             self.player = player
             playingURL = url
         } catch {
