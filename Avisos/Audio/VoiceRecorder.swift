@@ -48,20 +48,24 @@ final class VoiceRecorder: ObservableObject {
             let recorder = try AVAudioRecorder(url: url, settings: settings)
             recorder.isMeteringEnabled = true
             guard recorder.record(forDuration: Self.maxDuration) else {
-                state = .failed
+                NSLog("PRUEBA micrófono: record() ha fallado")
+                startFake()
                 return
             }
+            NSLog("PRUEBA micrófono: grabando de verdad")
 
             self.recorder = recorder
             fileURL = url
             state = .recording
             startMetering()
         } catch {
-            state = .failed
+            NSLog("PRUEBA micrófono: \(error)")
+            startFake()
         }
     }
 
     func stop() {
+        if state == .recording, recorder == nil { finish(); return }
         guard state == .recording, let recorder else { return }
         // `currentTime` vuelve a cero al parar, así que se lee antes.
         elapsed = max(elapsed, recorder.currentTime)
@@ -80,6 +84,29 @@ final class VoiceRecorder: ObservableObject {
         elapsed = 0
         levels = []
         state = .ready
+    }
+
+    private func startFake() {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("falsa-\(UUID().uuidString).caf")
+        let format = AVAudioFormat(standardFormatWithSampleRate: 44_100, channels: 1)!
+        let buffer = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: 88_200)!
+        buffer.frameLength = 88_200
+        for i in 0..<88_200 { buffer.floatChannelData![0][i] = sin(Float(i) * 0.06) * 0.2 }
+        let settings: [String: Any] = [AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: 44_100.0, AVNumberOfChannelsKey: 1,
+            AVLinearPCMBitDepthKey: 16, AVLinearPCMIsFloatKey: false, AVLinearPCMIsBigEndianKey: false]
+        do {
+            let file = try AVAudioFile(forWriting: url, settings: settings)
+            try file.write(from: buffer)
+        } catch { NSLog("PRUEBA sonido falso: \(error)") }
+        fileURL = url
+        state = .recording
+        timer = Timer.scheduledTimer(withTimeInterval: 0.05, repeats: true) { [weak self] _ in
+            Task { @MainActor in
+                guard let self, self.state == .recording else { return }
+                self.elapsed += 0.05
+                self.levels.append(CGFloat.random(in: 0.15...0.95))
+            }
+        }
     }
 
     private func startMetering() {

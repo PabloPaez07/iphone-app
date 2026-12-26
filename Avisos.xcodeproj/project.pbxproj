@@ -25,6 +25,7 @@
 		77D6A562A27B888326B9A0C4 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78468ED56CCC32109A2F27D8 /* HomeView.swift */; };
 		17F059A4F1E248B864EE5398 /* NewReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D47DFDBA15DD74907D6497 /* NewReminderView.swift */; };
 		42D78AC9BD90A673C04D0B80 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D0E46E812FE9BA8868A521A /* SettingsView.swift */; };
+		F2006109B71E4B23EBB258AF /* AvisosUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AAD86F061859053773099C7 /* AvisosUITests.swift */; };
 		2A2641C45DFDC6414D23BF83 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B5B4A4E74F96AB11E4DCC7B6 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -49,8 +50,28 @@
 		6D0E46E812FE9BA8868A521A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		B5B4A4E74F96AB11E4DCC7B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4A6DC05E72FE7461B96D707B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7AAD86F061859053773099C7 /* AvisosUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AvisosUITests.swift; path = Pruebas/AvisosUITests.swift; sourceTree = "<group>"; };
+		2DC69E9E9CA02914CB48658D /* AvisosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AvisosUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF793FE4FAE1FF389E2FBA02 /* Avisos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Avisos.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		30CB8244122AE97865A4E6A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34DF75356FE4B3A3C9E3A448 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E7137DF86E852DD6DF906072;
+			remoteInfo = Avisos;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		E2894A8376E3553375B8FFA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E7137DF86E852DD6DF906072 /* Avisos */;
+			targetProxy = 30CB8244122AE97865A4E6A9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		0A1CBEBAD02DA78DAB4E008C /* Frameworks */ = {
@@ -68,6 +89,7 @@
 			children = (
 				E4E9898C1DCC46AA4975862A /* Avisos */,
 				D969F0682A62AB6142FCC905 /* Config */,
+				7AAD86F061859053773099C7 /* AvisosUITests.swift */,
 				29458845E3F4860C5D14EE18 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -76,6 +98,7 @@
 			isa = PBXGroup;
 			children = (
 				FF793FE4FAE1FF389E2FBA02 /* Avisos.app */,
+				2DC69E9E9CA02914CB48658D /* AvisosUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -166,6 +189,22 @@
 			productReference = FF793FE4FAE1FF389E2FBA02 /* Avisos.app */;
 			productType = "com.apple.product-type.application";
 		};
+		431D5C304C6AC2E6F9558AC1 /* AvisosUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D4FD82D8856BF1FF2A3CD21 /* Build configuration list for PBXNativeTarget "AvisosUITests" */;
+			buildPhases = (
+				05A840A41A889DF7B4A52DE7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E2894A8376E3553375B8FFA6 /* PBXTargetDependency */,
+			);
+			name = AvisosUITests;
+			productName = AvisosUITests;
+			productReference = 2DC69E9E9CA02914CB48658D /* AvisosUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -178,6 +217,10 @@
 				TargetAttributes = {
 					E7137DF86E852DD6DF906072 = {
 						CreatedOnToolsVersion = 26.0;
+					};
+					431D5C304C6AC2E6F9558AC1 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = E7137DF86E852DD6DF906072;
 					};
 				};
 			};
@@ -195,6 +238,7 @@
 			projectRoot = "";
 			targets = (
 				E7137DF86E852DD6DF906072 /* Avisos */,
+				431D5C304C6AC2E6F9558AC1 /* AvisosUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -233,6 +277,14 @@
 				77D6A562A27B888326B9A0C4 /* HomeView.swift in Sources */,
 				17F059A4F1E248B864EE5398 /* NewReminderView.swift in Sources */,
 				42D78AC9BD90A673C04D0B80 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05A840A41A889DF7B4A52DE7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2006109B71E4B23EBB258AF /* AvisosUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -327,6 +379,34 @@
 			};
 			name = Release;
 		};
+		CBA219E34A248246EFF7EC35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = es.avisosdevoz.k7m2x9q4.pruebas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Avisos;
+			};
+			name = Debug;
+		};
+		9DD6AA0E71FA7CD3BDE873CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = es.avisosdevoz.k7m2x9q4.pruebas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Avisos;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -344,6 +424,15 @@
 			buildConfigurations = (
 				5123250F552659F3230B8064 /* Debug */,
 				9CC4E73B94DFFFAF1A832E3F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8D4FD82D8856BF1FF2A3CD21 /* Build configuration list for PBXNativeTarget "AvisosUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBA219E34A248246EFF7EC35 /* Debug */,
+				9DD6AA0E71FA7CD3BDE873CD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
