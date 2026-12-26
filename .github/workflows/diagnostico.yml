@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, xcode-27]
+        mac: [macos-26, macos-26-intel, xcode-27]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
@@ -28,27 +28,14 @@ jobs:
           xcodebuild build-for-testing -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_ALLOWED=YES > salida/compilar.log 2>&1 || (grep -E "error:" salida/compilar.log; exit 1)
       - name: Ver la firma
         run: codesign -dv --verbose=2 build/Build/Products/Debug-iphonesimulator/Avisos.app 2>&1 | head -8
-      - name: Dar permisos con la prueba básica
+      - name: Usar la app y tocar los avisos
         run: |
-          xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:AvisosUITests/AvisosUITests/test1_FlujoCompleto > salida/pruebas.log 2>&1 || true
-          grep -E "^PERMISO|error:|Test Case.*(passed|failed)" salida/pruebas.log
-      - name: Probar variantes sin herramientas de prueba en medio
-        run: |
-          app=es.avisosdevoz.k7m2x9q4
-          pid() { xcrun simctl spawn "$SIM" launchctl list | awk '/com.apple.SpringBoard/{print $1}' | head -1; }
-          for v in normal normal-boton propio propio-boton; do
-            a=$(pid)
-            xcrun simctl launch "$SIM" $app -PRUEBA $v >/dev/null; sleep 6
-            xcrun simctl terminate "$SIM" $app || true
-            for t in 1 2 3 4 5 6; do sleep 5; xcrun simctl io "$SIM" screenshot "/tmp/capturas/$v-$t.png" >/dev/null 2>&1 || true; done
-            sleep 20; b=$(pid)
-            echo "VARIANTE $v: SpringBoard antes=$a despues=$b" | tee -a salida/variantes.txt
-            sleep 15
+          t=AvisosUITests/AvisosUITests
+          case "${{ matrix.mac }}" in xcode-27) o=test7_TocarLaNotificacion;; *) o=test6_EscucharEnLaAlarma;; esac
+          for k in test1_FlujoCompleto $o; do
+            xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:$t/$k > salida/$k.log 2>&1 || true
+            grep -E "^CAPTURA|^PERMISO|^ALARMA|^ESCUCHAR|^NOTIFICACION|error:|Test Case.*(passed|failed)" salida/$k.log | cut -c1-240 | tee -a salida/resumen.txt
           done
-      - name: Usar la app entera
-        run: |
-          xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -parallel-testing-enabled NO > salida/pruebas2.log 2>&1 || true
-          grep -E "^CAPTURA|^PERMISO|^ALARMA|^ESCUCHAR|^NOTIFICACION|error:|Test Case.*(passed|failed)|Executed" salida/pruebas2.log | cut -c1-240 | head -80
       - name: Recoger resultados
         if: always()
         run: |

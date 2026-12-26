@@ -21,7 +21,7 @@ enum PruebaAlarma {
             sound = name
         }
         let request = AlertRequest(id: UUID(), title: "Ir a comprar", body: "", date: Date().addingTimeInterval(12),
-                                   sound: sound, reminderID: mode.contains("boton") ? UUID() : nil)
+                                   sound: sound, reminderID: mode.contains("boton") ? ReminderStore.shared.reminders.first?.id : nil)
         do {
             let style = try await AlertCenter.schedule(request, preferred: .alarm, askIfNeeded: true)
             NSLog("PRUEBA \(mode): programada como \(style.rawValue), sonido \(sound ?? "normal")")

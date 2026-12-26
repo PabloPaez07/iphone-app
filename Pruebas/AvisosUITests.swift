@@ -17,7 +17,7 @@ final class AvisosUITests: XCTestCase {
         print("CAPTURA \(name)")
     }
 
-    private func allow(_ name: String, timeout: TimeInterval = 20) {
+    private func allow(_ name: String, timeout: TimeInterval = 12) {
         let end = Date().addingTimeInterval(timeout)
         while Date() < end {
             for label in ["Allow", "Permitir", "OK"] {
@@ -169,5 +169,46 @@ final class AvisosUITests: XCTestCase {
         app.buttons["Borrar"].firstMatch.tap()
         XCTAssertTrue(element("Graba tu primer aviso").waitForExistence(timeout: 15), "No se borra")
         shot("16-borrado")
+    }
+
+    /// Se toca «Escuchar» en la alarma con la app cerrada. Con el tono normal, porque el simulador
+    /// de iOS 26 se cierra al reproducir sonidos propios.
+    func test6_EscucharEnLaAlarma() {
+        app.launchArguments += ["-PRUEBA", "normal-boton"]
+        app.launch()
+        XCTAssertTrue(element("Ir a comprar").waitForExistence(timeout: 30))
+        sleep(4)
+        app.terminate()
+        let listen = springboard.buttons.matching(NSPredicate(format: "label CONTAINS 'Escuchar'")).firstMatch
+        let rang = listen.waitForExistence(timeout: 90)
+        print("ALARMA con la app cerrada: \(rang)")
+        sleep(3)
+        shot("20-alarma-app-cerrada")
+        XCTAssertTrue(rang)
+        guard rang else { return }
+        listen.tap()
+        let opened = app.wait(for: .runningForeground, timeout: 60)
+        sleep(2)
+        shot("21-tras-escuchar")
+        print("ESCUCHAR abre la app: \(opened), reproduciendo: \(app.buttons["Parar"].exists)")
+        XCTAssertTrue(opened)
+    }
+
+    func test7_TocarLaNotificacion() {
+        openSettings()
+        button("Probar dentro de 10").tap()
+        sleep(2)
+        app.terminate()
+        let banner = springboard.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Prueba: Ir a comprar'")).firstMatch
+        let rang = banner.waitForExistence(timeout: 90)
+        print("NOTIFICACION con la app cerrada: \(rang)")
+        XCTAssertTrue(rang)
+        guard rang else { return }
+        banner.tap()
+        let opened = app.wait(for: .runningForeground, timeout: 60)
+        sleep(2)
+        shot("22-tras-tocar-notificacion")
+        print("NOTIFICACION abre la app: \(opened), reproduciendo: \(app.buttons["Parar"].exists)")
+        XCTAssertTrue(opened)
     }
 }
