@@ -83,7 +83,7 @@ struct Waveform: View {
     }
 }
 
-/// Elegir día y hora: unos cuantos atajos y el calendario.
+/// Elegir día y hora: unos cuantos atajos y, para lo demás, el calendario y el reloj de iOS.
 struct WhenSection: View {
     @Binding var date: Date
     @State private var quickTimes = QuickTime.options()
@@ -102,12 +102,28 @@ struct WhenSection: View {
                 .padding(.vertical, 4)
             }
             DatePicker(
-                "Día y hora",
+                "Día",
                 selection: $date,
-                in: Date()...,
-                displayedComponents: [.date, .hourAndMinute]
+                in: Calendar.spanish.startOfDay(for: Date())...,
+                displayedComponents: .date
             )
-            .datePickerStyle(.graphical)
+            // Sin límite: así se puede poner la hora antes que el día. Al guardar se comprueba.
+            DatePicker("Hora", selection: $date, displayedComponents: .hourAndMinute)
         }
+    }
+}
+
+/// Botón para guardar, que dice cuándo va a sonar el aviso.
+struct SaveButton: View {
+    let title: String
+    let date: Date
+    let isSaving: Bool
+    let action: () -> Void
+
+    private var isPast: Bool { date.atStartOfMinute <= Date() }
+
+    var body: some View {
+        WideButton(title: title, subtitle: isPast ? "Esa hora ya ha pasado" : date.fullText(), action: action)
+            .disabled(isPast || isSaving)
     }
 }
