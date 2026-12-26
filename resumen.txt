@@ -1,0 +1,19 @@
+CAPTURA 01-vacia
+CAPTURA permiso-microfono
+PERMISO microfono: Allow
+CAPTURA 02-grabando
+CAPTURA 03-formulario
+CAPTURA 04-hora
+PERMISO selectores de fecha: 2, true
+CAPTURA permiso-alarmas
+PERMISO alarmas: Allow
+PERMISO notificaciones: no lo ha pedido
+CAPTURA 05-lista
+CAPTURA 06-editar
+CAPTURA 07-lista-manana
+Test Case '-[AvisosUITests.AvisosUITests test1_FlujoCompleto]' passed (145.378 seconds).
+ALARMA con la app cerrada: true
+CAPTURA 20-alarma-app-cerrada
+CAPTURA 21-tras-escuchar
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:193: error: -[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma] : Failed to get matching snapshots: Error getting main window kAXErrorServerNotFound
+Test Case '-[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma]' failed (186.150 seconds).

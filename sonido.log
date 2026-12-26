@@ -1,0 +1,95 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-26 02:55:04.733 Df Avisos[8777:77c1] (Foundation) PRUEBA micrófono: grabando de verdad
+2026-12-26 02:57:44.629 Df CoreSimulatorBridge[1351:b90f] Requesting launch of es.avisosdevoz.k7m2x9q4 with options: {
+    "activate_suspended" = 0;
+    arguments =     (
+        "-AppleLanguages",
+        "(es)",
+        "-AppleLocale",
+        "es_ES",
+        "-PRUEBA",
+        "normal-boton"
+    );
+    binpref = arm64;
+    environment =     {
+        "APP_DISTRIBUTOR_ID_OVERRIDE" = "com.apple.AppStore";
+        "CA_ASSERT_MAIN_THREAD_TRANSACTIONS" = 0;
+        "CA_DEBUG_TRANSACTIONS" = 0;
+        "DYLD_FRAMEWORK_PATH" = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator";
+        "DYLD_INSERT_LIBRARIES" = "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/usr/lib/libRPAC.dylib";
+        "DYLD_LIBRARY_PATH" = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator";
+        "LLVM_PROFILE_FILE" = "/dev/null";
+        NSUnbufferedIO = YES;
+        "OS_ACTIVITY_
+2026-12-26 02:57:51.991 Df runningboardd[1324:ab0b] [com.apple.runningboard:job_oversize] 'app<es.avisosdevoz.k7m2x9q4((null))>' Constructed job description:
+<dictionary: 0x106df30c0> { count = 23, transaction: 0, voucher = 0x0, contents =
+	"ProcessType" => <string: 0x106de7ab0> { string cache = 0x0, length = 3, contents = "App" }
+	"EnableTransactions" => <bool: 0x1e6e64560>: false
+	"_ManagedBy" => <string: 0x106c14cc0> { string cache = 0x0, length = 22, contents = "com.apple.runningboard" }
+	"RootedSimulatorPath" => <bool: 0x1e6e64540>: true
+	"StandardOutPath" => <string: 0x103bea820> { string cache = 0x0, length = 12, contents = "/dev/ttys001" }
+	"CFBundleIdentifier" => <string: 0x103be9e30> { string cache = 0x0, length = 23, contents = "es.avisosdevoz.k7m2x9q4" }
+	"_ResourceCoalition" => <string: 0x106de6430> { string cache = 0x0, length = 36, contents = "app<es.avisosdevoz.k7m2x9q4((null))>" }
+	"_POSIXSpawnTelemetryPageIn" => <bool: 0x1e6e64540>: true
+	"ThrottleInterval" => <int64: 0xac347e6872678617>: 2147483647
+	"StandardErrorPath" => <string: 0x103bea5b0> { string cache = 0x0, length = 12, contents = "/dev/ttys001" }
+	"MachServices" => <dictionary: 0x106df33c0> { count = 0, transaction: 0, voucher = 0x0, contents =
+	}
+	"EnablePressuredExit" => <bool: 0x1e6e64560>: false
+	"InitialTaskRole" => <int64: 0xac347e6b8d9879e7>: 1
+	"UserName" => <string: 0x106de5710> { string cache = 0x0, length = 6, contents = "mobile" }
+	"EnvironmentVariables" => <dictionary: 0x106df0480> { count = 24, transaction: 0, voucher = 0x0, contents =
+		"TMPDIR" => <string: 0x106de4960> { string cache = 0x0, length = 164, contents = "/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Containers/Data/Application/21FDA785-ED81-4BAC-A6ED-BC98D957AF92/tmp" }
+		"XCODE_SCHEME_NAME" => <string: 0x106de5680> { string cache = 0x0, length = 6, contents = "Avisos" }
+		"DYLD_FRAMEWORK_PATH" => <string: 0x103909d40> { string cache = 0x0, length = 85, contents = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator" }
+		"CA_DEBUG_TRANSACTIONS" => <string: 0x103909620> { string cache = 0x0, length = 1, contents = "0" }
+		"PERFC_ENABLE_EXTENDED_DIAGNOSTIC_FORMAT" => <string: 0x106de4f30> { string cache = 0x0, length = 1, contents = "1" }
+		"HOME" => <string: 0x106de73f0> { string cache = 0x0, length = 160, contents = "/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Containers/Data/Application/21FDA785-ED81-4BAC-A6ED-BC98D957AF92" }
+		"PERFC_ENABLE_PROFILE_MODE" => <string: 0x106de7450> { string cache = 0x0, length = 1, contents = "1" }
+		"OS_ACTIVITY_DT_MODE" => <string: 0x106de6a90> { string cache = 0x0, length = 3, contents = "YES" }
+		"SWIFT_BACKTRACE" => <string: 0x106de53e0> { string cache = 0x0, length = 9, contents = "enable=no" }
+		"__XPC_DYLD_FRAMEWORK_PATH" => <string: 0x10390a130> { string cache = 0x0, length = 85, contents = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator" }
+		"CFFIXED_USER_HOME" => <string: 0x106de56e0> { string cache = 0x0, length = 160, contents = "/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Containers/Data/Application/21FDA785-ED81-4BAC-A6ED-BC98D957AF92" }
+		"APP_DISTRIBUTOR_ID_OVERRIDE" => <string: 0x106de6d90> { string cache = 0x0, length = 18, contents = "com.apple.AppStore" }
+		"TERM" => <string: 0x106de7090> { string cache = 0x0, length = 4, contents = "dumb" }
+		"__XPC_LLVM_PROFILE_FILE" => <string: 0x106de4d20> { string cache = 0x0, length = 9, contents = "/dev/null" }
+		"NSUnbufferedIO" => <string: 0x106de76f0> { string cache = 0x0, length = 3, contents = "YES" }
+		"__XPC_DYLD_LIBRARY_PATH" => <string: 0x10390b9f0> { string cache = 0x0, length = 85, contents = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator" }
+		"PERFC_RESET_INSERT_LIBRARIES" => <string: 0x106de6c10> { string cache = 0x0, length = 1, contents = "1" }
+		"PERFC_SUPPRESS_SYSTEM_REPORTS" => <string: 0x106de4a80> { string cache = 0x0, length = 1, contents = "1" }
+		"DYLD_INSERT_LIBRARIES" => <string: 0x1039a3870> { string cache = 0x0, length = 232, contents = "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/usr/lib/libRPAC.dylib" }
+		"__XCODE_BUILT_PRODUCTS_DIR_PATHS" => <string: 0x10390a0a0> { string cache = 0x0, length = 85, contents = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator" }
+		"OS_ACTIVITY_MODE" => <string: 0x106de5050> { string cache = 0x0, length = 4, contents = "info" }
+		"DYLD_LIBRARY_PATH" => <string: 0x106de70c0> { string cache = 0x0, length = 85, contents = "/Users/runner/work/iphone-app/iphone-app/build/Build/Products/Release-iphonesimulator" }
+		"LLVM_PROFILE_FILE" => <string: 0x1039093e0> { string cache = 0x0, length = 9, contents = "/dev/null" }
+		"CA_ASSERT_MAIN_THREAD_TRANSACTIONS" => <string: 0x1039097d0> { string cache = 0x0, length = 1, contents = "0" }
+	}
+	"_AdditionalProperties" => <dictionary: 0x106df04e0> { count = 1, transaction: 0, voucher = 0x0, contents =
+		"RunningBoard" => <dictionary: 0x106df28e0> { count = 3, transaction: 0, voucher = 0x0, contents =
+			"Managed" => <bool: 0x1e6e64540>: true
+			"RunningBoardLaunchedIdentity" => <dictionary: 0x106df26a0> { count = 2, transaction: 0, voucher = 0x0, contents =
+				"TYPE" => <int64: 0xac347e6b8d9879ff>: 2
+				"EAI" => <string: 0x106c15cb0> { string cache = 0x0, length = 23, contents = "es.avisosdevoz.k7m2x9q4" }
+			}
+			"RunningBoardLaunched" => <bool: 0x1e6e64540>: true
+		}
+	}
+	"ExitTimeOut" => <int64: 0xac347e6b8d9879e7>: 1
+	"Label" => <string: 0x106c145a0> { string cache = 0x0, length = 57, contents = "UIKitApplication:es.avisosdevoz.k7m2x9q4[9726][rb-legacy]" }
+	"WaitForDebugger" => <bool: 0x1e6e64540>: true
+	"MaterializeDatalessFiles" => <bool: 0x1e6e64540>: true
+	"_LaunchType" => <int64: 0xac347e6b8d9879f7>: 3
+	"ProgramArguments" => <array: 0x106c150b0> { count = 7, capacity = 8, contents =
+		0: <string: 0x103908d20> { string cache = 0x0, length = 180, contents = "/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Containers/Bundle/Application/3559F540-1BCB-4770-B38D-06CD025AC182/Avisos.app/Avisos" }
+		1: <string: 0x1039091d0> { string cache = 0x0, length = 15, contents = "-AppleLanguages" }
+		2: <string: 0x103908660> { string cache = 0x0, length = 4, contents = "(es)" }
+		3: <string: 0x1039094a0> { string cache = 0x0, length = 12, contents = "-AppleLocale" }
+		4: <string: 0x103908180> { string cache = 0x0, length = 5, contents = "es_ES" }
+		5: <string: 0x10390a100> { string cache = 0x0, length = 7, contents = "-PRUEBA" }
+		6: <string: 0x103908450> { string cache = 0x0, length = 12, contents = "normal-boton" }
+	}
+	"Program" => <string: 0x10390b8a0> { string cache = 0x0, length = 180, contents = "/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Containers/Bundle/Application/3559F540-1BCB-4770-B38D-06CD025AC182/Avisos.app/Avisos" }
+}
+2026-12-26 02:58:07.537 Df Avisos[15805:c1d9] (Foundation) PRUEBA normal-boton: programada como alarm, sonido normal
+2026-12-26 03:01:40.268 Df log[25935:0] [com.apple.log:] log run noninteractively, parent: 1314 (launchd_sim), args: 'log' 'show' '--last' '30m' '--style' 'compact' '--predicate' 'eventMessage CONTAINS "PRUEBA" OR eventMessage CONTAINS "externalToneFileURL" OR eventMessage CONTAINS "ringer switch"'

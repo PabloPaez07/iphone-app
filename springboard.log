@@ -1,0 +1,670 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-26 02:49:57.666 Df SpringBoard[1321:1dc2] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.PosterBoard>:1468] Dropping launch assertion.
+2026-12-26 02:49:58.627 Df SpringBoard[1321:1dbf] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.AccessibilityUIServer>:1401] Dropping launch assertion.
+2026-12-26 02:50:02.075 Df SpringBoard[1321:1dbd] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-26 02:50:02.075 Df SpringBoard[1321:1dbd] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-26 02:50:02.075 Df SpringBoard[1321:1dbd] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x104be0640>
+2026-12-26 02:50:02.075 Df SpringBoard[1321:1dbd] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x104be0640>
+2026-12-26 02:50:02.092 Df SpringBoard[1321:1cfc] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x1050026c0>
+2026-12-26 02:50:02.667 Df SpringBoard[1321:299c] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x1050bdf10; state: requestAcquire; requested: 3340123930 approx:02:50:02.683; waited: 0s 3ms; descriptor: <BLSAssertionDescriptor: 0x105158720; explanation: inactiveBacklight> attributes = {
+    <BLSTouchLockAttribute: 0x104a91430>;
+}; identifier: <BLSAssertionIdentifier: 0x1051586c0; clientPid: 1321; hostPid: 1321; count: 1>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:50:02.668 Df SpringBoard[1321:299c] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x1050be990; state: requestAcquire; requested: 3340348573 approx:02:50:02.693; waited: 0s 6ms; descriptor: <BLSAssertionDescriptor: 0x105159780; explanation: "alwaysFillFlipbook default set"> attributes = {
+    <BLSAlwaysFillFlipbookAttribute: 0x104a915a0>;
+}; identifier: <BLSAssertionIdentifier: 0x1051598c0; clientPid: 1321; hostPid: 1321; count: 2>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:50:02.671 Df SpringBoard[1321:299c] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x1050bf170; state: requestAcquire; requested: 3340560778 approx:02:50:02.702; waited: 0s 0ms; descriptor: <BLSAssertionDescriptor: 0x105159a20; explanation: "Prevent watchdog during startup"> attributes = {
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x104a91790>;
+    <BLSDisableBacklightWatchdogsAttribute: 0x104a91780>;
+}; identifier: <BLSAssertionIdentifier: 0x105159840; clientPid: 1321; hostPid: 1321; count: 3>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:50:02.702 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Backlight] Releasing low-power-mode always-on-disable assertion
+2026-12-26 02:50:02.865 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x1051fc7c0; suspendProximitySensor: YES; pocketTouchesExpected: NO; digitizerMode: tapToWake; displayState: <unspecified>; source: invalid; sensorModeController: 0x105228280; reason: boot>
+2026-12-26 02:50:02.871 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x1051fc880; suspendProximitySensor: YES; pocketTouchesExpected: NO; digitizerMode: tapToWake; displayState: <unspecified>; source: boot; sensorModeController: 0x105228280; reason: backlight-off>
+2026-12-26 02:50:02.871 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x1051fc0c0; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: off; source: boot; sensorModeController: 0x105228280; reason: backlight-off>
+2026-12-26 02:50:02.871 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x1051fc7c0; suspendProximitySensor: YES; pocketTouchesExpected: NO; digitizerMode: tapToWake; displayState: <unspecified>; source: invalid; sensorModeController: 0x105228280; reason: boot>
+2026-12-26 02:50:03.062 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] -[SBDisplayAssertionCoordinator (0x105262bc0) rootDisplayDidConnect:] told root display connected Main
+2026-12-26 02:50:03.063 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] -[SBDisplayAssertionCoordinator (0x105262bc0) activateAssertionsForDisplay:] activating assertions for display Main
+2026-12-26 02:50:03.063 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] stack[Main] activating assertions for display
+2026-12-26 02:50:03.088 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] stack[Main] acquiring new assertion: <SBDisplayAssertion: 0x1051feac0; level: .PersistentUI; deactivationReasonsWhenActive: (
+); stack: <_SBDisplayAssertionStack: 0x105104510; display: Main>>
+2026-12-26 02:50:03.088 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] stack[Main] assertion preferences changed. assertion: <SBDisplayAssertion: 0x1051feac0; level: .PersistentUI; deactivationReasonsWhenActive: (
+); stack: <_SBDisplayAssertionStack: 0x105104510; display: Main>>; preferences: <SBDisplayAssertionPreferences: 0x1051feb40; wantsControl: YES; arrangement: 0x0; disableSystemIdleSleepReason: 0x0; powerLogEntry: <SBDisplayPowerLogEntry: 0x1051febc0; displayName: LCD; canvasSize: {1179, 2556}; nativeSize: {1179, 2556}; windowingMode: Medusa; zoomLevel: Invalid>; cloneMirroringMode: <.Invalid>; displayState: .Blanked; displayContentMirroringState: .Custom>
+2026-12-26 02:50:03.088 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayControlling] -[SBDisplayManager (0x10521c7e0) assertionCoordinator:updatedAssertionPreferences:oldPreferences:forDisplay:] assertion preferences changed. reevaluating
+2026-12-26 02:50:03.088 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayControlling] -[SBDisplayManager (0x10521c7e0) assertionCoordinator:updatedAssertionPreferences:oldPreferences:forDisplay:] assertion preferences changed. done reevaluating
+2026-12-26 02:50:03.089 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] stack[Main] assertion data changed. calling back to delegates
+2026-12-26 02:50:03.089 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:DisplayAssertions] stack[Main] informing assertion it gained control of display. assertion: <SBDisplayAssertion: 0x1051feac0; level: .PersistentUI; deactivationReasonsWhenActive: (
+); stack: <_SBDisplayAssertionStack: 0x105104510; display: Main>>
+2026-12-26 02:50:03.121 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:(FBSceneManager):com.apple.springboard acq:0x1052cc9e0 count:1
+2026-12-26 02:50:03.125 Df SpringBoard[1321:299c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x104be0640> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x104b47800>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 138 (elapsed = 1))
+2026-12-26 02:50:03.125 Df SpringBoard[1321:299c] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x104be0640> for task identifier: 1
+2026-12-26 02:50:03.151 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:(FBSceneManager):com.apple.springboard acq:0x1052ccda0 count:2
+2026-12-26 02:50:03.151 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) invalidate acq:0x1052cc9e0 count:2
+2026-12-26 02:50:03.167 Df SpringBoard[1321:1cfc] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
+2026-12-26 02:50:04.769 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <Highest>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:04.776 Df SpringBoard[1321:1cfc] [com.apple.BackBoard:MousePointer] <BSCompoundAssertion:0x1052e3340> (suppressAllMouseEvents) acquire for reason:SpringBoard policy acq:0x10533de60 count:1
+2026-12-26 02:50:04.875 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <CoverSheet>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:04.883 E  SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] Style change requested outside of SBWindowSceneStatusBarSettingsAssertion
+2026-12-26 02:50:04.985 E  SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] Style change requested outside of SBWindowSceneStatusBarSettingsAssertion
+2026-12-26 02:50:05.014 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:com.apple.springboard(FBSceneManager):SystemAperture acq:0x10646a820 count:2
+2026-12-26 02:50:05.015 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:com.apple.springboard(FBSceneManager):SystemAperture acq:0x10646a5e0 count:3
+2026-12-26 02:50:05.015 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) invalidate acq:0x10646a820 count:3
+2026-12-26 02:50:05.115 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <SystemAperture>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:05.116 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:SystemApertureAccessibility] AXZoom Level Or Standby Mode Changed. _axZoomActiveAndEnabled: NO, AXSZoomTouchEnabled(): NO, _zoomAnimationAssertions: NO, _zoomSerficesReportedAXisZooming: NO
+2026-12-26 02:50:05.122 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <SystemAperture>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:05.171 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:SystemApertureController] Created layout assertion: <SBSystemApertureLayoutAssertion: 0x1052c5e00; max layout mode: minimal; reason: [A7099498-88A7-45B2-9455-B786531CA60E] begin rotation to portrait; isValid: YES
+2026-12-26 02:50:05.183 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:SystemApertureController] Invalidated layout assertion: <SBSystemApertureLayoutAssertion: 0x1052c5e00; max layout mode: minimal; reason: [A7099498-88A7-45B2-9455-B786531CA60E] begin rotation to portrait; isValid: NO; reason: end rotation to portrait
+2026-12-26 02:50:05.221 E  SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] Style change requested outside of SBWindowSceneStatusBarSettingsAssertion
+2026-12-26 02:50:05.243 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:com.apple.springboard(FBSceneManager):SuperHighLevelSystemAperture acq:0x1064d2480 count:3
+2026-12-26 02:50:05.243 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) acquire for reason:com.apple.springboard(FBSceneManager):SuperHighLevelSystemAperture acq:0x1064d2240 count:4
+2026-12-26 02:50:05.243 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ShellScene] <BSCompoundAssertion:0x1051ff080> (SBSceneRenderingEnvironmentManager-main) invalidate acq:0x1064d2480 count:4
+2026-12-26 02:50:05.259 E  SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] Style change requested outside of SBWindowSceneStatusBarSettingsAssertion
+2026-12-26 02:50:08.983 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:KeyboardFocus] <BSCompoundAssertion:0x106400640> (keyboardFocusObservers) acquire for reason:SBMainSwitcherControllerCoordinator-0x1067aad80 acq:0x1065969a0 count:1
+2026-12-26 02:50:09.029 F  SpringBoard[1321:2998] [com.apple.network:] tcp_fallback_watcher_fallback_inuse called with null watcher
+2026-12-26 02:50:09.358 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsKit:Client] [Notification Long Press Gesture] Wants proximity sensor assertion for NotificationDeviceWake [ proximity-sensor: NO screen: YES view: NO covered-since-wake: NO ]: NO
+2026-12-26 02:50:09.358 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsKit:Client] [Notification Long Press Gesture] Wants proximity sensor assertion for NotificationLongPress [ proximity-sensor: NO screen: YES view: NO notifications: NO pull-down: NO ]: NO
+2026-12-26 02:50:09.421 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Setup
+2026-12-26 02:50:09.421 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Device blocked
+2026-12-26 02:50:09.421 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] SBLockScreenManager - Removing a wallet pre-arm disable assertion for reason: Phone call
+2026-12-26 02:50:09.422 Df SpringBoard[1321:29a6] [com.apple.CoreTelephony:Packet] Calling _CTServerConnectionDormancySuspendAssertionCreate() for name = com.apple.springboard assertion = true
+2026-12-26 02:50:09.428 Df SpringBoard[1321:1cfc] [com.apple.PosterBoardUIServices:MotionEvents] PRUISDeviceMotionDisablementAssertionManager - Acquiring device motion disable assertion with reason PosterClientDidDisableMotionEvents, already acquired reasons: (null)
+2026-12-26 02:50:09.428 Df SpringBoard[1321:1cfc] [com.apple.PosterBoardUIServices:MotionEvents] PRUISDeviceMotionDisablementAssertionManager - Device Motion is disabled, assertions taken: {(
+    PosterClientDidDisableMotionEvents
+)}
+2026-12-26 02:50:10.217 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:IdleTimer] SBDashBoardIdleTimerProvider - Skipping remove disabled reason: CSCoverSheetTransitioningReason as it doesn't exist in _disabledIdleTimerAssertions
+2026-12-26 02:50:10.284 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Instantiating banner suppression assertion for reason: SBUIStartupToHomescreenAnimationController
+2026-12-26 02:50:10.287 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard.auth:Assertions] Adding authentication assertion <SBFAuthenticationAssertion: 0x106b37ea0; reason: UI unlocked; type: KeybagUnlock; valid: NO; activationDate: "2026-12-26 02:50:10.322 +0000">
+2026-12-26 02:50:10.698 Df SpringBoard[1321:1cfc] [com.apple.PersistentConnection:interfaceManager] <PCPersistentInterfaceManager: 0x11583cf00> _updateWWANInterfaceUpState wasUp NO isUp NO wantsInterfaceAssertion NO avoidWWANOnCall NO
+2026-12-26 02:50:10.743 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:IdleTimer] SBIdleTimerGlobalCoordinator - Idle timer disable assertion: Disabling idle timer for reason: SBDisableAutoDim user default.
+2026-12-26 02:50:10.794 Df SpringBoard[1321:21a9] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x115946d10; state: requestAcquire; requested: 3535519352 approx:02:50:10.829; waited: 0s 0ms; descriptor: <BLSAssertionDescriptor: 0x106bb6dc0; explanation: BacklightEvent> attributes = {
+    <BLSHDisableFlipbookPowerSavingAttribute: 0x1158fca00; reasonCode: 1>;
+}; identifier: <BLSAssertionIdentifier: 0x115904900; clientPid: 1321; hostPid: 1321; count: 4>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:50:10.796 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x115902c40; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: boot; sensorModeController: 0x105228280; reason: backlight-on>
+2026-12-26 02:50:10.797 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x1051fc0c0; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: off; source: boot; sensorModeController: 0x105228280; reason: backlight-off>
+2026-12-26 02:50:10.797 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x1051fc880; suspendProximitySensor: YES; pocketTouchesExpected: NO; digitizerMode: tapToWake; displayState: <unspecified>; source: boot; sensorModeController: 0x105228280; reason: backlight-off>
+2026-12-26 02:50:10.798 Df SpringBoard[1321:299e] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x1050bdf10; state: requestCanceled; acquired: 3340471375 approx:02:50:02.702; duration: 8s 131ms; descriptor: <BLSAssertionDescriptor: 0x105158720; explanation: inactiveBacklight> attributes = {
+    <BLSTouchLockAttribute: 0x104a91430>;
+}; identifier: <BLSAssertionIdentifier: 0x1051586c0; clientPid: 1321; hostPid: 1321; count: 1>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:50:11.152 A  SpringBoard[1321:299e] (DoNotDisturb) com.apple.donotdisturb.DNDModeSelectionService.activeModeAssertion
+2026-12-26 02:50:11.153 Df SpringBoard[1321:299e] [com.apple.donotdisturb:ModeSelection] [com.apple.focus.activity-manager:20A9CF80-DA1A-44E8-9D07-38C6247CA5C5] Getting active mode assertion; not restricted by client identifier
+2026-12-26 02:50:11.153 Df SpringBoard[1321:299e] [com.apple.donotdisturb:ModeSelection] [com.apple.focus.activity-manager:20A9CF80-DA1A-44E8-9D07-38C6247CA5C5] Got mode assertion, assertion=(null)
+2026-12-26 02:50:11.153 Df SpringBoard[1321:299e] [com.apple.focus:Activities] [<FCActivityManager: 0x10539e6c0; _identifier: com.apple.springboard>] Updating active mode assertion: (null)
+2026-12-26 02:50:11.251 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] adding status bar settings assertion: <SBWindowSceneStatusBarSettingsAssertion: 0x117ddd350> {
+    settings = <SBStatusBarSettings: 0x1158ff3f0; alpha: 0> {
+        style = UIStatusBarStyleLightContent;
+        hiddenParts = none;
+        legibilitySettings = <_UILegibilitySettings: 0x106420ae0; style: Light> {
+            primaryColor = UIExtendedGrayColorSpace 1 1;
+            secondaryColor = UIExtendedGrayColorSpace 1 0.45;
+            shadowColor = UIExtendedGrayColorSpace 0 1;
+            contentColor = 0x0;
+        };
+    };
+    level = homescreen;
+    reason = SBHomeScreenStatusBar;
+}
+2026-12-26 02:50:11.960 F  SpringBoard[1321:29a2] [com.apple.Biome:BiomeGeneral] Event class 'ATXUIEvent' missing from NSKeyedUnarchiver allowedClasses
+2026-12-26 02:50:12.020 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] adding status bar settings assertion: <SBWindowSceneStatusBarSettingsAssertion: 0x1183f1a70> {
+    settings = <SBStatusBarSettings: 0x117f136d0; alpha: 1> {
+        hiddenParts = none;
+    };
+    level = homescreen;
+    reason = show on homescreen backstop;
+}
+2026-12-26 02:50:12.077 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <TransientOverlayPresentation>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:12.130 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <Switcher>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Always;
+    homeAffordanceDrawingSuppression: Suppress;
+    assertIsAboveParticipantIdentifiers: [];
+    associatedSceneIdentifiersToSuppressInSystemAperture: {(
+)};
+    associatedBundleIdentifiersToSuppressInSystemAperture: {(
+)};
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:12.143 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <HUD>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:12.232 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0f100-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:50:12.233 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0f100-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--162.67w-162.67h-27
+2026-12-26 02:50:12.247 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0ea00-Timeline[com.apple.news::com.apple.news.widget:today:systemExtraLargePortrait::344.67/557.33/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.news.widget/today/systemExtraLargePortrait--344.67w-557.33h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:50:12.248 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0ea00-Timeline[com.apple.news::com.apple.news.widget:today:systemExtraLargePortrait::344.67/557.33/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemExtraLargePortrait--344.67w-557.33h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.news.widget/today/systemExtraLargePortrait--344.67w-557.33h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.news.widget/today/systemExtraLargePortrait--344.67w-557.33h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSUnd
+2026-12-26 02:50:12.259 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0f800-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemMedium::344.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemMedium--344.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:50:12.260 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x104b0f800-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemMedium::344.67/162.67/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemMedium--344.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemMedium--344.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemMedium--344.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.sna
+2026-12-26 02:50:12.300 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewControllerTouch] [0x104b0f100-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Made cancel touches group assertion: <CHUISWidgetHostCancelTouchesAssertion: 0x119eac580>
+2026-12-26 02:50:12.300 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewControllerTouch] [0x104b0ea00-Timeline[com.apple.news::com.apple.news.widget:today:systemExtraLargePortrait::344.67/557.33/27.65:(null)~(null)]] Made cancel touches group assertion: <CHUISWidgetHostCancelTouchesAssertion: 0x119eac0c0>
+2026-12-26 02:50:12.300 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewControllerTouch] [0x104b0f800-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemMedium::344.67/162.67/27.65:(null)~(null)]] Made cancel touches group assertion: <CHUISWidgetHostCancelTouchesAssertion: 0x119eac600>
+2026-12-26 02:50:12.317 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1c700-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemSmall::162.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemSmall--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:50:12.318 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1c700-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemSmall::162.67/162.67/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Maps.GeneralMapsWidget/com.apple.Maps/systemSmall--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapsho
+2026-12-26 02:50:12.342 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:50:12.342 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.Calenda
+2026-12-26 02:50:12.815 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <HomeScreen>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Yes;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:50:12.949 Df SpringBoard[1321:1cfc] [com.apple.PosterBoardUIServices:MotionEvents] Stopping generating device motion events because of assertion state
+2026-12-26 02:50:13.027 Df SpringBoard[1321:2b4d] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x115946d10; state: requestCanceled; acquired: 3535539562 approx:02:50:10.831; duration: 2s 232ms; descriptor: <BLSAssertionDescriptor: 0x106bb6dc0; explanation: BacklightEvent> attributes = {
+    <BLSHDisableFlipbookPowerSavingAttribute: 0x1158fca00; reasonCode: 1>;
+}; identifier: <BLSAssertionIdentifier: 0x115904900; clientPid: 1321; hostPid: 1321; count: 4>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:50:13.126 F  SpringBoard[1321:29a3] (ProactiveSupport) Could not read asset type descriptor "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppPredictionClient.framework/../Assets.bundle/com.apple.MobileAsset.AssetTypeDescriptor.DuetExpertCenterAsset.plist": Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.MobileAsset.AssetTypeDescriptor.DuetExpertCenterAsset.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppPredictionClient.framework/../Assets.bundle/com.apple.MobileAsset.AssetTypeDescriptor.DuetExpertCenterAsset.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppPredictionClient.framework/../Assets.bundle/com.apple.MobileAsset.AssetTypeDescriptor.DuetExpertCenterAsset.plist, NSUnderlyingError=0x106878b70 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+2026-12-26 02:50:13.151 F  SpringBoard[1321:29a3] (ProactiveSupport) Unable to load Info.plist for default bundle at "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppPredictionClient.framework/../Assets.bundle".
+2026-12-26 02:50:13.245 F  SpringBoard[1321:29a3] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXNotificationManagementMAConstants with extension: plist
+2026-12-26 02:50:13.312 F  SpringBoard[1321:2b3a] [com.apple.coreui:framework] CoreUI: CUIThemeStore: No theme registered with id=0
+2026-12-26 02:50:13.445 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Acquiring backlight assertion with reason count
+2026-12-26 02:50:13.446 Df SpringBoard[1321:2b42] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x105269e30; state: requestAcquire; requested: 3599150726 approx:02:50:13.482; waited: 0s 0ms; descriptor: <BLSAssertionDescriptor: 0x10655de40; explanation: "NotificationUI update for count"> attributes = {
+    <BLSRequestGlobalUnrestrictedFramerateAttribute: 0x11c087190>;
+    <BLSTimeoutDurationAttribute: 0x11c087180; duration: 2s>;
+    <BLSInvalidOnSystemSleepAttribute: 0x11c087280>;
+}; identifier: <BLSAssertionIdentifier: 0x119da4080; clientPid: 1321; hostPid: 1321; count: 5>; service: 0x1050bdea0; observerCount: 1>
+2026-12-26 02:50:13.600 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Backlight assertion NotificationUI update for count acquired
+2026-12-26 02:50:13.610 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Releasing backlight assertion with reason count
+2026-12-26 02:50:13.610 Df SpringBoard[1321:2b65] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x105269e30; state: requestCanceled; acquired: 3599161636 approx:02:50:13.482; duration: 0s 164ms; descriptor: <BLSAssertionDescriptor: 0x10655de40; explanation: "NotificationUI update for count"> attributes = {
+    <BLSRequestGlobalUnrestrictedFramerateAttribute: 0x11c087190>;
+    <BLSTimeoutDurationAttribute: 0x11c087180; duration: 2s>;
+    <BLSInvalidOnSystemSleepAttribute: 0x11c087280>;
+}; identifier: <BLSAssertionIdentifier: 0x119da4080; clientPid: 1321; hostPid: 1321; count: 5>; service: 0x1050bdea0; observerCount: 1> wasPaused:NO
+2026-12-26 02:50:13.630 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5740; com.apple.springboard.productivity-gesture-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.630 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5800; com.apple.springboard.system-notes-presentation-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.630 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a58e0; com.apple.BacklightServices.diagnostics> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.631 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a59a0; com.apple.springboard.configuration-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.631 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a59c0; com.apple.bannerkit.banner-context-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.631 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5ac0; com.apple.springboard.mitigation-session-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.631 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5ae0; com.apple.springboard.capture-button-restriction-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.632 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5c00; com.apple.pegasus.background-pip-service> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.632 F  SpringBoard[1321:1cfc] [com.apple.BoardServices:Bootstrap] domain=com.apple.frontboard service=<BSServiceSpecification: 0x1049a5c80; com.apple.springboard.accessibility-window-hosting> : no listener at extended automatic bootstrap deadline
+2026-12-26 02:50:13.633 Df SpringBoard[1321:2b3e] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x115a54c40; state: requestAcquire; requested: 3603652145 approx:02:50:13.669; waited: 0s 0ms; descriptor: <BLSAssertionDescriptor: 0x105002a40; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - alpha>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x119d35340; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x119d34e80>;
+    <BLSInvalidOnSystemSleepAttribute: 0x119d35610>;
+}; identifier: <BLSAssertionIdentifier: 0x119fe3e80; clientPid: 1321; hostPid: 1321; count: 6>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:50:13.634 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Backlight assertion NotificationUI update for count cancelled without error
+2026-12-26 02:50:13.637 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHLocalAssertionService
+activeAssertions: [
+    1: <BLSAssertion: 0x1050be990; state: acquired; acquired: 3340486615 approx:02:50:02.704; duration: 10s 969ms; descriptor: <BLSAssertionDescriptor: 0x105159780; explanation: "alwaysFillFlipbook default set"> attributes = {
+    <BLSAlwaysFillFlipbookAttribute: 0x104a915a0>;
+}; identifier: <BLSAssertionIdentifier: 0x1051598c0; clientPid: 1321; hostPid: 1321; count: 2>; service: 0x1050bdea0; observerCount: 0>;
+    2: <BLSAssertion: 0x1050bf170; state: acquired; acquired: 3340572312 approx:02:50:02.708; duration: 10s 966ms; descriptor: <BLSAssertionDescriptor: 0x105159a20; explanation: "Prevent watchdog during startup"> attributes = {
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x104a91790>;
+    <BLSDisableBacklightWatchdogsAttribute: 0x104a91780>;
+}; identifier: <BLSAssertionIdentifier: 0x105159840; clientPid: 1321; hostPid: 1321; count: 3>; service: 0x1050bdea0; observerCount: 0>;
+    3: <BLSAssertion: 0x115a54c40; state: acquired; acquired: 3603660034 approx:02:50:13.670; duration: 0s 4ms; descriptor: <BLSAssertionDescriptor: 0x105002a40; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - alpha>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x119d35340; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x119d34e80>;
+    <BLSInvalidOnSystemSleepAttribute: 0x119d35610>;
+}; identifier: <BLSAssertionIdentifier: 0x119fe3e80; clientPid: 1321; hostPid: 1321; count: 6>; service: 0x1050bdea0; observerCount: 0>;
+]; pausedAssertions: [
+]; longHeldAssertions: [
+]
+2026-12-26 02:50:13.637 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHBacklightDisplayStateMachine
+<BLSHBacklightDisplayStateMachine: 0x105110000; displayMode: Live; transitioning: NO; prewarmedDisplayMode: Live; liveAssertion: <SWSystemActivityAssertion: 0x1158c4fc0; identifier: BacklightServices.liveRendering; state: 4; assertionID: 1>; caDisplayState: on; cbDisplayMode: ActiveOn; cbFlipbookState: 3>
+2026-12-26 02:50:13.705 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Banner suppression assertion did invalidate with reason: SBUIStartupToHomescreenAnimationController
+2026-12-26 02:50:13.845 Df SpringBoard[1321:1cfc] [com.apple.app_launch_measurement:ApplicationLaunch] alm_release_pageins_recording_assertion: releasing pageins recording assertion
+2026-12-26 02:50:13.885 Df SpringBoard[1321:2b24] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Default>:2165] Workspace state did change: XX-None[0] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:50:14.408 Df SpringBoard[1321:2b2b] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x115a54c40; state: requestCanceled; acquired: 3603660034 approx:02:50:13.670; duration: 0s 774ms; descriptor: <BLSAssertionDescriptor: 0x105002a40; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - alpha>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x119d35340; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x119d34e80>;
+    <BLSInvalidOnSystemSleepAttribute: 0x119d35610>;
+}; identifier: <BLSAssertionIdentifier: 0x119fe3e80; clientPid: 1321; hostPid: 1321; count: 6>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:50:15.054 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewControllerTouch] [0x119e1c700-Timeline[com.apple.Maps::com.apple.Maps.GeneralMapsWidget:com.apple.Maps:systemSmall::162.67/162.67/27.65:(null)~(null)]] Saving touch policy assertion <BKSTouchDeliveryPolicyAssertion: 0x11c087200> for context id 2733725365
+2026-12-26 02:50:15.764 Df SpringBoard[1321:2b38] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Default>:2165] Dropping launch assertion.
+2026-12-26 02:50:16.147 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewControllerTouch] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::162.67/162.67/27.65:(null)~(null)]] Saving touch policy assertion <BKSTouchDeliveryPolicyAssertion: 0x11c084a00> for context id 1021215233
+2026-12-26 02:50:16.937 A  SpringBoard[1321:29a3] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:50:17.930 Df SpringBoard[1321:2b38] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x1050bf170; state: requestCanceled; acquired: 3340572312 approx:02:50:02.710; duration: 15s 259ms; descriptor: <BLSAssertionDescriptor: 0x105159a20; explanation: "Prevent watchdog during startup"> attributes = {
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x104a91790>;
+    <BLSDisableBacklightWatchdogsAttribute: 0x104a91780>;
+}; identifier: <BLSAssertionIdentifier: 0x105159840; clientPid: 1321; hostPid: 1321; count: 3>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:50:18.176 Df SpringBoard[1321:2b35] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.gamecenter"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x1159cfe80; identifier: com.apple.gamecenter isHidden: NO, displayName: Game Center, icon: (null), source settings: <UNNotificationSourceSettings: 0x118221ec0; notification settings: <UNNotificationSettings: 0x118201540; authorizationStatus: NotDetermined, notificationCenterSetting: Disabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Disabled, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath: (null)>
+)}
+2026-12-26 02:50:18.392 Df SpringBoard[1321:2b33] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.gamecenter"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x1159cfe40; identifier: com.apple.gamecenter isHidden: NO, displayName: Game Center, icon: (null), source settings: <UNNotificationSourceSettings: 0x1183fc990; notification settings: <UNNotificationSettings: 0x106607ca0; authorizationStatus: Provisional, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Enabled, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath: (null)>
+)}
+2026-12-26 02:50:18.470 Df SpringBoard[1321:2b38] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.Home"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x1065ead40; identifier: com.apple.Home isHidden: NO, displayName: Home, icon: (null), source settings: <UNNotificationSourceSettings: 0x1183fd6e0; notification settings: <UNNotificationSettings: 0x106607480; authorizationStatus: Provisional, notificationCenterSetting: Enabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Enabled, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: Enabled, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath: (null)>
+)}
+2026-12-26 02:50:18.534 Df SpringBoard[1321:2878] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.Home"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x1065eb440; identifier: com.apple.Home isHidden: NO, displayName: Home, icon: (null), source settings: <UNNotificationSourceSettings: 0x1183ffc90; notification settings: <UNNotificationSettings: 0x106607d40; authorizationStatus: Provisional, notificationCenterSetting: Enabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Enabled, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: Enabled, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath: (null)>
+)}
+2026-12-26 02:50:20.286 Df SpringBoard[1321:2877] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.family>:2183] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:50:20.484 Df SpringBoard[1321:2b33] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.family>:2183] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:50:21.317 Df SpringBoard[1321:1f7e] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.family>:2183] Dropping launch assertion.
+2026-12-26 02:50:24.402 Df SpringBoard[1321:1f7e] [com.apple.FrontBoard:Process] [app<com.apple.Spotlight>:2187] No launch watchdog for this process, dropping initial assertion in 2.0s
+2026-12-26 02:50:24.406 Df SpringBoard[1321:1f7e] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.Spotlight>:2187] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:50:34.557 Df SpringBoard[1321:1f7e] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.Spotlight>:2187] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:50:37.325 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580fd40> () acquire for reason:<PBUISnapshotReplicaView: 0x10699bc00> acq:0x1053b4ee0 count:1
+2026-12-26 02:50:37.326 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580d900> (FixedSourceProvider) acquire for reason:<PBUIPosterFloatingLayerReplica: 0x1068a3200> acq:0x1053b5760 count:1
+2026-12-26 02:50:37.337 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580e740> () acquire for reason:<PBUISnapshotReplicaView: 0x115948600> acq:0x1053b5ae0 count:1
+2026-12-26 02:50:37.340 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580e740> () acquire for reason:<PBUISnapshotReplicaView: 0x115948800> acq:0x1053b5c80 count:2
+2026-12-26 02:50:37.340 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580d900> (FixedSourceProvider) acquire for reason:<PBUIPortalReplicaEffectView: 0x10689f200> acq:0x1053b50a0 count:2
+2026-12-26 02:50:37.356 Df SpringBoard[1321:1cfc] [com.apple.PosterUIFoundation:Common] [<MercuryPoster: 0x1f4060e78; 8B37E3CB9173>] Acquired MLM assertion for Rendering-Entitled.
+2026-12-26 02:50:37.361 Df SpringBoard[1321:1cfc] [com.apple.PosterKit:RenderingService] PRRenderingServiceSceneComponent: Acquiring rendering service server keep alive assertion for scene activation (scene identifier: 63FAD840-CCA2-47EB-ABDB-8B37E3CB9173)
+2026-12-26 02:50:37.551 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580fd00> (SnapshotSource) acquire for reason:<PBUICachedSnapshotEffectProvider: 0x11c32bac0> acq:0x1181f8460 count:1
+2026-12-26 02:50:37.554 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580ca40> (SnapshotSource) acquire for reason:<PBUICachedSnapshotEffectProvider: 0x11c32bcf0> acq:0x1181f9940 count:1
+2026-12-26 02:50:37.563 Df SpringBoard[1321:2877] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.Spotlight>:2187] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:50:37.835 Df SpringBoard[1321:29a6] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.Spotlight>:2187] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:50:39.604 Df SpringBoard[1321:2b3b] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<com.apple.MercuryPoster>:2317] Workspace state did change: XX-None[0] --> FV-Interactive[100] (assertion acquired).
+2026-12-26 02:50:41.177 Df SpringBoard[1321:2b2a] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<com.apple.MercuryPoster>:2317] Dropping launch assertion.
+2026-12-26 02:50:42.985 Df SpringBoard[1321:2b2f] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<com.apple.MercuryPoster>:2317] Workspace state did change: FV-Interactive[100] --> FV-None[100] (assertion acquired).
+2026-12-26 02:50:44.125 Df SpringBoard[1321:2b32] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<com.apple.MercuryPoster>:2317] Workspace state did change: FV-None[100] --> FV-Interactive[100] (assertion acquired).
+2026-12-26 02:50:44.249 Df SpringBoard[1321:2b2d] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<com.apple.MercuryPoster>:2317] Workspace state did change: FV-Interactive[100] --> FV-None[100] (assertion acquired).
+2026-12-26 02:51:04.857 Df SpringBoard[1321:2b3a] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.Passbook"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x11c954780; identifier: com.apple.Passbook isHidden: NO, displayName: Wallet, icon: <UNNotificationIcon: 0x11808ade0; iconInfo: com.apple.Passbook; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x11590e3d0; notification settings: <UNNotificationSettings: 0x11c937480; authorizationStatus: Provisional, notificationCenterSetting: Enabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Enabled, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: Yes> topic settings: (
+), mute assertion: (
+2026-12-26 02:51:04.944 Df SpringBoard[1321:2b3a] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [{(
+    "com.apple.Passbook"
+)}] Returning Notification Sources For BundleIdentifiers {(
+    <UNNotificationSource: 0x11c955280; identifier: com.apple.Passbook isHidden: NO, displayName: Wallet, icon: <UNNotificationIcon: 0x118088560; iconInfo: com.apple.Passbook; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x11590e850; notification settings: <UNNotificationSettings: 0x119f25860; authorizationStatus: Provisional, notificationCenterSetting: Enabled, soundSetting: Disabled, badgeSetting: Disabled, lockScreenSetting: Disabled, carPlaySetting: NotSupported, remoteNotifications: Disabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: Enabled, alertSetting: Disabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: None, groupingSetting: Default providesAppNotificationSettings: Yes> topic settings: (
+), mute assertion: (
+2026-12-26 02:51:33.622 Df SpringBoard[1321:2997] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [com.apple.Preferences] Returning Notification Source For BundleIdentifier <UNNotificationSource: 0x104b45280; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x118088460; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x117c1c3f0; notification settings: <UNNotificationSettings: 0x1049cbd40; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null),
+2026-12-26 02:51:33.623 Df SpringBoard[1321:2b30] [com.apple.UserNotifications:Connections] Got notification source <UNNotificationSource: 0x104b45340; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x118089ec0; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x117c1c3f0; notification settings: <UNNotificationSettings: 0x1049cbd40; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath
+2026-12-26 02:51:33.646 Df SpringBoard[1321:2997] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [com.apple.Preferences] Returning Notification Source For BundleIdentifier <UNNotificationSource: 0x11c954dc0; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x11808b140; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x117c1ef10; notification settings: <UNNotificationSettings: 0x11c9368a0; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null),
+2026-12-26 02:51:33.646 Df SpringBoard[1321:2b30] [com.apple.UserNotifications:Connections] Got notification source <UNNotificationSource: 0x11c957d00; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x118089780; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x117c1ef10; notification settings: <UNNotificationSettings: 0x11c937980; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath
+2026-12-26 02:51:43.703 Df SpringBoard[1321:1cfc] [com.apple.SystemWake:Timer] 0x1158c7f60 timer invalidated while taking power assertion, will invalidate it immediately (null)
+2026-12-26 02:51:44.017 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Gesture recognizer priority assertion enablement did change: <SBBannerGestureRecognizerPriorityAssertion: 0x1053e0120; priority: 1; reason: user notification banner destination presenting banner; isEnabled: NO>
+2026-12-26 02:51:44.122 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to system using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = (nil)>; assertion: (null)
+2026-12-26 02:51:44.130 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updated banner window level using assertion: banner window: <SBBannerWindow: 0x11c1ca800; baseClass = UIWindow; frame = (0 0; 393 852); hidden = YES; opaque = NO; gestureRecognizers = <NSArray: 0x1053e10b0>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <UIWindowLayer: 0x11ca21440>>; assertion: (null)
+2026-12-26 02:51:44.133 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to default using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = <UISystemGestureView: 0x104b2f480>; targets= <(
+    "(action=_systemGestureChanged:, target=<SBMainDisplaySystemGestureManager 0x10521d180>)",
+    "(action=_externalGestureRecognizerChanged:, target=<__UISystemGestureManager 0x1064ac5b0>)",
+    "(action=_handlePan:, target=<BNContentViewController 0x119eb5400>)"
+)>>; assertion: <SBBannerGestureRecognizerPriorityAssertion: 0x1053e3030; priority: 1; reason: presenter relinquishes visibility; isEnabled: YES>
+2026-12-26 02:51:44.134 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to system using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = <SBBannerWindow: 0x11c1ca800>; target= <(action=_handlePan:, target=<BNContentViewController 0x119eb5400>)>>; assertion: (null)
+2026-12-26 02:51:44.185 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Gesture recognizer priority assertion enablement did change: <SBBannerGestureRecognizerPriorityAssertion: 0x1053e0120; priority: 1; reason: user notification banner destination presenting banner; isEnabled: YES>
+2026-12-26 02:51:44.185 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to default using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = <UISystemGestureView: 0x104b2f480>; targets= <(
+    "(action=_handlePan:, target=<BNContentViewController 0x119eb5400>)",
+    "(action=_systemGestureChanged:, target=<SBMainDisplaySystemGestureManager 0x10521d180>)",
+    "(action=_externalGestureRecognizerChanged:, target=<__UISystemGestureManager 0x1064ac5b0>)"
+)>>; assertion: <SBBannerGestureRecognizerPriorityAssertion: 0x1053e0120; priority: 1; reason: user notification banner destination presenting banner; isEnabled: YES>
+2026-12-26 02:51:44.188 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <BannerItems>: {
+    activationPolicyForParticipantsBelow: AtMostFGActive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:51:44.390 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Acquiring backlight assertion with reason count
+2026-12-26 02:51:44.442 Df SpringBoard[1321:2997] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x1182f1260; state: requestAcquire; requested: 5781871576 approx:02:51:44.474; waited: 0s 3ms; descriptor: <BLSAssertionDescriptor: 0x118320c60; explanation: "NotificationUI update for count"> attributes = {
+    <BLSRequestGlobalUnrestrictedFramerateAttribute: 0x11c085fa0>;
+    <BLSTimeoutDurationAttribute: 0x11c085e60; duration: 2s>;
+    <BLSInvalidOnSystemSleepAttribute: 0x11c085f30>;
+}; identifier: <BLSAssertionIdentifier: 0x119da7180; clientPid: 1321; hostPid: 1321; count: 7>; service: 0x1050bdea0; observerCount: 1>
+2026-12-26 02:51:44.456 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Backlight assertion NotificationUI update for count acquired
+2026-12-26 02:51:44.456 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Releasing backlight assertion with reason count
+2026-12-26 02:51:44.459 Df SpringBoard[1321:2997] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x1182f1260; state: requestCanceled; acquired: 5783391387 approx:02:51:44.537; duration: 0s 3ms; descriptor: <BLSAssertionDescriptor: 0x118320c60; explanation: "NotificationUI update for count"> attributes = {
+    <BLSRequestGlobalUnrestrictedFramerateAttribute: 0x11c085fa0>;
+    <BLSTimeoutDurationAttribute: 0x11c085e60; duration: 2s>;
+    <BLSInvalidOnSystemSleepAttribute: 0x11c085f30>;
+}; identifier: <BLSAssertionIdentifier: 0x119da7180; clientPid: 1321; hostPid: 1321; count: 7>; service: 0x1050bdea0; observerCount: 1> wasPaused:NO
+2026-12-26 02:51:44.470 Df SpringBoard[1321:1cfc] [com.apple.UserNotificationsUIKit:List] Backlight assertion NotificationUI update for count cancelled without error
+2026-12-26 02:51:51.749 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Gesture recognizer priority assertion enablement did change: <SBBannerGestureRecognizerPriorityAssertion: 0x1053e0120; priority: 1; reason: user notification banner destination presenting banner; isEnabled: NO>
+2026-12-26 02:51:51.750 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to system using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = <SBBannerWindow: 0x11c1ca800>; target= <(action=_handlePan:, target=<BNContentViewController 0x119eb5400>)>>; assertion: (null)
+2026-12-26 02:51:52.692 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Banners] Updating gesture recognizer priority to default using assertion: gestureRecognizer: <SBBannerPanGestureRecognizer: 0x11c8f9000 (bannerPan); id = 841; baseClass = UIPanGestureRecognizer; state = Possible; view = <UISystemGestureView: 0x104b2f480>; targets= <(
+    "(action=_handlePan:, target=<BNContentViewController 0x119eb5400>)",
+    "(action=_systemGestureChanged:, target=<SBMainDisplaySystemGestureManager 0x10521d180>)",
+    "(action=_externalGestureRecognizerChanged:, target=<__UISystemGestureManager 0x1064ac5b0>)"
+)>>; assertion: <SBBannerGestureRecognizerPriorityAssertion: 0x117c1c5d0; priority: 1; reason: presenter relinquishes visibility; isEnabled: YES>
+2026-12-26 02:51:55.387 A  SpringBoard[1321:3bb6] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:51:57.160 A  SpringBoard[1321:21a9] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:52:05.257 A  SpringBoard[1321:3cd4] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:52:06.429 A  SpringBoard[1321:21a9] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:52:06.429 A  SpringBoard[1321:21a9] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:52:07.320 A  SpringBoard[1321:3cd4] (RunningBoardServices) assertionWillInvalidate
+2026-12-26 02:53:35.885 Df SpringBoard[1321:299c] [com.apple.UserNotifications:Settings] UNSNotificationSettingsService [com.apple.Preferences] Returning Notification Source For BundleIdentifier <UNNotificationSource: 0x11ca43a80; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x104b178c0; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x106b355c0; notification settings: <UNNotificationSettings: 0x11ca65a40; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null),
+2026-12-26 02:53:35.886 Df SpringBoard[1321:3133] [com.apple.UserNotifications:Connections] Got notification source <UNNotificationSource: 0x11ca43a80; identifier: com.apple.Preferences isHidden: YES, displayName: Settings, icon: <UNNotificationIcon: 0x104b167e0; iconInfo: com.apple.Preferences; iconInfoType: Application Identifier; shouldSuppressMask: 0>, source settings: <UNNotificationSourceSettings: 0x106b355c0; notification settings: <UNNotificationSettings: 0x11ca64e60; authorizationStatus: Authorized, notificationCenterSetting: Enabled, soundSetting: Enabled, badgeSetting: Enabled, lockScreenSetting: Enabled, carPlaySetting: NotSupported, remoteNotifications: Enabled, announcementSetting: Disabled, criticalAlertSetting: NotSupported, timeSensitiveSetting: NotSupported, alertSetting: Enabled, scheduledDeliverySetting: Disabled, directMessagesSetting: NotSupported, summarizationSetting: Enabled, prioritizationSetting: Enabled, showsPreviewsSetting: Always, alertStyle: Banner, groupingSetting: Default providesAppNotificationSettings: No> topic settings: (
+), mute assertion: (null), isRestricted: NO, bundlePath
+2026-12-26 02:54:21.822 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner (app not found)
+2026-12-26 02:54:34.243 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner (app not found)
+2026-12-26 02:54:34.852 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner (app not found)
+2026-12-26 02:54:35.568 Df SpringBoard[1321:1cfc] [com.apple.BackBoard:TouchDeliveryPolicy] TDPS client policy assertion invalidating <xpc_object:0x119fa88c0>
+2026-12-26 02:54:35.674 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:162.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:54:35.675 E  SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:162.67/162.67/27.65:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--2474718758988609311--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--162.67w-162.67h-27.65r-YfuzTN#kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobil
+2026-12-26 02:54:35.677 Df SpringBoard[1321:1cfc] [com.apple.BackBoard:TouchDeliveryPolicy] TDPS client policy assertion invalidating <xpc_object:0x115b6f700>
+2026-12-26 02:54:36.175 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner (app not found)
+2026-12-26 02:54:36.200 Df SpringBoard[1321:6fa2] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Default>:2165] Workspace state did change: FV-Focal[100] --> FG-Active[90] (assertion acquired).
+2026-12-26 02:54:36.418 Df SpringBoard[1321:51e4] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Default>:2165] Workspace state did change: FG-Active[90] --> XX-None[0] (assertion dropped).
+2026-12-26 02:54:36.490 F  SpringBoard[1321:6fac] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:36.569 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHLocalAssertionService
+activeAssertions: [
+    1: <BLSAssertion: 0x1050be990; state: acquired; acquired: 3340486615 approx:02:50:02.835; duration: 4m 33s 877ms; descriptor: <BLSAssertionDescriptor: 0x105159780; explanation: "alwaysFillFlipbook default set"> attributes = {
+    <BLSAlwaysFillFlipbookAttribute: 0x104a915a0>;
+}; identifier: <BLSAssertionIdentifier: 0x1051598c0; clientPid: 1321; hostPid: 1321; count: 2>; service: 0x1050bdea0; observerCount: 0>;
+]; pausedAssertions: [
+]; longHeldAssertions: [
+]
+2026-12-26 02:54:36.574 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHBacklightDisplayStateMachine
+<BLSHBacklightDisplayStateMachine: 0x105110000; displayMode: Live; transitioning: NO; prewarmedDisplayMode: Live; liveAssertion: <SWSystemActivityAssertion: 0x1158c4fc0; identifier: BacklightServices.liveRendering; state: 4; assertionID: 1>; caDisplayState: on; cbDisplayMode: ActiveOn; cbFlipbookState: 3>
+2026-12-26 02:54:36.676 F  SpringBoard[1321:6fac] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:36.678 F  SpringBoard[1321:6fac] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:36.679 F  SpringBoard[1321:6fac] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:36.684 F  SpringBoard[1321:6fac] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:42.309 Df SpringBoard[1321:58fa] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:8067] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:54:42.483 Df SpringBoard[1321:58fa] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:8067] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:54:43.248 Df SpringBoard[1321:6f81] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:8067] Dropping launch assertion.
+2026-12-26 02:54:51.392 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4 (app not found)
+2026-12-26 02:54:51.443 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4 (app not found)
+2026-12-26 02:54:51.885 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4 (app not found)
+2026-12-26 02:54:52.349 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4 (app not found)
+2026-12-26 02:54:53.071 F  SpringBoard[1321:770b] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:53.073 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHLocalAssertionService
+activeAssertions: [
+    1: <BLSAssertion: 0x1050be990; state: acquired; acquired: 3340486615 approx:02:50:02.844; duration: 4m 50s 405ms; descriptor: <BLSAssertionDescriptor: 0x105159780; explanation: "alwaysFillFlipbook default set"> attributes = {
+    <BLSAlwaysFillFlipbookAttribute: 0x104a915a0>;
+}; identifier: <BLSAssertionIdentifier: 0x1051598c0; clientPid: 1321; hostPid: 1321; count: 2>; service: 0x1050bdea0; observerCount: 0>;
+]; pausedAssertions: [
+]; longHeldAssertions: [
+]
+2026-12-26 02:54:53.078 Sd SpringBoard[1321:0] (40710312-8A06-3D69-BA85-194E3F3A3704) BLSHBacklightDisplayStateMachine
+<BLSHBacklightDisplayStateMachine: 0x105110000; displayMode: Live; transitioning: NO; prewarmedDisplayMode: Live; liveAssertion: <SWSystemActivityAssertion: 0x1158c4fc0; identifier: BacklightServices.liveRendering; state: 4; assertionID: 1>; caDisplayState: on; cbDisplayMode: ActiveOn; cbFlipbookState: 3>
+2026-12-26 02:54:53.168 F  SpringBoard[1321:770b] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:53.171 F  SpringBoard[1321:770b] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:53.173 F  SpringBoard[1321:770b] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:53.174 F  SpringBoard[1321:770b] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-26 02:54:54.569 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x11c0b21f0; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:54:54.594 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] adding status bar settings assertion: <SBWindowSceneStatusBarSettingsAssertion: 0x11c0b2d00> {
+    settings = <SBStatusBarSettings: 0x119d35410; alpha: 1> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:54:54.667 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) acquire for reason:NULL scene acq:0x105261b20 count:1
+2026-12-26 02:54:54.679 Df SpringBoard[1321:6fa2] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:8777] Workspace state did change: XX-None[0] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:54:54.734 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was acquired: <SBSceneHandleActiveAppearanceAssertion: 0x11ca22640; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: active; activeAppearance: active; priority: 1>
+2026-12-26 02:54:54.742 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x11580e740> () acquire for reason:<PBUIReplicaSourceObserverBox: 0x106407a00> acq:0x117e18bc0 count:3
+2026-12-26 02:54:54.742 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x106401d40> (DynamicSnapshotBox) acquire for reason:<PBUIReplicaSourceObserverBox: 0x106407ba0> acq:0x117e18c20 count:1
+2026-12-26 02:54:54.742 Df SpringBoard[1321:1cfc] [com.apple.PaperBoardUI:Runtime] <BSCompoundAssertion:0x106402040> (DynamicSnapshotBox) acquire for reason:<PBUISnapshotReplicaView: 0x121d87600> acq:0x117e191a0 count:1
+2026-12-26 02:54:54.888 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x117eafbd0; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:54:54.888 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x11c0b21f0; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:54:54.987 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x117eafbd0; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:54:54.987 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-26 02:54:57.427 Df SpringBoard[1321:726f] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:8777] Dropping launch assertion.
+2026-12-26 02:54:58.860 Df SpringBoard[1321:1cfc] [com.apple.chrono:ViewController] [0x119e1d500-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:162.67/162.67/27.65:(null)~(null)]] Reading image snapshot - url: file:///Users/runner/Library/Developer/CoreSimulator/Devices/C8C0B3B4-90BF-498F-B915-2678F2F51B39/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--162.67w-162.67h-27.65r-YfuzTN%23kij6lVmRk+2DPATOOLSj86m9zMl0MdMJXx8k=--0.light.private-exception.snapshot
+2026-12-26 02:55:02.677 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AlertItems] Acquiring visible modal alert assertion (0x117ffff00) for presenter: (null), count 1
+2026-12-26 02:55:02.701 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <AlertItems>: {
+    activationPolicyForParticipantsBelow: AtMostFGInactive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:55:02.939 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x121ec84e0; reason: systemModalAlert; all scene levels; hasPredicate: YES>
+2026-12-26 02:55:02.939 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: 'systemModalAlert' for reason: updateAllScenesForBand - Assertion added.
+2026-12-26 02:55:04.316 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AlertItems] Invalidating visible modal alert assertion (0x117ffff00) for presenter: (null), count 0
+2026-12-26 02:55:04.321 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x121ec84e0; reason: systemModalAlert; all scene levels; hasPredicate: NO>
+2026-12-26 02:55:04.321 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-26 02:55:13.976 E  SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] Style change requested outside of SBWindowSceneStatusBarSettingsAssertion
+2026-12-26 02:55:14.750 Df SpringBoard[1321:6fa7] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.InputUI>:9234] Dropping launch assertion.
+2026-12-26 02:55:15.555 Df SpringBoard[1321:7733] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.InputUI>:9234] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:55:15.568 Df SpringBoard[1321:7733] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.InputUI>:9234] Workspace state did change: BG-Active[40] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:55:18.959 Df SpringBoard[1321:6fa7] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.mobilecal>:9312] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:55:19.997 Df SpringBoard[1321:6fa2] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.mobilecal>:9312] Dropping launch assertion.
+2026-12-26 02:55:20.149 Df SpringBoard[1321:7d3a] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.InputUI>:9234] Workspace state did change: FV-Focal[100] --> FG-Active[90] (assertion acquired).
+2026-12-26 02:55:20.248 Df SpringBoard[1321:7d3a] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.mobilecal>:9312] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:55:20.277 Df SpringBoard[1321:6fa2] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.InputUI>:9234] Workspace state did change: FG-Active[90] --> XX-None[0] (assertion dropped).
+2026-12-26 02:55:22.023 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AlertItems] Acquiring visible modal alert assertion (0x11c0b3d50) for presenter: (null), count 1
+2026-12-26 02:55:22.031 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ZStack] _updatePreferences <AlertItems>: {
+    activationPolicyForParticipantsBelow: AtMostFGInactive;
+    homeGestureConsumption: Default;
+    homeAffordanceDrawingSuppression: Default;
+    assertIsAboveParticipantIdentifiers: [];
+    allowsDimmingWhenForegroundInactive: Inherit;
+    allowsKeyboardArbiterToDetermineFocusTarget: Inherit;
+    allowCameraButtonDeferringWhileFocusLocked: Inherit;
+    overrideKeyboardFocusTarget: <nil>;
+}
+2026-12-26 02:55:22.122 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x121ecbc00; reason: systemModalAlert; all scene levels; hasPredicate: YES>
+2026-12-26 02:55:22.122 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: 'systemModalAlert' for reason: updateAllScenesForBand - Assertion added.
+2026-12-26 02:55:23.655 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AlertItems] Invalidating visible modal alert assertion (0x11c0b3d50) for presenter: (null), count 0
+2026-12-26 02:55:23.658 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x121ecbc00; reason: systemModalAlert; all scene levels; hasPredicate: NO>
+2026-12-26 02:55:23.659 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-26 02:55:48.069 A  SpringBoard[1321:6f73] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:55:50.634 E  SpringBoard[1321:6f73] [com.apple.SpringBoard:Common] Assertion for <SBBackgroundFetchTask: app<com.apple.mobilecal((null))>; seq: 2> was invalidated: Error Domain=RBSAssertionErrorDomain Code=1 "Assertions were invalidated, count = 1.
+1324-1321-2425: invalidation reason: 4" UserInfo={NSLocalizedFailureReason=Assertions were invalidated, count = 1.
+1324-1321-2425: invalidation reason: 4}
+2026-12-26 02:55:50.634 Df SpringBoard[1321:6f73] [com.apple.SpringBoard:Common] Finished <SBBackgroundFetchTask: app<com.apple.mobilecal((null))>; seq: 2> with result: ProcessAssertionInvalidated
+2026-12-26 02:55:50.845 A  SpringBoard[1321:770b] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:56:25.630 A  SpringBoard[1321:96ef] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:56:25.631 Df SpringBoard[1321:96ef] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:8777] Workspace assertion invalidated: <NSError: 0x106bfbf90; domain: RBSAssertionErrorDomain; code: 1; "Assertions were invalidated, count = 3.
+1324-1321-2340: invalidation reason: 1
+1324-1321-2353: invalidation reason: 1
+1324-1321-2341: invalidation reason: 1">
+2026-12-26 02:56:25.916 E  SpringBoard[1321:1cfc] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 8777 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 8777 does not exist}>
+2026-12-26 02:56:25.951 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) invalidate acq:0x105261b20 count:1
+2026-12-26 02:56:25.999 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] removing status bar settings assertion after 91.450249 seconds: <SBWindowSceneStatusBarSettingsAssertion: 0x11c0b2d00> {
+    settings = <SBStatusBarSettings: 0x106462370; alpha: 0> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:56:26.107 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was invalidated: <SBSceneHandleActiveAppearanceAssertion: 0x11ca22640; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: invalidated; activeAppearance: active; priority: 1>
+2026-12-26 02:56:27.248 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was acquired: <SBSceneHandleActiveAppearanceAssertion: 0x1053acc80; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: active; activeAppearance: inactive; priority: 1>
+2026-12-26 02:56:27.249 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x121fd0f00; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:56:27.270 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] adding status bar settings assertion: <SBWindowSceneStatusBarSettingsAssertion: 0x117ffe7c0> {
+    settings = <SBStatusBarSettings: 0x121fbdb10; alpha: 1> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:56:27.278 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was acquired: <SBSceneHandleActiveAppearanceAssertion: 0x118296e80; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: active; activeAppearance: active; priority: 1>
+2026-12-26 02:56:27.278 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was invalidated: <SBSceneHandleActiveAppearanceAssertion: 0x1053acc80; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: invalidated; activeAppearance: inactive; priority: 1>
+2026-12-26 02:56:27.371 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) acquire for reason:NULL scene acq:0x119da5860 count:1
+2026-12-26 02:56:27.394 Df SpringBoard[1321:9a31] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:12194] Workspace state did change: XX-None[0] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:56:27.426 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x117eac600; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:56:27.427 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x121fd0f00; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:56:27.650 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x117eac600; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:56:27.650 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-26 02:56:30.083 Df SpringBoard[1321:9a31] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:12194] Dropping launch assertion.
+2026-12-26 02:57:13.882 A  SpringBoard[1321:a3ab] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:57:13.883 Df SpringBoard[1321:ab4e] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:12194] Workspace assertion invalidated: <NSError: 0x10524c030; domain: RBSAssertionErrorDomain; code: 1; "Assertions were invalidated, count = 3.
+1324-1321-2486: invalidation reason: 1
+1324-1321-2485: invalidation reason: 1
+1324-1321-2500: invalidation reason: 1">
+2026-12-26 02:57:13.986 A  SpringBoard[1321:ab4e] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:57:14.278 E  SpringBoard[1321:1cfc] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 12194 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 12194 does not exist}>
+2026-12-26 02:57:14.279 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) invalidate acq:0x119da5860 count:1
+2026-12-26 02:57:14.471 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] removing status bar settings assertion after 47.224343 seconds: <SBWindowSceneStatusBarSettingsAssertion: 0x117ffe7c0> {
+    settings = <SBStatusBarSettings: 0x121fbc140; alpha: 0> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:57:14.520 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was invalidated: <SBSceneHandleActiveAppearanceAssertion: 0x118296e80; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: invalidated; activeAppearance: active; priority: 1>
+2026-12-26 02:57:32.627 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner
+2026-12-26 02:57:33.243 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner
+2026-12-26 02:57:33.941 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner
+2026-12-26 02:57:34.359 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4.pruebas.xctrunner
+2026-12-26 02:57:39.819 Df SpringBoard[1321:b958] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:15118] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:57:40.167 Df SpringBoard[1321:b951] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:15118] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:57:40.833 Df SpringBoard[1321:afd9] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4.pruebas.xctrunner>:15118] Dropping launch assertion.
+2026-12-26 02:57:43.806 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:43.929 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:44.213 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion acquired for es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:47.652 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] termination assertion released for es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:56.387 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was acquired: <SBSceneHandleActiveAppearanceAssertion: 0x121f31480; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: active; activeAppearance: inactive; priority: 1>
+2026-12-26 02:57:56.392 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x117ffc900; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:57:56.444 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] adding status bar settings assertion: <SBWindowSceneStatusBarSettingsAssertion: 0x119fbbe70> {
+    settings = <SBStatusBarSettings: 0x121fbdc80; alpha: 1> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:57:56.459 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) acquire for reason:NULL scene acq:0x117ec2c00 count:1
+2026-12-26 02:57:56.474 Df SpringBoard[1321:be08] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:15805] Workspace state did change: XX-None[0] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:57:56.501 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was acquired: <SBSceneHandleActiveAppearanceAssertion: 0x119c18940; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: active; activeAppearance: active; priority: 1>
+2026-12-26 02:57:56.501 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was invalidated: <SBSceneHandleActiveAppearanceAssertion: 0x121f31480; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: invalidated; activeAppearance: inactive; priority: 1>
+2026-12-26 02:57:56.650 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Added: <UIApplicationSceneDeactivationAssertion: 0x10524ddd0; reason: systemAnimation; all scene levels; hasPredicate: YES>
+2026-12-26 02:57:56.650 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x117ffc900; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:57:56.832 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] Removed: <UIApplicationSceneDeactivationAssertion: 0x10524ddd0; reason: systemAnimation; all scene levels; hasPredicate: NO>
+2026-12-26 02:57:56.833 Df SpringBoard[1321:1cfc] [com.apple.UIKit:SceneDeactivation] [sceneID:es.avisosdevoz.k7m2x9q4-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-26 02:57:59.816 Df SpringBoard[1321:be94] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:15805] Dropping launch assertion.
+2026-12-26 02:58:13.673 A  SpringBoard[1321:c7e9] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 02:58:13.675 Df SpringBoard[1321:cbe5] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:15805] Workspace assertion invalidated: <NSError: 0x1183f3690; domain: RBSAssertionErrorDomain; code: 1; "Assertions were invalidated, count = 3.
+1324-1321-2540: invalidation reason: 1
+1324-1321-2545: invalidation reason: 1
+1324-1321-2539: invalidation reason: 1">
+2026-12-26 02:58:13.811 E  SpringBoard[1321:1cfc] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 15805 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 15805 does not exist}>
+2026-12-26 02:58:13.812 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x11ca21340> (SBApplicationAppProtectionAssistant: 0x11ca20840 - es.avisosdevoz.k7m2x9q4) invalidate acq:0x117ec2c00 count:1
+2026-12-26 02:58:13.827 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:StatusBarish] removing status bar settings assertion after 17.391545 seconds: <SBWindowSceneStatusBarSettingsAssertion: 0x119fbbe70> {
+    settings = <SBStatusBarSettings: 0x121fbe810; alpha: 0> {
+        hiddenParts = none;
+    };
+    level = app switcher;
+    reason = kSBMainAppSwitcherStatusBarReason;
+}
+2026-12-26 02:58:13.878 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:Common] Scene handle active appearance assertion was invalidated: <SBSceneHandleActiveAppearanceAssertion: 0x119c18940; switcher style update; identifier: SBSceneHandleActiveAppearanceAssertion; state: invalidated; activeAppearance: active; priority: 1>
+2026-12-26 02:58:22.391 Df SpringBoard[1321:c4b8] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Activities>:16908] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:58:29.149 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Element] Created assertion (<SAUIElementAssertion: 0x1050b1cc0>) for element: <SBSystemApertureSceneElement: 0x1183d2a00; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; uniqueElementIdentifier: 2D327043-741B-43D6-8406-3A27C05384E9>
+2026-12-26 02:58:29.153 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Element] Assertion did invalidate: <SAUIElementAssertion: 0x1050b1cc0; isValid: NO; invalidation reason: [ActivityID: 46063732-A845-4ED8-8D9D-F84AF3918461] ended; element: <SBSystemApertureSceneElement: 0x1183d2a00> {
+    sceneIdentifier = activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40;
+    elementIdentifier = activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40;
+    isReadyForPresentation = YES;
+    isActivated = NO;
+    configuration = "<SBSystemApertureSceneElementConfiguration: 0x115bd7760> {
+    allowsSceneReactivation = YES;
+    isMinimalPresentationPossible = YES;
+    maximumHeight = 160.000000;
+}";
+    layoutMode = none;
+    clientBundleIdentifier = com.apple.chrono.WidgetRenderer-Activities;
+    associatedAppBundleIdentifier = es.avisosdevoz.k7m2x9q4;
+}; invalidationLayoutModeChangeReason: unspecified>
+2026-12-26 02:58:29.154 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Manager] Assertion for element did invalidate: <SBSystemApertureSceneElement: 0x1183d2a00; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; uniqueElementIdentifier: 2D327043-741B-43D6-8406-3A27C05384E9>
+2026-12-26 02:58:29.154 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Update preferred layout mode assertion with layout mode preference: <SAUILayoutModePreference: 0x117d46700; _preferredLayoutMode: compact; _layoutModeChangeReason: client>
+2026-12-26 02:58:29.155 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Created preferred layout mode assertion: <SAUIPreferredLayoutModeAssertion: 0x1050b14c0; isValid: YES; preferredLayoutMode: compact; layoutModeChangeReason: client; representedElement: <SBSystemApertureSceneElement: 0x1183d2a00; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40>>
+2026-12-26 02:58:29.155 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Element] Assertion did invalidate: <SAUIPreferredLayoutModeAssertion: 0x1050b14c0; isValid: NO; invalidation reason: no longer in visible layout mode; preferredLayoutMode: compact; layoutModeChangeReason: client; representedElement: <SBSystemApertureSceneElement: 0x1183d2a00; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40>>
+2026-12-26 02:58:29.155 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Update preferred layout mode assertion with layout mode preference: <SAUILayoutModePreference: 0x117d46580; _preferredLayoutMode: compact; _layoutModeChangeReason: client>
+2026-12-26 02:58:29.155 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Created preferred layout mode assertion: <SAUIPreferredLayoutModeAssertion: 0x1050b1540; isValid: YES; preferredLayoutMode: compact; layoutModeChangeReason: client; representedElement: <SBSystemApertureSceneElement: 0x1183d2a00; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40>>
+2026-12-26 02:58:29.162 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Invalidate preferred layout mode assertion with reason: client
+2026-12-26 02:58:29.162 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Element] Assertion did invalidate: <SAUIPreferredLayoutModeAssertion: 0x1050b1540; isValid: NO; invalidation reason: client; preferredLayoutMode: compact; layoutModeChangeReason: client; representedElement: <SBSystemApertureSceneElement: 0x1183d2a00; clientIdentifier: com.apple.chrono.WidgetRenderer-Activities; elementIdentifier: activity:46063732-A845-4ED8-8D9D-F84AF3918461:0x1182fae40>>
+2026-12-26 02:58:29.162 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Update preferred layout mode assertion with layout mode preference: <SAUILayoutModePreference: 0x117d44640; _preferredLayoutMode: removed; _layoutModeChangeReason: client>
+2026-12-26 02:58:29.165 Df SpringBoard[1321:cd18] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Activities>:16908] Workspace state did change: BG-Active[40] --> FG-Active[90] (assertion acquired).
+2026-12-26 02:58:29.305 Df SpringBoard[1321:cbe5] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Activities>:16908] Dropping launch assertion.
+2026-12-26 02:58:29.333 Df SpringBoard[1321:c4b8] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.ClockAngel>:17545] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:58:30.268 Df SpringBoard[1321:cbe5] [com.apple.FrontBoard:ProcessWorkspace] [app<com.apple.chrono.WidgetRenderer-Activities>:16908] Workspace state did change: FG-Active[90] --> XX-None[0] (assertion dropped).
+2026-12-26 02:58:30.962 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:Element] Created assertion (<SAUIElementAssertion: 0x119fc1100>) for element: <SBSystemApertureSceneElement: 0x1183d1500; elementIdentifier: systemApertureElementIdentifierTimer; clientIdentifier: com.apple.ClockAngel; uniqueElementIdentifier: 3C5D360C-EF0A-43E3-90B2-AB0A4EAF8301>
+2026-12-26 02:58:30.973 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] add: <SBHIDUISensorModeAssertion: 0x119fc0f00; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: "session alert"; sensorModeController: 0x105228280; reason: backlight-on>
+2026-12-26 02:58:30.973 Df SpringBoard[1321:1cfc] [com.apple.SpringBoard:ProximitySensor] remove: <SBHIDUISensorModeAssertion: 0x115902c40; suspendProximitySensor: NO; pocketTouchesExpected: NO; digitizerMode: unspecified; displayState: on; source: boot; sensorModeController: 0x105228280; reason: backlight-on>
+2026-12-26 02:58:30.979 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Created preferred layout mode assertion: <SAUIPreferredLayoutModeAssertion: 0x119fc3200; isValid: YES; preferredLayoutMode: custom; layoutModeChangeReason: alerting activity; representedElement: <SBSystemApertureSceneElement: 0x1183d1500; clientIdentifier: com.apple.ClockAngel; elementIdentifier: systemApertureElementIdentifierTimer>>
+2026-12-26 02:58:30.980 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Created alerting activity assertion (<SAUIAlertingAssertion: 0x119d5d200; isValid: YES; locked: NO; invalidation interval: 3; timer scheduled: NO>) with reason 'Scene Element - SBSystemApertureContextAccepting Request' for element: <SBSystemApertureSceneElement: 0x1183d1500; elementIdentifier: systemApertureElementIdentifierTimer; clientIdentifier: com.apple.ClockAngel; uniqueElementIdentifier: 3C5D360C-EF0A-43E3-90B2-AB0A4EAF8301>
+2026-12-26 02:58:30.980 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Invalidate preferred layout mode assertion with reason: alerting activity
+2026-12-26 02:58:30.980 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Invalidate preferred layout mode assertion with reason: client
+2026-12-26 02:58:30.980 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:System] Automatic invalidation disabled: <SAUIAlertingAssertion: 0x119d5d200; isValid: YES; locked: YES; invalidation interval: 3; timer scheduled: NO>
+2026-12-26 02:58:30.980 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Invalidate preferred layout mode assertion with reason: client
+2026-12-26 02:58:30.983 Df SpringBoard[1321:cbe5] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.ClockAngel>:17545] Workspace state did change: BG-Active[40] --> FV-Focal[100] (assertion acquired).
+2026-12-26 02:58:30.996 Df SpringBoard[1321:b9c2] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x11c356680; state: requestAcquire; requested: 15540211463 approx:02:58:31.275; waited: 0s 2ms; descriptor: <BLSAssertionDescriptor: 0x1052ce220; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - bounds>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x121fbcce0; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x121fbc250>;
+    <BLSInvalidOnSystemSleepAttribute: 0x121fbd1f0>;
+}; identifier: <BLSAssertionIdentifier: 0x117d85080; clientPid: 1321; hostPid: 1321; count: 8>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:58:31.022 Df SpringBoard[1321:c4b8] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x11c356680; state: requestCanceled; acquired: 15540439262 approx:02:58:31.284; duration: 0s 23ms; descriptor: <BLSAssertionDescriptor: 0x1052ce220; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - bounds>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x121fbcce0; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x121fbc250>;
+    <BLSInvalidOnSystemSleepAttribute: 0x121fbd1f0>;
+}; identifier: <BLSAssertionIdentifier: 0x117d85080; clientPid: 1321; hostPid: 1321; count: 8>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:58:31.121 Df SpringBoard[1321:d2de] [com.apple.BacklightServices:assertions] 0x1050bdea0 will acquire assertion:<BLSAssertion: 0x121cf23e0; state: requestAcquire; requested: 15543356144 approx:02:58:31.406; waited: 0s 0ms; descriptor: <BLSAssertionDescriptor: 0x119ef4380; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - center>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x121fbdf00; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x121fbd360>;
+    <BLSInvalidOnSystemSleepAttribute: 0x121fbcf10>;
+}; identifier: <BLSAssertionIdentifier: 0x117d87600; clientPid: 1321; hostPid: 1321; count: 9>; service: 0x1050bdea0; observerCount: 0>
+2026-12-26 02:58:31.218 Df SpringBoard[1321:b9c2] [com.apple.FrontBoard:ProcessWorkspace] [osservice<com.apple.ClockAngel>:17545] Dropping launch assertion.
+2026-12-26 02:58:31.623 Df SpringBoard[1321:1cfc] [com.apple.SystemAperture:ElementViewControlling] Invalidate preferred layout mode assertion with reason: client
+2026-12-26 02:58:33.191 Df SpringBoard[1321:d2fd] [com.apple.BacklightServices:assertions] 0x1050bdea0 will cancel assertion:<BLSAssertion: 0x121cf23e0; state: requestCanceled; acquired: 15543379306 approx:02:58:31.408; duration: 2s 69ms; descriptor: <BLSAssertionDescriptor: 0x119ef4380; explanation: "System Aperture inactive content update: <animated property update: 2405069F-312D-4EFE-BCF8-C6831CD6CDCE - center>"> attributes = {
+    <BLSRequestUnrestrictedFramerateAttribute: 0x121fbdf00; identityToken: com.apple.frontboard.systemappservices/FBSceneManager:SystemAperture>;
+    <BLSIgnoreWhenBacklightInactivatesAttribute: 0x121fbd360>;
+    <BLSInvalidOnSystemSleepAttribute: 0x121fbcf10>;
+}; identifier: <BLSAssertionIdentifier: 0x117d87600; clientPid: 1321; hostPid: 1321; count: 9>; service: 0x1050bdea0; observerCount: 0> wasPaused:NO
+2026-12-26 02:58:36.775 Df SpringBoard[1321:d2de] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:17551] Workspace state did change: XX-None[0] --> BG-Active[40] (assertion acquired).
+2026-12-26 02:58:37.783 Df SpringBoard[1321:d2fd] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:17551] Dropping launch assertion.
+2026-12-26 02:58:38.259 Df SpringBoard[1321:c4b8] [com.apple.FrontBoard:ProcessWorkspace] [app<es.avisosdevoz.k7m2x9q4>:17551] Workspace state did change: BG-Active[40] --> XX-None[0] (assertion dropped).
+2026-12-26 02:59:08.665 A  SpringBoard[1321:d2fd] (RunningBoardServices) assertionsDidInvalidate
+2026-12-26 03:00:48.383 A  SpringBoard[1321:b9c4] (RunningBoardServices) assertionsDidInvalidate

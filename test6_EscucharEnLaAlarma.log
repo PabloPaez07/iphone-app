@@ -1,0 +1,122 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -configuration Release -destination id=C8C0B3B4-90BF-498F-B915-2678F2F51B39 -derivedDataPath build "-only-testing:AvisosUITests/AvisosUITests/test6_EscucharEnLaAlarma"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:C8C0B3B4-90BF-498F-B915-2678F2F51B39, OS:26.5, name:Prueba }
+{ platform:iOS Simulator, arch:x86_64, id:C8C0B3B4-90BF-498F-B915-2678F2F51B39, OS:26.5, name:Prueba }
+2026-12-26 02:57:40.099928+0000 AvisosUITests-Runner[15118:47622] [Default] Running tests...
+2026-12-26 02:57:40.322008+0000 AvisosUITests-Runner[15118:48386] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+2026-12-26 02:57:42.081245+0000 AvisosUITests-Runner[15118:48386] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'Selected tests' started at 2026-12-26 02:57:42.190.
+Test Suite 'AvisosUITests.xctest' started at 2026-12-26 02:57:42.191.
+Test Suite 'AvisosUITests' started at 2026-12-26 02:57:42.191.
+Test Case '-[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma]' started.
+    t =     0.00s Start Test at 2026-12-26 02:57:42.193
+    t =     0.15s Set Up
+    t =     0.15s Open es.avisosdevoz.k7m2x9q4
+    t =     0.15s     Launch es.avisosdevoz.k7m2x9q4
+2026-12-26 02:57:43.696 xcodebuild[14344:45464] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 02:57:43.696 xcodebuild[14344:45464] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    16.03s         Setting up automation session
+objc[15118]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10834c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1083f4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    17.98s         Wait for es.avisosdevoz.k7m2x9q4 to idle
+    t =    26.31s Waiting 30.0s for Any (First Match) to exist
+    t =    27.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    27.34s         Checking existence of `Any (First Match)`
+    t =    31.72s Terminate es.avisosdevoz.k7m2x9q4:15805
+    t =    32.78s Waiting 90.0s for Button (First Match) to exist
+    t =    33.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    33.80s         Checking existence of `Button (First Match)`
+    t =    34.19s         Capturing element debug description
+    t =    34.83s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    34.83s         Checking existence of `Button (First Match)`
+    t =    34.92s         Capturing element debug description
+    t =    35.79s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    35.79s         Checking existence of `Button (First Match)`
+    t =    35.88s         Capturing element debug description
+    t =    36.83s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    36.83s         Checking existence of `Button (First Match)`
+    t =    36.91s         Capturing element debug description
+    t =    37.87s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    37.87s         Checking existence of `Button (First Match)`
+    t =    37.93s         Capturing element debug description
+    t =    38.78s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    38.78s         Checking existence of `Button (First Match)`
+    t =    38.93s         Capturing element debug description
+    t =    39.81s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    39.81s         Checking existence of `Button (First Match)`
+    t =    39.96s         Capturing element debug description
+    t =    40.81s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    40.81s         Checking existence of `Button (First Match)`
+    t =    40.88s         Capturing element debug description
+    t =    41.82s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    41.82s         Checking existence of `Button (First Match)`
+    t =    41.89s         Capturing element debug description
+    t =    42.81s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    42.81s         Checking existence of `Button (First Match)`
+    t =    42.87s         Capturing element debug description
+    t =    43.83s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    43.83s         Checking existence of `Button (First Match)`
+    t =    43.88s         Capturing element debug description
+    t =    44.81s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    44.81s         Checking existence of `Button (First Match)`
+    t =    44.88s         Capturing element debug description
+    t =    45.81s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    45.81s         Checking existence of `Button (First Match)`
+    t =    45.89s         Capturing element debug description
+    t =    46.84s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    46.84s         Checking existence of `Button (First Match)`
+    t =    46.92s         Capturing element debug description
+    t =    47.79s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    47.79s         Checking existence of `Button (First Match)`
+    t =    47.89s         Capturing element debug description
+    t =    48.85s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    48.85s         Checking existence of `Button (First Match)`
+    t =    48.94s         Capturing element debug description
+    t =    49.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    49.81s         Checking existence of `Button (First Match)`
+ALARMA con la app cerrada: true
+CAPTURA 20-alarma-app-cerrada
+    t =    53.90s Tap Button (First Match)
+    t =    53.90s     Wait for com.apple.springboard to idle
+    t =    53.91s     Find the Button (First Match)
+    t =    54.09s     Check for interrupting elements affecting "play.fill" Button
+    t =    54.18s     Synthesize event
+    t =    54.51s     Wait for com.apple.springboard to idle
+    t =    54.52s Wait for es.avisosdevoz.k7m2x9q4 to become Running Foreground
+CAPTURA 21-tras-escuchar
+    t =   116.96s Checking existence of `"Parar" Button`
+    t =   176.99s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   178.01s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   179.02s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   180.04s Checking existence of `"Parar" Button` (retry 1)
+    t =   180.04s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   181.05s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   182.07s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   183.08s Checking existence of `"Parar" Button` (retry 2)
+    t =   183.09s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   184.10s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+    t =   185.10s     Requesting snapshot of accessibility hierarchy for app with pid 17551
+/Users/runner/work/iphone-app/iphone-app/Pruebas/AvisosUITests.swift:193: error: -[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma] : Failed to get matching snapshots: Error getting main window kAXErrorServerNotFound
+    t =   185.67s Tear Down
+Test Case '-[AvisosUITests.AvisosUITests test6_EscucharEnLaAlarma]' failed (186.150 seconds).
+Test Suite 'AvisosUITests' failed at 2026-12-26 03:00:48.344.
+	 Executed 1 test, with 1 failure (0 unexpected) in 186.150 (186.153) seconds
+Test Suite 'AvisosUITests.xctest' failed at 2026-12-26 03:00:48.346.
+	 Executed 1 test, with 1 failure (0 unexpected) in 186.150 (186.155) seconds
+Test Suite 'Selected tests' failed at 2026-12-26 03:00:48.347.
+	 Executed 1 test, with 1 failure (0 unexpected) in 186.150 (186.157) seconds
+2026-12-26 03:01:26.975 xcodebuild[14344:45464] [MT] IDETestOperationsObserverDebug: 238.631 elapsed -- Testing started completed.
+2026-12-26 03:01:26.988 xcodebuild[14344:45464] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 03:01:26.989 xcodebuild[14344:45464] [MT] IDETestOperationsObserverDebug: 238.631 sec, +238.631 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iphone-app/iphone-app/build/Logs/Test/Test-Avisos-2026.12.26_02-57-24-+0000.xcresult
+
+Failing tests:
+	AvisosUITests.test6_EscucharEnLaAlarma()
+
+** TEST EXECUTE FAILED **
+
+Testing started
