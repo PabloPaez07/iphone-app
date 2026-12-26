@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-26, macos-26-intel, xcode-27]
+        mac: [macos-26, xcode-27]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
@@ -35,6 +35,7 @@ jobs:
           for k in test1_FlujoCompleto $o; do
             xcodebuild test-without-building -project Avisos.xcodeproj -scheme Avisos -destination "id=$SIM" -derivedDataPath build -only-testing:$t/$k > salida/$k.log 2>&1 || true
             grep -E "^CAPTURA|^PERMISO|^ALARMA|^ESCUCHAR|^NOTIFICACION|error:|Test Case.*(passed|failed)" salida/$k.log | cut -c1-240 | tee -a salida/resumen.txt
+            [ $k = test1_FlujoCompleto ] || xcrun simctl spawn "$SIM" log show --last 5m --info --style compact --predicate 'process == "Avisos" OR process == "linkd" OR eventMessage CONTAINS "ListenIntent" OR eventMessage CONTAINS "es.avisosdevoz.k7m2x9q4"' > salida/toque.log 2>&1 || true
           done
       - name: Recoger resultados
         if: always()

@@ -141,6 +141,7 @@ struct ListenIntent: LiveActivityIntent {
 
     @MainActor
     func perform() async throws -> some IntentResult {
+        NSLog("PRUEBA intent: perform de Escuchar, alarma \(alarmID)")
         if let id = UUID(uuidString: alarmID) {
             try? AlarmManager.shared.stop(id: id)
         }

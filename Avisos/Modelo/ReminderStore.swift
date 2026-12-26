@@ -107,6 +107,7 @@ final class ReminderStore: ObservableObject {
     /// Se llama al tocar una alarma o una notificación. Si la app aún se está abriendo, espera.
     func listen(to id: UUID) {
         pendingListen = id
+        NSLog("PRUEBA escuchar: estado \(UIApplication.shared.applicationState.rawValue)")
         if UIApplication.shared.applicationState == .active { playPending() }
     }
 

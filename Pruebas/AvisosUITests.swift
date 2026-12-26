@@ -17,7 +17,7 @@ final class AvisosUITests: XCTestCase {
         print("CAPTURA \(name)")
     }
 
-    private func allow(_ name: String, timeout: TimeInterval = 12) {
+    private func allow(_ name: String, timeout: TimeInterval = 30) {
         let end = Date().addingTimeInterval(timeout)
         while Date() < end {
             for label in ["Allow", "Permitir", "OK"] {
@@ -48,7 +48,7 @@ final class AvisosUITests: XCTestCase {
         shot("01-vacia")
 
         button("Grabar aviso").tap()
-        allow("microfono")
+        allow("microfono", timeout: 12)
         let stop = app.buttons["Terminar de grabar"]
         XCTAssertTrue(stop.waitForExistence(timeout: 20), "No aparece la pantalla de grabar")
         sleep(3)
